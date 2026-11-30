@@ -6614,5 +6614,37 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261130-132545-MARUTI",
+    "signal_time": "2026-11-30T13:25:45+05:30",
+    "judged_at": "2026-11-30T13:26:47+05:30",
+    "age_min": 1.0,
+    "ticker": "MARUTI",
+    "action": "SELL",
+    "entry": 13711.0,
+    "stop": 13788.22,
+    "target": 13517.94,
+    "qty": 1,
+    "verdict": "SKIP",
+    "confidence": null,
+    "filter": "SELL_FILTER_REGIME",
+    "raw_verdict": null,
+    "index_name": "NIFTY 50",
+    "index_day_pct": 1.35,
+    "setup_hash": "b09aea79e0d2a5c4501242292f9a4ed3f5b133ea",
+    "trigger": "",
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "",
+      "sentiment": "",
+      "macro": "",
+      "risk": "SELL filtered: NIFTY 50 day +1.35% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
+    },
+    "rationale": "SELL filtered: NIFTY 50 day +1.35% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
