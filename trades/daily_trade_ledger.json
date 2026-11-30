@@ -2494,7 +2494,7 @@
     "atr": 5.1077,
     "target_booked": false,
     "breakeven_set": false,
-    "mfe_r": 0.183,
+    "mfe_r": 0.222,
     "mae_r": -0.496,
     "size_tag": "overextended_halfsize",
     "size_reason": "overextended",
