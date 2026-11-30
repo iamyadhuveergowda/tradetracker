@@ -1,20 +1,20 @@
 {
-  "signal_id": "20261130-140705-HDFCBANK",
-  "generated_at": "2026-11-30T14:07:05.343079+05:30",
-  "nifty_ltp": 25941.45,
+  "signal_id": "20261130-140907-HDFCBANK",
+  "generated_at": "2026-11-30T14:09:07.671363+05:30",
+  "nifty_ltp": 25943.8,
   "candidates": [
     {
       "ticker": "HDFCBANK",
       "signal": "BUY",
-      "ltp": 870.1,
-      "stop": 865.76,
-      "target": 880.95,
+      "ltp": 870.05,
+      "stop": 865.71,
+      "target": 880.9,
       "qty": 22,
       "indicators": {
         "rsi": 54.95,
         "atr": 2.8935,
         "atr_5m": 1.2993,
-        "vwap": 867.75,
+        "vwap": 867.76,
         "vol_ratio": 2.15
       },
       "scout_reason": "NIFTY 50 +1.31% overextended for BUY; size cut 50%",
@@ -174,29 +174,29 @@
         [
           "14:05",
           869.95,
-          870.7,
+          870.9,
           869.9,
           870.1,
-          93661
+          214628
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-11-30T14:07:07.181064+05:30"
+      "outcome_at": "2026-11-30T14:09:08.879776+05:30"
     },
     {
       "ticker": "ICICIBANK",
       "signal": "BUY",
-      "ltp": 1631.1,
-      "stop": 1623.23,
-      "target": 1650.77,
+      "ltp": 1631.3,
+      "stop": 1623.43,
+      "target": 1650.97,
       "qty": 12,
       "indicators": {
         "rsi": 51.62,
         "atr": 5.2445,
         "atr_5m": 2.3577,
-        "vwap": 1627.27,
+        "vwap": 1627.3,
         "vol_ratio": 2.53
       },
       "scout_reason": "NIFTY 50 +1.31% overextended for BUY; size cut 50%",
@@ -356,16 +356,16 @@
         [
           "14:05",
           1630.5,
-          1631.2,
+          1632.4,
           1630.1,
-          1631.2,
-          96621
+          1631.6,
+          141093
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-11-30T14:07:07.181085+05:30"
+      "outcome_at": "2026-11-30T14:09:08.879796+05:30"
     }
   ]
 }
