@@ -1,23 +1,23 @@
 {
-  "signal_id": "20261130-111250-EICHERMOT",
-  "generated_at": "2026-11-30T11:12:50.106331+05:30",
-  "nifty_ltp": 25849.45,
+  "signal_id": "20261130-111449-EICHERMOT",
+  "generated_at": "2026-11-30T11:14:49.777213+05:30",
+  "nifty_ltp": 25854.25,
   "candidates": [
     {
       "ticker": "EICHERMOT",
       "signal": "SELL",
-      "ltp": 8009.5,
-      "stop": 8057.91,
-      "target": 7888.47,
+      "ltp": 8000.0,
+      "stop": 8048.41,
+      "target": 7878.97,
       "qty": 2,
       "indicators": {
         "rsi": 45.66,
         "atr": 32.2758,
         "atr_5m": 20.2275,
-        "vwap": 8015.66,
+        "vwap": 8015.2,
         "vol_ratio": 1.63
       },
-      "scout_reason": "NIFTY 50 +0.95% trending; SELL size cut 50%",
+      "scout_reason": "NIFTY 50 +0.96% trending; SELL size cut 50%",
       "candles_5m": [
         [
           "09:35",
@@ -175,31 +175,30 @@
           "11:10",
           8010.0,
           8013.0,
-          8006.0,
-          8007.5,
-          4049
+          7998.0,
+          8000.0,
+          7016
         ]
       ],
       "stop_floor_bound": false,
-      "outcome": "dropped_other",
-      "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-11-30T11:12:51.365273+05:30"
+      "outcome": null,
+      "outcome_reason": ""
     },
     {
       "ticker": "CIPLA",
       "signal": "BUY",
-      "ltp": 1457.4,
-      "stop": 1449.84,
-      "target": 1476.31,
+      "ltp": 1458.0,
+      "stop": 1450.44,
+      "target": 1476.91,
       "qty": 13,
       "indicators": {
         "rsi": 60.26,
         "atr": 5.042,
         "atr_5m": 3.3077,
-        "vwap": 1451.28,
+        "vwap": 1451.47,
         "vol_ratio": 2.22
       },
-      "scout_reason": "NIFTY 50 +0.95% overextended for BUY; size cut 50%",
+      "scout_reason": "NIFTY 50 +0.96% overextended for BUY; size cut 50%",
       "candles_5m": [
         [
           "09:35",
@@ -356,16 +355,15 @@
         [
           "11:10",
           1456.4,
-          1457.6,
+          1459.4,
           1455.0,
-          1457.3,
-          18506
+          1458.1,
+          27522
         ]
       ],
       "stop_floor_bound": false,
-      "outcome": "dropped_other",
-      "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-11-30T11:12:51.365307+05:30"
+      "outcome": null,
+      "outcome_reason": ""
     }
   ]
 }
