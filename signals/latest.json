@@ -1,23 +1,23 @@
 {
-  "signal_id": "20261130-112536-EICHERMOT",
-  "generated_at": "2026-11-30T11:25:36.716264+05:30",
-  "nifty_ltp": 25853.7,
+  "signal_id": "20261130-112742-EICHERMOT",
+  "generated_at": "2026-11-30T11:27:42.743992+05:30",
+  "nifty_ltp": 25858.25,
   "candidates": [
     {
       "ticker": "EICHERMOT",
       "signal": "SELL",
-      "ltp": 8003.0,
-      "stop": 8051.41,
-      "target": 7881.97,
+      "ltp": 7993.5,
+      "stop": 8041.91,
+      "target": 7872.47,
       "qty": 2,
       "indicators": {
         "rsi": 41.68,
         "atr": 32.2758,
         "atr_5m": 18.591,
-        "vwap": 8013.9,
+        "vwap": 8012.34,
         "vol_ratio": 1.56
       },
-      "scout_reason": "NIFTY 50 +0.96% trending; SELL size cut 50%",
+      "scout_reason": "NIFTY 50 +0.98% trending; SELL size cut 50%",
       "candles_5m": [
         [
           "09:50",
@@ -174,16 +174,16 @@
         [
           "11:25",
           7997.5,
-          8005.0,
-          7997.5,
-          8004.0,
-          1915
+          8005.5,
+          7991.5,
+          7991.5,
+          14459
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
-      "outcome_reason": "INTO_WALL: entry 8003.0 is within 0.5*ATR (16.14) of recent swing low 8006.5",
-      "outcome_at": "2026-11-30T11:25:42.444550+05:30"
+      "outcome_reason": "scout: omitted from LLM output",
+      "outcome_at": "2026-11-30T11:27:43.462021+05:30"
     }
   ]
 }
