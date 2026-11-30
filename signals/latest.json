@@ -1,14 +1,14 @@
 {
-  "signal_id": "20261130-133705-BAJAJFINSV",
-  "generated_at": "2026-11-30T13:37:05.718618+05:30",
-  "nifty_ltp": 25950.0,
+  "signal_id": "20261130-133951-BAJAJFINSV",
+  "generated_at": "2026-11-30T13:39:51.235289+05:30",
+  "nifty_ltp": 25945.95,
   "candidates": [
     {
       "ticker": "BAJAJFINSV",
       "signal": "BUY",
-      "ltp": 1873.0,
-      "stop": 1865.01,
-      "target": 1892.96,
+      "ltp": 1873.1,
+      "stop": 1865.11,
+      "target": 1893.06,
       "qty": 10,
       "indicators": {
         "rsi": 60.64,
@@ -17,7 +17,7 @@
         "vwap": 1872.17,
         "vol_ratio": 3.6
       },
-      "scout_reason": "NIFTY 50 +1.34% overextended for BUY; size cut 50%",
+      "scout_reason": "NIFTY 50 +1.32% overextended for BUY; size cut 50%",
       "candles_5m": [
         [
           "12:00",
@@ -177,7 +177,7 @@
           1874.6,
           1870.0,
           1872.8,
-          79984
+          86974
         ]
       ],
       "stop_floor_bound": false,
@@ -187,9 +187,9 @@
     {
       "ticker": "BPCL",
       "signal": "SELL",
-      "ltp": 302.8,
-      "stop": 304.17,
-      "target": 299.36,
+      "ltp": 302.85,
+      "stop": 304.22,
+      "target": 299.41,
       "qty": 64,
       "indicators": {
         "rsi": 47.57,
@@ -198,7 +198,7 @@
         "vwap": 303.61,
         "vol_ratio": 1.94
       },
-      "scout_reason": "NIFTY 50 +1.34% trending; SELL size cut 50%",
+      "scout_reason": "NIFTY 50 +1.32% trending; SELL size cut 50%",
       "candles_5m": [
         [
           "12:00",
@@ -355,10 +355,10 @@
         [
           "13:35",
           302.8,
-          302.85,
+          302.9,
           302.65,
-          302.8,
-          19367
+          302.85,
+          39278
         ]
       ],
       "stop_floor_bound": false,
