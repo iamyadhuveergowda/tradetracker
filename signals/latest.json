@@ -1,23 +1,23 @@
 {
-  "signal_id": "20261130-114125-HINDUNILVR",
-  "generated_at": "2026-11-30T11:41:25.200339+05:30",
-  "nifty_ltp": 25854.95,
+  "signal_id": "20261130-114328-HINDUNILVR",
+  "generated_at": "2026-11-30T11:43:28.239808+05:30",
+  "nifty_ltp": 25846.2,
   "candidates": [
     {
       "ticker": "HINDUNILVR",
       "signal": "BUY",
-      "ltp": 2152.3,
-      "stop": 2140.53,
-      "target": 2181.72,
+      "ltp": 2150.8,
+      "stop": 2139.03,
+      "target": 2180.22,
       "qty": 9,
       "indicators": {
         "rsi": 61.61,
         "atr": 7.8441,
         "atr_5m": 4.1219,
-        "vwap": 2146.1,
+        "vwap": 2146.13,
         "vol_ratio": 2.45
       },
-      "scout_reason": "NIFTY 50 +0.97% overextended for BUY; size cut 50%",
+      "scout_reason": "NIFTY 50 +0.93% overextended for BUY; size cut 50%",
       "candles_5m": [
         [
           "10:05",
@@ -175,15 +175,14 @@
           "11:40",
           2152.3,
           2153.0,
+          2150.8,
           2150.9,
-          2152.6,
-          7524
+          14694
         ]
       ],
       "stop_floor_bound": false,
-      "outcome": "dropped_other",
-      "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-11-30T11:41:26.096528+05:30"
+      "outcome": null,
+      "outcome_reason": ""
     }
   ]
 }
