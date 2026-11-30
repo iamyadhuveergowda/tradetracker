@@ -1,23 +1,23 @@
 {
-  "signal_id": "20261130-141110-GRASIM",
-  "generated_at": "2026-11-30T14:11:10.579829+05:30",
-  "nifty_ltp": 25930.5,
+  "signal_id": "20261130-141313-GRASIM",
+  "generated_at": "2026-11-30T14:13:13.128317+05:30",
+  "nifty_ltp": 25936.2,
   "candidates": [
     {
       "ticker": "GRASIM",
       "signal": "BUY",
-      "ltp": 3165.4,
-      "stop": 3152.13,
-      "target": 3198.56,
+      "ltp": 3166.2,
+      "stop": 3152.93,
+      "target": 3199.36,
       "qty": 6,
       "indicators": {
         "rsi": 54.19,
         "atr": 8.8437,
         "atr_5m": 4.639,
-        "vwap": 3159.75,
+        "vwap": 3159.79,
         "vol_ratio": 1.94
       },
-      "scout_reason": "NIFTY 50 +1.26% overextended for BUY; size cut 50%",
+      "scout_reason": "NIFTY 50 +1.28% overextended for BUY; size cut 50%",
       "candles_5m": [
         [
           "12:35",
@@ -174,32 +174,32 @@
         [
           "14:10",
           3165.7,
-          3165.7,
+          3166.9,
           3165.0,
-          3165.7,
-          892
+          3165.6,
+          2471
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-11-30T14:11:11.688318+05:30"
+      "outcome_at": "2026-11-30T14:13:14.168237+05:30"
     },
     {
       "ticker": "TECHM",
       "signal": "BUY",
-      "ltp": 918.2,
-      "stop": 912.12,
-      "target": 933.4,
+      "ltp": 917.9,
+      "stop": 911.82,
+      "target": 933.1,
       "qty": 21,
       "indicators": {
         "rsi": 62.66,
         "atr": 4.0533,
         "atr_5m": 1.933,
-        "vwap": 911.67,
+        "vwap": 911.71,
         "vol_ratio": 1.94
       },
-      "scout_reason": "NIFTY 50 +1.26% overextended for BUY; size cut 50%",
+      "scout_reason": "NIFTY 50 +1.28% overextended for BUY; size cut 50%",
       "candles_5m": [
         [
           "12:35",
@@ -357,31 +357,31 @@
           "14:10",
           919.0,
           919.1,
-          917.8,
-          918.6,
-          8345
+          917.7,
+          917.7,
+          22700
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-11-30T14:11:11.688337+05:30"
+      "outcome_at": "2026-11-30T14:13:14.168257+05:30"
     },
     {
       "ticker": "ADANIENT",
       "signal": "BUY",
-      "ltp": 2703.8,
-      "stop": 2684.73,
-      "target": 2751.48,
+      "ltp": 2708.1,
+      "stop": 2689.03,
+      "target": 2755.78,
       "qty": 7,
       "indicators": {
         "rsi": 59.88,
         "atr": 12.7134,
         "atr_5m": 6.9273,
-        "vwap": 2674.54,
+        "vwap": 2674.92,
         "vol_ratio": 2.34
       },
-      "scout_reason": "NIFTY 50 +1.26% overextended for BUY; size cut 50%",
+      "scout_reason": "NIFTY 50 +1.28% overextended for BUY; size cut 50%",
       "candles_5m": [
         [
           "12:35",
@@ -538,16 +538,16 @@
         [
           "14:10",
           2703.3,
-          2706.0,
+          2713.8,
           2702.1,
-          2703.4,
-          4963
+          2713.6,
+          21800
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-11-30T14:11:11.688345+05:30"
+      "outcome_at": "2026-11-30T14:13:14.168263+05:30"
     }
   ]
 }
