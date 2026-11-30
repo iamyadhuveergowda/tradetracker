@@ -1,5 +1,5 @@
 {
-  "fetched_at_ist": "2026-11-30 15:48 IST",
+  "fetched_at_ist": "2026-11-30 15:52 IST",
   "indices": [
     {
       "name": "NIFTY 50",
@@ -21,9 +21,9 @@
     },
     {
       "name": "NIFTY IT",
-      "price": 33443.7,
-      "label": "BULLISH",
-      "percent": 2.09
+      "price": 33443.75,
+      "label": "NEUTRAL",
+      "percent": 0.0
     },
     {
       "name": "NIFTY AUTO",
