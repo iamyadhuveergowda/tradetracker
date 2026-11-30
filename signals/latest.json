@@ -1,23 +1,23 @@
 {
-  "signal_id": "20261130-120232-INFY",
-  "generated_at": "2026-11-30T12:02:32.206690+05:30",
-  "nifty_ltp": 25862.8,
+  "signal_id": "20261130-120434-INFY",
+  "generated_at": "2026-11-30T12:04:34.187003+05:30",
+  "nifty_ltp": 25875.75,
   "candidates": [
     {
       "ticker": "INFY",
       "signal": "BUY",
-      "ltp": 1178.8,
-      "stop": 1171.02,
-      "target": 1198.25,
+      "ltp": 1178.0,
+      "stop": 1170.22,
+      "target": 1197.45,
       "qty": 16,
       "indicators": {
         "rsi": 59.76,
         "atr": 5.1859,
         "atr_5m": 2.8182,
-        "vwap": 1173.69,
+        "vwap": 1173.75,
         "vol_ratio": 2.29
       },
-      "scout_reason": "NIFTY 50 +1.00% overextended for BUY; size cut 50%",
+      "scout_reason": "NIFTY 50 +1.05% overextended for BUY; size cut 50%",
       "candles_5m": [
         [
           "10:25",
@@ -175,15 +175,15 @@
           "12:00",
           1178.0,
           1178.8,
-          1177.5,
-          1178.3,
-          104044
+          1176.8,
+          1177.9,
+          202207
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-11-30T12:02:33.467968+05:30"
+      "outcome_at": "2026-11-30T12:04:35.362971+05:30"
     }
   ]
 }
