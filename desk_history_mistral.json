@@ -6453,9 +6453,9 @@
       "risk": "SELL filtered: NIFTY 50 day +0.88% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day +0.88% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.47,
+    "outcome_at": "2026-12-01T05:13:13+05:30"
   },
   {
     "signal_id": "20261130-101235-MARUTI",
@@ -6485,9 +6485,9 @@
       "risk": "SELL filtered: NIFTY 50 day +0.67% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day +0.67% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-01T05:13:13+05:30"
   },
   {
     "signal_id": "20261130-111048-EICHERMOT",
@@ -6517,9 +6517,9 @@
       "risk": "SELL filtered: NIFTY 50 day +0.92% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day +0.92% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-01T05:13:13+05:30"
   },
   {
     "signal_id": "20261130-111734-CIPLA",
@@ -6547,9 +6547,9 @@
       "risk": "Reward:risk is 2.5:1, which is mathematically appealing, but the target (1478.21) is 19.01 points away, requiring a 1.3% move in 253 minutes (~2.7 minutes per point). This is aggressive given the current consolidation and lack of momentum. Stop distance (1.5 ATR) is reasonable, but the feasibility of hitting the target in the time remaining is low. No results risk identified, but the lack of follow-through volume and failed breakout attempt increase the risk of a false breakout."
     },
     "rationale": "CIPLA’s BUY setup at 1459.3 lacks the necessary momentum, follow-through volume, and macro alignment for a GO verdict. The failed breakout at 1462.0, combined with moderate RSI (64.85) and insufficient time-to-target (253 minutes), makes this a high-risk, low-probability trade. Requires a break above 1462.0 with volume > 30k to reconsider.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-01T05:13:13+05:30"
   },
   {
     "signal_id": "20261130-113921-HINDALCO",
@@ -6579,9 +6579,9 @@
       "risk": "SELL filtered: NIFTY 50 day +0.92% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day +0.92% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-01T05:13:13+05:30"
   },
   {
     "signal_id": "20261130-123338-HEROMOTOCO",
@@ -6611,9 +6611,9 @@
       "risk": "SELL filtered: NIFTY 50 day +1.10% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day +1.10% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-01T05:13:13+05:30"
   },
   {
     "signal_id": "20261130-132545-MARUTI",
@@ -6643,8 +6643,8 @@
       "risk": "SELL filtered: NIFTY 50 day +1.35% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day +1.35% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-01T05:13:13+05:30"
   }
 ]
