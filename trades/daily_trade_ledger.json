@@ -2465,7 +2465,7 @@
     "ticker": "CIPLA",
     "action": "BUY",
     "qty": 13,
-    "remaining_qty": 13,
+    "remaining_qty": 0,
     "requested_qty": 13,
     "locked_margin_per_share": 291.52,
     "partial_booked": false,
@@ -2476,21 +2476,26 @@
     "open": 1454.0,
     "high": 1458.6,
     "low": 1454.0,
-    "close": 1452.5,
+    "close": 1455.0,
     "time": "12:14:06",
-    "status": "OPEN ⏳",
-    "exit_price": null,
-    "net_pnl": 0.0,
+    "status": "LOSS 🔴",
+    "exit_price": 1454.27,
+    "net_pnl": -97.16,
     "rationale": "BULL: Entry sits just above VWAP (1452.5) with RSI 60.7 and a series of higher closes in the 5‑min candles, showing bullish momentum and a clear up‑trend; target lies within realistic distance relative to ATR. BEAR: Target 1476.15 is above the session high (1462) and may face resistance, and despite 176 min left the breakout beyond the high is uncertain. VERDICT: APPROVED",
     "events": [
       {
         "time": "2026-11-30T12:14:06+05:30",
         "type": "ENTRY",
         "text": "PAPER BUY 13 @ ₹1457.60"
+      },
+      {
+        "time": "2026-11-30T15:10:07+05:30",
+        "type": "EXIT",
+        "text": "15:10 square-off: 13 @ ₹1454.27, net ₹-97.16"
       }
     ],
     "mode": "PAPER",
-    "last_price": 1452.5,
+    "last_price": 1454.27,
     "atr": 5.1077,
     "target_booked": false,
     "breakeven_set": false,
@@ -2502,11 +2507,22 @@
     "stop_atr_mult": 1.5,
     "rvol": 0.63,
     "rule_version": "v14",
-    "entry_brokerage_remaining": 20.0,
-    "charges": {},
-    "pnl_by_date": {},
+    "entry_brokerage_remaining": 0.0,
+    "charges": {
+      "brokerage": 40.0,
+      "exchange": 1.12,
+      "sebi": 0.04,
+      "stt": 4.73,
+      "stamp": 0.57,
+      "gst": 7.41,
+      "total": 53.87
+    },
+    "pnl_by_date": {
+      "2026-11-30": -97.16
+    },
     "orders": {},
-    "breakeven_price": 1463.86
+    "breakeven_price": 1463.86,
+    "exit_time": "2026-11-30T15:10:07+05:30"
   },
   {
     "trade_id": "20261130133505-ULTRACEMCO",
