@@ -2476,7 +2476,7 @@
     "open": 1454.0,
     "high": 1458.6,
     "low": 1454.0,
-    "close": 1455.4,
+    "close": 1453.3,
     "time": "12:14:06",
     "status": "OPEN ⏳",
     "exit_price": null,
@@ -2490,12 +2490,12 @@
       }
     ],
     "mode": "PAPER",
-    "last_price": 1455.4,
+    "last_price": 1453.3,
     "atr": 5.1077,
     "target_booked": false,
     "breakeven_set": false,
     "mfe_r": 1.175,
-    "mae_r": -0.496,
+    "mae_r": -0.561,
     "size_tag": "overextended_halfsize",
     "size_reason": "overextended",
     "vol_ratio": 2.14,
@@ -2514,7 +2514,7 @@
     "ticker": "ULTRACEMCO",
     "action": "BUY",
     "qty": 1,
-    "remaining_qty": 1,
+    "remaining_qty": 0,
     "requested_qty": 1,
     "locked_margin_per_share": 2553.0,
     "partial_booked": false,
@@ -2525,36 +2525,52 @@
     "open": 12748.0,
     "high": 12779.0,
     "low": 12748.0,
-    "close": 12714.0,
+    "close": 12705.0,
     "time": "13:35:05",
-    "status": "OPEN ⏳",
-    "exit_price": null,
-    "net_pnl": 0.0,
+    "status": "LOSS 🔴",
+    "exit_price": 12693.68,
+    "net_pnl": -123.0,
     "rationale": "BULL: Entry sits just above VWAP (12742.94) with price already testing the upper half of the day range (high 12788) and a bullish 5‑min candle pattern (e.g., 13:15 close 12758 > open 12744) plus RSI 63.9 indicating strength; ATR 39.62 gives a reasonable stop‑loss buffer. / BEAR: Target 12913.58 lies ~125.6 points above the session high, requiring a move beyond the current range in only 95 min; the distance (148.58) exceeds the typical intraday travel (expected 125.47) and there is no news cataly",
     "events": [
       {
         "time": "2026-11-30T13:35:05+05:30",
         "type": "ENTRY",
         "text": "PAPER BUY 1 @ ₹12765.00"
+      },
+      {
+        "time": "2026-11-30T14:37:09+05:30",
+        "type": "EXIT",
+        "text": "Stop hit: 1 @ ₹12693.68, net ₹-123.00"
       }
     ],
     "mode": "PAPER",
-    "last_price": 12714.0,
+    "last_price": 12693.68,
     "atr": 39.6206,
     "target_booked": false,
     "breakeven_set": false,
     "mfe_r": 0.135,
-    "mae_r": -0.976,
+    "mae_r": -1.01,
     "size_tag": "overextended_halfsize",
     "size_reason": "overextended",
     "vol_ratio": 3.02,
     "stop_atr_mult": 1.5,
     "rvol": 0.76,
     "rule_version": "v14",
-    "entry_brokerage_remaining": 20.0,
-    "charges": {},
-    "pnl_by_date": {},
+    "entry_brokerage_remaining": 0.0,
+    "charges": {
+      "brokerage": 40.0,
+      "exchange": 0.76,
+      "sebi": 0.03,
+      "stt": 3.17,
+      "stamp": 0.38,
+      "gst": 7.34,
+      "total": 51.68
+    },
+    "pnl_by_date": {
+      "2026-11-30": -123.0
+    },
     "orders": {},
-    "breakeven_price": 12816.71
+    "breakeven_price": 12816.71,
+    "exit_time": "2026-11-30T14:37:09+05:30"
   }
 ]
