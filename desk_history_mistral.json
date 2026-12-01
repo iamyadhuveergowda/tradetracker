@@ -6736,5 +6736,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261201-120233-ONGC",
+    "signal_time": "2026-12-01T12:02:33+05:30",
+    "judged_at": "2026-12-01T12:02:50+05:30",
+    "age_min": 0.3,
+    "ticker": "ONGC",
+    "action": "BUY",
+    "entry": 225.53,
+    "stop": 224.47,
+    "target": 228.17,
+    "qty": 86,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break above 226.20 with follow-through volume > 200k",
+    "setup_hash": "555bcf41fe5a9d38375d28deecab7c86ca6f3895",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -1.01,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 56.76 is neutral, not extreme. Candle structure shows choppy action with no clear breakout: 11:15 candle (225.38-226.20) had high volume (418k) but closed lower (225.78), indicating rejection. ATR buffer (0.7046) suggests tight stop (1.5 ATR = 1.06), but target (3.75 ATR = 2.64) is aggressive for a late-session entry (208 mins left). No momentum confirmation post-12:00; price remains range-bound between 225.50-225.80.",
+      "sentiment": "No headline information available. Volume spike at 11:15 (418k) suggests prior interest, but subsequent candles show lack of follow-through. Sector-wide prints not visible in data; tape appears neutral.",
+      "macro": "NIFTY is down -1.03% intraday, but late-session entries require exceptional structure. ONGC’s action is counter-trend relative to the index and lacks alignment with typical late-session liquidity dynamics (e.g., no FII/DII flow confirmation).",
+      "risk": "Reward:risk of 2.49 is mathematically appealing, but stop distance (1.5 ATR) is too tight for intraday volatility (ATR = 0.7046). Target (228.17) is reachable in 208 mins (0.29 points/hour), but feasibility is **TIGHT** due to time constraint and lack of momentum. No results risk, but late-session entries demand higher conviction."
+    },
+    "rationale": "SKIP: ONGC lacks momentum, follow-through, and macro alignment for a late-session BUY. Requires a break above 226.20 with volume > 200k to reconsider, but even then, time-to-close (208 mins) and ATR volatility make this a high-risk setup. Structure is weak for intraday paper-trading.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
