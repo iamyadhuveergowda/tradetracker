@@ -1,14 +1,14 @@
 {
-  "signal_id": "20261201-114737-ITC",
-  "generated_at": "2026-12-01T11:47:37.513487+05:30",
-  "nifty_ltp": 25873.15,
+  "signal_id": "20261201-114935-ITC",
+  "generated_at": "2026-12-01T11:49:35.877892+05:30",
+  "nifty_ltp": 25883.15,
   "candidates": [
     {
       "ticker": "ITC",
       "signal": "SELL",
-      "ltp": 308.0,
-      "stop": 309.48,
-      "target": 304.3,
+      "ltp": 308.5,
+      "stop": 309.98,
+      "target": 304.8,
       "qty": 63,
       "indicators": {
         "rsi": 44.13,
@@ -17,7 +17,7 @@
         "vwap": 308.57,
         "vol_ratio": 2.96
       },
-      "scout_reason": "NIFTY 50 -1.06% oversold for SELL; size cut 50%",
+      "scout_reason": "NIFTY 50 -1.02% oversold for SELL; size cut 50%",
       "candles_5m": [
         [
           "10:10",
@@ -174,16 +174,16 @@
         [
           "11:45",
           308.4,
-          308.5,
+          308.55,
           308.0,
-          308.2,
-          103196
+          308.4,
+          243261
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-01T11:47:38.579712+05:30"
+      "outcome_at": "2026-12-01T11:49:36.865148+05:30"
     }
   ]
 }
