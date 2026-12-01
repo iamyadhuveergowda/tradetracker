@@ -6856,5 +6856,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261201-130004-RELIANCE",
+    "signal_time": "2026-12-01T13:00:04+05:30",
+    "judged_at": "2026-12-01T13:00:28+05:30",
+    "age_min": 0.4,
+    "ticker": "ASIANPAINT",
+    "action": "SELL",
+    "entry": 2565.1,
+    "stop": 2579.7,
+    "target": 2528.61,
+    "qty": 7,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break below 2562.2 with volume > 10k and RSI < 30",
+    "setup_hash": "4dddafcad0887d113bec645e36fc00a455a0334c",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.98,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "Candle structure shows a failed breakout attempt at 12:15 (2580.0 high) followed by a sharp reversal. The 12:35 candle closed at 2565.1 (entry price) with a long lower wick, suggesting rejection. RSI (40.32) is neutral, not oversold. ATR buffer (9.73) is tight for a SELL; stop at 2579.7 is only 1.5 ATR away, leaving minimal room for error. Volume spike at 12:15 (13807) was a dead-cat bounce, not a sustainable move. No clear momentum or follow-through for a SELL setup.",
+      "sentiment": "No headline information available. Volume behavior shows weak follow-through on the downside; the 12:25-12:55 candles lack conviction, with volumes averaging ~5k-7k (below the 12:15 spike). Sector-wide prints are not visible in the data, but the tape suggests indecision rather than a clear downtrend.",
+      "macro": "NIFTY is -0.98% from spot (25894.85), but the time of day (150 minutes to close) is late for a SELL entry. Late-session entries require exceptional structure, which is absent here. The trade direction (SELL) aligns with the index tape, but the lack of momentum and weak volume negate the alignment.",
+      "risk": "Reward:risk is 2.5 (target 2528.61), but feasibility is TIGHT (target_distance_atr: 3.75 in 150 minutes). Stop distance is only 1.5 ATR, leaving minimal room for error. No results risk, but the late-session timing and weak structure elevate risk. The target may not be reachable in the remaining time without a catalyst."
+    },
+    "rationale": "SKIP: Weak candle structure, lack of momentum, and late-session timing make this SELL setup unconvincing despite the index tape alignment. Requires a break below 2562.2 with volume > 10k and RSI < 30 to even consider, which is not present.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
