@@ -6676,5 +6676,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261201-112702-BEL",
+    "signal_time": "2026-12-01T11:27:02+05:30",
+    "judged_at": "2026-12-01T11:27:27+05:30",
+    "age_min": 0.4,
+    "ticker": "BEL",
+    "action": "SELL",
+    "entry": 415.7,
+    "stop": 418.94,
+    "target": 407.6,
+    "qty": 47,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "9a2c1d437c2f80c82f0932efb08d42cb0f711134",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -1.07,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI (44.05) is neutral, not extreme. Candle structure shows a late-session breakdown attempt (11:20 candle closes at 415.30, below prior support at 416.00), but the move lacks conviction: volume spikes at 11:20 (248,702) but fails to sustain momentum. ATR buffer (2.1587) suggests a tight stop (418.94) and a distant target (407.60, 3.75 ATR away). No clear follow-through or momentum acceleration into the close.",
+      "sentiment": "No headline information available. Volume behavior shows a late-session dip with no sector-wide follow-through visible in the tape. The sell signal aligns with NIFTY's oversold condition (-1.04%), but BEL’s relative volume (1.7x) and lack of aggressive prints suggest weak conviction.",
+      "macro": "Late-session entries require exceptional structure, especially with 243 minutes left to close. BEL’s sell aligns with the index’s oversold tape, but the time-of-day (11:27) is not ideal for shorting without a clear catalyst or momentum confirmation. No macro tailwind is evident.",
+      "risk": "Reward:risk (2.5) is mathematically attractive, but the stop distance (1.5 ATR) is tight, and the target (3.75 ATR) is ambitious given the time left. No results risk, but the lack of follow-through and weak candle structure elevate execution risk. Feasibility is empty, but the target distance (3.75 ATR) in 243 minutes is TIGHT for a short."
+    },
+    "rationale": "BEL’s sell setup lacks momentum conviction despite the oversold NIFTY tape. The candle breakdown at 11:20 is not sustained, volume spikes are isolated, and the target (407.60) is too distant for the remaining time (243 minutes). SKIP unless BEL prints a fresh low with aggressive volume and sector-wide follow-through, which is unlikely at this juncture.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
