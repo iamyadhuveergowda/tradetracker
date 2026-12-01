@@ -1,23 +1,23 @@
 {
-  "signal_id": "20261201-131226-NTPC",
-  "generated_at": "2026-12-01T13:12:26.146464+05:30",
-  "nifty_ltp": 25922.7,
+  "signal_id": "20261201-131427-NTPC",
+  "generated_at": "2026-12-01T13:14:27.086747+05:30",
+  "nifty_ltp": 25926.2,
   "candidates": [
     {
       "ticker": "NTPC",
       "signal": "BUY",
-      "ltp": 328.2,
-      "stop": 325.69,
-      "target": 334.47,
+      "ltp": 328.25,
+      "stop": 325.74,
+      "target": 334.52,
       "qty": 59,
       "indicators": {
         "rsi": 56.65,
         "atr": 1.6712,
         "atr_5m": 0.7066,
-        "vwap": 327.04,
+        "vwap": 327.05,
         "vol_ratio": 2.52
       },
-      "scout_reason": "NIFTY 50 -0.87% trending; BUY size cut 50%",
+      "scout_reason": "NIFTY 50 -0.86% trending; BUY size cut 50%",
       "candles_5m": [
         [
           "11:35",
@@ -174,16 +174,16 @@
         [
           "13:10",
           328.15,
-          328.3,
+          328.45,
           328.0,
           328.25,
-          36132
+          75064
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-01T13:12:27.148097+05:30"
+      "outcome_at": "2026-12-01T13:14:28.270849+05:30"
     }
   ]
 }
