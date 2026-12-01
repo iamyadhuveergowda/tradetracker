@@ -6646,5 +6646,35 @@
     "outcome": "STOP",
     "outcome_r": -1.0,
     "outcome_at": "2026-12-01T05:13:13+05:30"
+  },
+  {
+    "signal_id": "20261201-102724-TATASTEEL",
+    "signal_time": "2026-12-01T10:27:24+05:30",
+    "judged_at": "2026-12-01T10:27:45+05:30",
+    "age_min": 0.3,
+    "ticker": "TATASTEEL",
+    "action": "SELL",
+    "entry": 164.53,
+    "stop": 165.31,
+    "target": 162.58,
+    "qty": 118,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break below 164.30 with volume > 2M and RSI < 35",
+    "setup_hash": "eb668a3b5143ffd63d1d9bfc7649dd050bccbd73",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.8,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "Candle structure shows choppy action with no clear momentum: last 12 candles are tight (range 163.83-165.20), and the 10:25 candle is a doji-like indecision bar. RSI (41.83) is neutral, not oversold. ATR buffer (0.5211) suggests a stop at 165.31 is too tight for a SELL; the stock needs a decisive breakdown. Volume spike at 10:05 (1.94M) was a false breakout attempt—no follow-through.",
+      "sentiment": "No headline information available. Volume behavior is inconsistent: the 10:20 candle (1.75M) was a late-session surge but failed to close below 164.30. Sector-wide prints are not visible in the data, but the metal sector is typically volatile in late sessions. The vol_ratio (2.24) suggests some distribution, but not enough to justify a SELL without a clearer breakdown.",
+      "macro": "NIFTY is -0.81% from spot (25939.25), but this is a late-session signal (10:27 IST, 303 minutes left). SELL entries in the last 3 hours of the session are high-risk unless the stock shows exceptional structure. The index is likely consolidating or reversing; TATASTEEL’s lack of follow-through aligns with this macro caution.",
+      "risk": "Reward:risk (2.5) is mathematically attractive, but the stop distance (1.5 ATR) is too close for a SELL in this timeframe. Target distance (3.74 ATR) is feasible in 303 minutes, but the stock must first break decisively below 164.30 with volume confirmation. No results risk, but the stock’s recent volatility (e.g., 10:05 spike) suggests it may gap or whipsaw. Feasibility is TIGHT due to time left; a GO would require a stronger breakdown."
+    },
+    "rationale": "TATASTEEL’s SELL setup lacks conviction: no clear momentum, weak follow-through on volume, and a late-session signal in a consolidating NIFTY. The trade requires a break below 164.30 with volume > 2M and RSI < 35 to be valid, but even then, the stop is too tight for the remaining time (303 minutes). Default to SKIP unless structure improves dramatically.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
