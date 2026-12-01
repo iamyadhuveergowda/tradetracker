@@ -6976,5 +6976,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261201-140044-HINDALCO",
+    "signal_time": "2026-12-01T14:00:44+05:30",
+    "judged_at": "2026-12-01T14:01:11+05:30",
+    "age_min": 0.4,
+    "ticker": "HINDALCO",
+    "action": "SELL",
+    "entry": 915.5,
+    "stop": 919.71,
+    "target": 904.97,
+    "qty": 21,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break below 914.85 with follow-through volume > 200k",
+    "setup_hash": "328945558b02853da7ee810f50a8e5639405a61a",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.97,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 38.57 suggests oversold but not extreme. Last 5m candle (14:00) closed near its low (915.55) with weak volume (46677), indicating exhaustion. ATR buffer (2.8083) is tight for a SELL entry; stop at 919.71 is 1.5 ATR away, but target (904.97) is 3.75 ATR away—reward:risk (2.5) is decent but requires precise timing. Candle structure lacks conviction: no clear breakdown or rejection.",
+      "sentiment": "No headline information available. Volume spike at 13:15 (219662) and 13:55 (215880) suggests prior short-covering or profit-taking, but current tape shows no follow-through. Sector-wide prints not visible in data; tape is neutral-to-negative.",
+      "macro": "NIFTY is -0.99% from signal time, but late-session entries (90 mins to close) require exceptional structure. SELL aligns with index direction, but lack of follow-through and weak candle close raise skepticism.",
+      "risk": "Target distance (3.75 ATR) is feasible in 90 mins (feasibility: empty), but results_risk is empty—no earnings volatility to consider. Stop distance (1.5 ATR) is tight; a false break could trigger prematurely. Late-session liquidity risk is elevated."
+    },
+    "rationale": "HINDALCO’s SELL setup lacks conviction: weak candle close, no follow-through volume, and tight stop distance. While reward:risk is mathematically favorable, the late-session timing and lack of tape confirmation make this a high-risk SKIP. Requires a break below 914.85 with volume > 200k to reconsider.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
