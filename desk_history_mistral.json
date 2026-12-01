@@ -6706,5 +6706,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261201-114534-ITC",
+    "signal_time": "2026-12-01T11:45:34+05:30",
+    "judged_at": "2026-12-01T11:45:56+05:30",
+    "age_min": 0.4,
+    "ticker": "ITC",
+    "action": "SELL",
+    "entry": 308.5,
+    "stop": 309.98,
+    "target": 304.8,
+    "qty": 63,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break below 308.05 with follow-through volume > 500k",
+    "setup_hash": "c547eae2026c2d8731e7267ca26c238dabcaa2f1",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -1.02,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 44.13 is neutral, not extreme. Candle structure shows a late-session pullback with a 11:15 bar closing at 307.95 (low of 307.9) but no clear breakout or breakdown. The 11:45 candle is indecisive (close near high), and the stop at 309.98 is above the recent highs, making it vulnerable to a quick reversal. ATR buffer (1.5x) is tight for a SELL entry, and the target (304.8) is 3.75 ATR away—unlikely to be reached in 225 minutes without a sharp move.",
+      "sentiment": "No headline information available. Volume spike at 11:20-11:25 (446k-702k) suggests some distribution, but the lack of follow-through on the downside (e.g., no sustained break below 308.05) raises skepticism. Sector-wide prints are not visible in the data, but the NIFTY is down -1.01%, which could be a tailwind for SELLs, but the tape lacks conviction.",
+      "macro": "Late-session SELL entry (225 minutes to close) requires exceptional structure. The NIFTY is already down -1.01%, and the time left is insufficient for a meaningful move to 304.8 unless the broader index accelerates lower. The trade direction aligns with the index tape, but the lack of momentum in ITC’s tape makes it risky.",
+      "risk": "Reward:risk of 2.5 is mathematically appealing, but the stop distance (1.5 ATR) is too close for a SELL in a choppy tape. Target feasibility is low (3.75 ATR in 225 minutes is aggressive), and there is no results_risk. The primary risk is a false breakdown or a late-session reversal, which would trigger the stop prematurely."
+    },
+    "rationale": "ITC’s SELL setup lacks conviction despite the NIFTY’s downtrend. The tape shows no clear breakdown, volume follow-through is absent, and the time remaining is insufficient for the target. The stop is too tight, and the trade is better suited for a confirmed break below 308.05 with higher volume. Default to SKIP.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
