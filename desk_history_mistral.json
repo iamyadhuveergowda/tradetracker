@@ -6946,5 +6946,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261201-134012-ULTRACEMCO",
+    "signal_time": "2026-12-01T13:40:12+05:30",
+    "judged_at": "2026-12-01T13:40:33+05:30",
+    "age_min": 0.4,
+    "ticker": "ULTRACEMCO",
+    "action": "SELL",
+    "entry": 12653.0,
+    "stop": 12711.97,
+    "target": 12505.57,
+    "qty": 1,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break below 12645.0 with RSI < 30 and volume spike > 2x average",
+    "setup_hash": "24782a1d78ed4969d02be16f131763b334f5aa24",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.91,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 40.1 is neutral, not oversold. Candle structure shows choppy, low-volume action since 13:00, with no clear follow-through momentum. The last 12 candles lack a decisive break or rejection pattern. ATR buffer (1.5x) is tight for a SELL entry, and the stop (12711.97) is above the recent highs, increasing exposure to a failed trade. Target (12505.57) is 3.75 ATR away, but the lack of a strong impulse move makes this a speculative play.",
+      "sentiment": "No headline information available. Volume behavior is weak (vol_ratio 1.83 but declining), with no sector-wide prints visible in the tape. The NIFTY is down -0.92%, but ULTRACEMCO is not showing leadership or rejection of higher timeframe resistance.",
+      "macro": "Late-session entry (110 minutes left) requires exceptional structure, which is absent here. The trade direction (SELL) aligns with the index tape, but the lack of conviction in the stock’s action makes it unreliable for a short.",
+      "risk": "Reward:risk is 2.5, which is mathematically favorable, but the risk of a failed short is high given the lack of momentum. No results risk, but the feasibility is TIGHT (target_distance_atr 3.75 in 110 minutes). The stop is too close to recent highs, and the entry is not supported by a clear breakdown."
+    },
+    "rationale": "SKIP: ULTRACEMCO lacks a clean technical setup for a SELL with no follow-through momentum, weak volume, and no sector-wide leadership. The trade is speculative with a tight stop and target, and the late-session timing does not justify the risk. Requires a break below 12645.0 with RSI < 30 and a volume spike to reconsider.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
