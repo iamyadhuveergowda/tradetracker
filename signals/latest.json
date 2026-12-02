@@ -1,23 +1,23 @@
 {
-  "signal_id": "20261202-134622-AXISBANK",
-  "generated_at": "2026-12-02T13:46:22.024225+05:30",
-  "nifty_ltp": 25610.2,
+  "signal_id": "20261202-134837-AXISBANK",
+  "generated_at": "2026-12-02T13:48:37.369505+05:30",
+  "nifty_ltp": 25607.15,
   "candidates": [
     {
       "ticker": "AXISBANK",
       "signal": "SELL",
-      "ltp": 1396.3,
-      "stop": 1402.49,
-      "target": 1380.82,
+      "ltp": 1396.0,
+      "stop": 1402.19,
+      "target": 1380.52,
       "qty": 13,
       "indicators": {
         "rsi": 35.99,
         "atr": 4.127,
         "atr_5m": 2.0082,
-        "vwap": 1401.98,
+        "vwap": 1401.95,
         "vol_ratio": 2.7
       },
-      "scout_reason": "NIFTY 50 -1.09% oversold for SELL; size cut 50%",
+      "scout_reason": "NIFTY 50 -1.10% oversold for SELL; size cut 50%",
       "candles_5m": [
         [
           "12:10",
@@ -175,22 +175,22 @@
           "13:45",
           1396.0,
           1396.9,
-          1395.9,
-          1396.3,
-          8707
+          1395.5,
+          1396.0,
+          21095
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-02T13:46:32.100710+05:30"
+      "outcome_at": "2026-12-02T13:48:44.739353+05:30"
     },
     {
       "ticker": "ONGC",
       "signal": "SELL",
-      "ltp": 221.18,
-      "stop": 222.06,
-      "target": 218.97,
+      "ltp": 221.11,
+      "stop": 221.99,
+      "target": 218.9,
       "qty": 88,
       "indicators": {
         "rsi": 43.41,
@@ -199,7 +199,7 @@
         "vwap": 221.81,
         "vol_ratio": 1.52
       },
-      "scout_reason": "NIFTY 50 -1.09% oversold for SELL; size cut 50%",
+      "scout_reason": "NIFTY 50 -1.10% oversold for SELL; size cut 50%",
       "candles_5m": [
         [
           "12:10",
@@ -358,30 +358,30 @@
           221.03,
           221.2,
           221.03,
-          221.17,
-          17064
+          221.1,
+          35760
         ]
       ],
       "stop_floor_bound": true,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-02T13:46:32.100730+05:30"
+      "outcome_at": "2026-12-02T13:48:44.739373+05:30"
     },
     {
       "ticker": "BAJAJ-AUTO",
       "signal": "BUY",
-      "ltp": 10302.0,
-      "stop": 10233.6,
-      "target": 10473.0,
+      "ltp": 10295.0,
+      "stop": 10226.6,
+      "target": 10466.0,
       "qty": 1,
       "indicators": {
         "rsi": 51.48,
         "atr": 45.6009,
         "atr_5m": 18.9599,
-        "vwap": 10273.76,
+        "vwap": 10273.84,
         "vol_ratio": 1.5
       },
-      "scout_reason": "NIFTY 50 -1.09% trending; BUY size cut 50%",
+      "scout_reason": "NIFTY 50 -1.10% trending; BUY size cut 50%",
       "candles_5m": [
         [
           "12:10",
@@ -539,15 +539,15 @@
           "13:45",
           10303.0,
           10303.0,
-          10296.0,
-          10296.0,
-          495
+          10292.0,
+          10297.0,
+          1237
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
-      "outcome_reason": "DISTRIBUTION: heaviest volume bar (4811 at 13:20) showed price moving down (open 10336 > close 10330), indicating supply against BUY",
-      "outcome_at": "2026-12-02T13:46:32.100738+05:30"
+      "outcome_reason": "DISTRIBUTION: heaviest volume bar in last 6 candles (13:20, vol 4811) showed supply into highs (close 10330 < high 10340) against BUY direction",
+      "outcome_at": "2026-12-02T13:48:44.739381+05:30"
     }
   ]
 }
