@@ -7636,5 +7636,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261202-134419-LTIM",
+    "signal_time": "2026-12-02T13:44:19+05:30",
+    "judged_at": "2026-12-02T13:44:40+05:30",
+    "age_min": 0.4,
+    "ticker": "LTIM",
+    "action": "SELL",
+    "entry": 4224.7,
+    "stop": 4251.56,
+    "target": 4157.55,
+    "qty": 4,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break below 4220.0 with follow-through volume > 2500",
+    "setup_hash": "0cd86762a35e780d481fd1c1baca2ca7ce790f9f",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -1.15,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 46.72 is neutral, not extreme. The last 5-minute candle (13:40) closed near its low (4225.3), but the 13:35 candle showed a sharp drop to 4225.7 with high volume (2929), suggesting a potential rejection. The 13:44 signal is 106 minutes from close, and the stock is trading in a tight range (4220-4235) with no clear breakout or breakdown momentum. The SELL entry at 4224.7 lacks a clean setup—it is not a reaction to a defined structure (e.g., rejection of a key level or a break of a trendline).",
+      "sentiment": "No headline information available. Volume behavior shows a spike at 13:35 (2929), but the follow-through is weak (13:40 volume at 1847). The stock is not showing sector-wide leadership or lagging; it is trading in isolation with no clear tape-driven sentiment.",
+      "macro": "The NIFTY is down -1.15% at 25596.55, but the time-to-close (106 minutes) is too late for a SELL trade unless it aligns with a strong macro-driven move. Late-session entries require exceptional structure, which is absent here. The trade direction (SELL) aligns with the index tape, but the lack of momentum or follow-through makes it risky.",
+      "risk": "Reward:risk is 2.5, which is mathematically attractive, but the stop distance (1.5 ATR) is too tight for a late-session SELL in a ranging market. The target (4157.55) is 3.75 ATR away, which is feasible in 106 minutes if the move accelerates, but the current structure does not support such a move. No results risk is present, but the lack of a clear catalyst or momentum makes this a high-risk setup. Feasibility is not flagged as INFEASIBLE or TIGHT, but the trade lacks conviction."
+    },
+    "rationale": "LTIM's SELL setup at 4224.7 is rejected due to insufficient momentum, weak follow-through volume, and late-session timing. The trade requires a break below 4220.0 with volume > 2500 to be valid, but even then, the risk-reward is not justified by the current structure. The lack of a clear technical catalyst or macro alignment makes this a high-confidence SKIP.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
