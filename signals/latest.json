@@ -1,14 +1,14 @@
 {
-  "signal_id": "20261202-122656-RELIANCE",
-  "generated_at": "2026-12-02T12:26:56.913870+05:30",
-  "nifty_ltp": 25563.35,
+  "signal_id": "20261202-122900-RELIANCE",
+  "generated_at": "2026-12-02T12:29:00.201743+05:30",
+  "nifty_ltp": 25568.65,
   "candidates": [
     {
       "ticker": "RELIANCE",
       "signal": "SELL",
-      "ltp": 1347.5,
-      "stop": 1354.33,
-      "target": 1330.42,
+      "ltp": 1347.4,
+      "stop": 1354.23,
+      "target": 1330.32,
       "qty": 14,
       "indicators": {
         "rsi": 44.49,
@@ -17,7 +17,7 @@
         "vwap": 1347.93,
         "vol_ratio": 2.41
       },
-      "scout_reason": "NIFTY 50 -1.27% oversold for SELL; size cut 50%",
+      "scout_reason": "NIFTY 50 -1.25% oversold for SELL; size cut 50%",
       "candles_5m": [
         [
           "10:50",
@@ -176,14 +176,14 @@
           1347.2,
           1347.9,
           1346.9,
-          1347.5,
-          23585
+          1347.4,
+          42421
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-02T12:26:58.212993+05:30"
+      "outcome_at": "2026-12-02T12:29:01.303112+05:30"
     }
   ]
 }
