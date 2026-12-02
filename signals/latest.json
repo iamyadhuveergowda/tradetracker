@@ -1,23 +1,23 @@
 {
-  "signal_id": "20261202-113117-BHARTIARTL",
-  "generated_at": "2026-12-02T11:31:17.602854+05:30",
-  "nifty_ltp": 25617.6,
+  "signal_id": "20261202-113317-BHARTIARTL",
+  "generated_at": "2026-12-02T11:33:17.881966+05:30",
+  "nifty_ltp": 25608.75,
   "candidates": [
     {
       "ticker": "BHARTIARTL",
       "signal": "SELL",
-      "ltp": 2060.0,
-      "stop": 2071.53,
-      "target": 2031.17,
+      "ltp": 2059.5,
+      "stop": 2071.03,
+      "target": 2030.67,
       "qty": 9,
       "indicators": {
         "rsi": 42.57,
         "atr": 7.6883,
         "atr_5m": 4.2184,
-        "vwap": 2064.68,
+        "vwap": 2064.65,
         "vol_ratio": 5.61
       },
-      "scout_reason": "NIFTY 50 -1.06% oversold for SELL; size cut 50%",
+      "scout_reason": "NIFTY 50 -1.10% oversold for SELL; size cut 50%",
       "candles_5m": [
         [
           "09:55",
@@ -176,30 +176,30 @@
           2062.8,
           2063.0,
           2058.5,
-          2060.0,
-          30716
+          2059.2,
+          50253
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-02T11:31:18.760155+05:30"
+      "outcome_at": "2026-12-02T11:33:21.877457+05:30"
     },
     {
       "ticker": "BAJFINANCE",
       "signal": "SELL",
-      "ltp": 1078.6,
-      "stop": 1085.0,
-      "target": 1062.61,
+      "ltp": 1078.3,
+      "stop": 1084.7,
+      "target": 1062.31,
       "qty": 18,
       "indicators": {
         "rsi": 36.14,
         "atr": 4.2643,
         "atr_5m": 2.2938,
-        "vwap": 1081.41,
+        "vwap": 1081.4,
         "vol_ratio": 2.97
       },
-      "scout_reason": "NIFTY 50 -1.06% oversold for SELL; size cut 50%",
+      "scout_reason": "NIFTY 50 -1.10% oversold for SELL; size cut 50%",
       "candles_5m": [
         [
           "09:55",
@@ -356,16 +356,16 @@
         [
           "11:30",
           1077.9,
-          1078.6,
+          1079.0,
           1077.0,
-          1078.4,
-          175091
+          1078.5,
+          191797
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-02T11:31:18.760175+05:30"
+      "outcome_at": "2026-12-02T11:33:21.877477+05:30"
     }
   ]
 }
