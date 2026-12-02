@@ -7726,5 +7726,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261202-135850-DIVISLAB",
+    "signal_time": "2026-12-02T13:58:50+05:30",
+    "judged_at": "2026-12-02T13:59:10+05:30",
+    "age_min": 0.3,
+    "ticker": "DIVISLAB",
+    "action": "BUY",
+    "entry": 12369.0,
+    "stop": 12293.83,
+    "target": 12556.92,
+    "qty": 1,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "206a66b379b6fa57931cb3f57df22750a7853499",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -1.09,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 63.95 suggests moderate overbought conditions, but the stock is not showing a clean breakout setup. The last 5-minute candle (13:55) closed at 12369.0, a reversal from the 13:50 high of 12395.0, indicating weak follow-through. The ATR buffer (50.11 ATR) is not being respected as a support/resistance zone, and the candle structure lacks a clear momentum shift. The target (12556.92) is 3.75 ATR away, but the stock is struggling to hold above 12380.0, a key resistance level.",
+      "sentiment": "No headline information available. Volume behavior shows a spike at 13:20 (16650) and 13:50 (14441), but the follow-through is weak, with the stock failing to sustain gains. Sector-wide prints are not visible in the data, but the NIFTY is trending lower (-1.09%), which may be weighing on the stock.",
+      "macro": "The trade direction (BUY) is counterintuitive given the late-session timing (92 minutes to close) and the broader NIFTY trend (-1.09%). Late-session entries require exceptional structure, which is absent here. The stock is not aligning with the index tape, which is a red flag for intraday trades.",
+      "risk": "Reward:risk is 2.5, which is mathematically favorable, but the stop distance (1.5 ATR) is tight, and the target (3.75 ATR away) is unlikely to be reached in the remaining 92 minutes given the current lack of momentum. No results risk is present, but the feasibility is questionable due to the time constraint and weak structure. The stock is not showing signs of a breakout, and the risk of a false move higher is elevated."
+    },
+    "rationale": "DIVISLAB fails to meet the criteria for a GO due to weak candle structure, lack of momentum, and misalignment with the broader NIFTY trend. The late-session timing and absence of a clean breakout setup make this a high-risk trade despite the favorable reward:risk ratio. SKIP with high confidence.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
