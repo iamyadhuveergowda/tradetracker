@@ -7216,5 +7216,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261202-113117-BHARTIARTL",
+    "signal_time": "2026-12-02T11:31:17+05:30",
+    "judged_at": "2026-12-02T11:31:38+05:30",
+    "age_min": 0.3,
+    "ticker": "BHARTIARTL",
+    "action": "SELL",
+    "entry": 2060.0,
+    "stop": 2071.53,
+    "target": 2031.17,
+    "qty": 9,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break below 2058.50 with follow-through volume > 200k",
+    "setup_hash": "9961a4015161173826ae8bc06941490a8dcd7d1e",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -1.06,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI (42.57) is neutral, not extreme. Candle at 11:30 (2062.8 → 2060.0) shows a bearish close but lacks strong momentum (low volume of 30716). ATR buffer (7.6883) suggests a tight stop (1.5 ATR = 2071.53), but the target (2031.17) is 3.75 ATR away—unrealistic in 239 minutes. No clear breakout/bust pattern; last 5m candle is indecisive with no follow-through.",
+      "sentiment": "No headline information available. Volume spike at 10:50 (285229) suggests prior selling exhaustion, but current volume (30716) is low for a SELL entry. Sector-wide prints not visible in data; tape shows no clear directional consensus.",
+      "macro": "NIFTY is -1.06% from session high, but late-session entries (239 minutes left) require exceptional structure. SELL aligns with index tape, but time decay and lack of momentum make this a high-risk play.",
+      "risk": "Reward:risk (2.5) is mathematically attractive, but target distance (3.75 ATR) is infeasible in remaining time (239 minutes). Stop distance (1.5 ATR) is tight, and no results risk is present. Feasibility is TIGHT due to time constraints."
+    },
+    "rationale": "BHARTIARTL SELL lacks momentum, follow-through, and time efficiency. The target is unreachable in 239 minutes (3.75 ATR), and the candle structure is weak. Requires a break below 2058.50 with volume confirmation to reconsider.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
