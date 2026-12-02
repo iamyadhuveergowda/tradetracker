@@ -7276,5 +7276,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261202-114758-EICHERMOT",
+    "signal_time": "2026-12-02T11:47:58+05:30",
+    "judged_at": "2026-12-02T11:48:19+05:30",
+    "age_min": 0.3,
+    "ticker": "EICHERMOT",
+    "action": "SELL",
+    "entry": 8055.0,
+    "stop": 8125.7,
+    "target": 7878.26,
+    "qty": 2,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "3d8f3698609b428a995f090714093eedd7ace5a5",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -1.19,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 46.67 suggests mild oversold conditions, but the candle structure lacks a clean breakdown. The last 12 candles show a choppy, sideways range (8045-8077) with no decisive follow-through below 8050. The 11:45 candle closed at 8053.5, failing to confirm a bearish reversal. ATR buffer (47.13) is tight for a SELL entry, and the stop (8125.7) is 1.5 ATR away, which is too close given the lack of momentum.",
+      "sentiment": "No headline information available. Volume behavior is inconsistent: the 11:20 candle (13,845) and 11:40 candle (15,493) show spikes, but these lack directional follow-through. The vol_ratio (2.16) is elevated but not indicative of a clear trend. Sector-wide prints are not visible in the data, and the tape does not support a short bias at this juncture.",
+      "macro": "NIFTY is down -1.19% at 25,584.6, but the time of day (223 minutes to close) is late for a short entry. Late-session entries require exceptional structure, which is absent here. The trade direction (SELL) aligns with the index tape, but the lack of momentum and follow-through makes this a high-risk proposition.",
+      "risk": "Reward:risk is 2.5, which is mathematically attractive, but the target (7878.26) is 3.75 ATR away, and with 223 minutes left, this is **FEASIBLE** but tight. The stop distance (1.5 ATR) is too close for comfort, and the lack of a clear breakdown increases the risk of a stop-hunt. No results risk is present, but the overall structure is weak for a short."
+    },
+    "rationale": "SKIP: The SELL setup on EICHERMOT lacks a clean breakdown, momentum, and follow-through. While the RSI and index tape support a short bias, the late-session timing, weak candle structure, and tight stop distance make this a high-risk trade. The target is feasible but not compelling given the lack of conviction in the setup.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
