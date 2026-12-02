@@ -2358,9 +2358,9 @@
       "risk": "Stop distance is 1.5 ATR (919.71, 4.21 pts), but the target of 904.97 requires a massive 3.75 ATR (10.53 pts) move. While R:R is theoretically 2.5, achieving a 3.75 ATR extension in 90 minutes of remaining trade is highly improbable without fresh aggressive catalysts."
     },
     "rationale": "SKIP HINDALCO sell setup. Downside momentum has stalled at 914.60, NIFTY is already down -0.99%, and demanding a 3.75 ATR drop with only 90 minutes left poses poor odds of target realization.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 1.24,
+    "outcome_at": "2026-12-02T13:30:28+05:30"
   },
   {
     "signal_id": "20261202-110646-TATASTEEL",
