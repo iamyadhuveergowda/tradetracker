@@ -7546,5 +7546,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261202-133517-GRASIM",
+    "signal_time": "2026-12-02T13:35:17+05:30",
+    "judged_at": "2026-12-02T13:35:37+05:30",
+    "age_min": 0.3,
+    "ticker": "GRASIM",
+    "action": "SELL",
+    "entry": 3120.0,
+    "stop": 3132.94,
+    "target": 3087.66,
+    "qty": 6,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "3c0a90a5c60c1d479dfa02a18d3c992677d4d693",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -1.03,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 43.91 suggests neither extreme overbought nor oversold conditions. The last 5-minute candle (13:35) is a doji with minimal range (3120.7-3120.9), indicating indecision. The 13:30 candle shows a sharp drop to 3116.6 (lowest in the last 12 candles) but closed near the high of the range (3120.7), suggesting a potential rejection. ATR buffer (1.5x) is tight, and the stop (3132.94) is well above the current price, making it vulnerable to a quick reversal. The target (3087.66) is 3.75 ATR away, which is aggressive for the remaining 115 minutes.",
+      "sentiment": "No headline information available. Volume surged in the 13:30 candle (14992), but the 13:35 candle volume collapsed to 43, signaling weak follow-through. The oversold condition of NIFTY (-1.02%) may not translate into a sustained GRASIM sell-off without further confirmation.",
+      "macro": "The SELL action is counterintuitive given the late-session timing (115 minutes left). Late-session entries require exceptional structure, which is lacking here. The index is already oversold, and a short position may face challenges if the broader market stabilizes or reverses.",
+      "risk": "Reward:risk is 2.5, which is mathematically favorable, but the stop distance (1.5 ATR) is too tight for the current volatility. The target is feasible in terms of ATR distance (3.75), but the time constraint (115 minutes) and lack of follow-through volume raise execution risk. No results risk is flagged, but the absence of news cannot be assumed to be positive."
+    },
+    "rationale": "GRASIM lacks a clean technical setup for a SELL with weak volume follow-through, a tight stop, and a late-session entry. The indecisive doji candle and lack of momentum confirmatory signals make this a high-risk proposition. Default to SKIP despite the oversold NIFTY condition.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
