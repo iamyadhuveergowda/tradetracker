@@ -1,14 +1,14 @@
 {
-  "signal_id": "20261202-110646-TATASTEEL",
-  "generated_at": "2026-12-02T11:06:46.682367+05:30",
-  "nifty_ltp": 25595.25,
+  "signal_id": "20261202-110849-TATASTEEL",
+  "generated_at": "2026-12-02T11:08:49.511273+05:30",
+  "nifty_ltp": 25589.85,
   "candidates": [
     {
       "ticker": "TATASTEEL",
       "signal": "SELL",
-      "ltp": 160.78,
-      "stop": 161.67,
-      "target": 158.56,
+      "ltp": 160.86,
+      "stop": 161.75,
+      "target": 158.64,
       "qty": 121,
       "indicators": {
         "rsi": 37.02,
@@ -17,7 +17,7 @@
         "vwap": 161.24,
         "vol_ratio": 2.3
       },
-      "scout_reason": "NIFTY 50 -1.15% oversold for SELL; size cut 50%",
+      "scout_reason": "NIFTY 50 -1.17% oversold for SELL; size cut 50%",
       "candles_5m": [
         [
           "09:30",
@@ -176,30 +176,30 @@
           160.93,
           160.93,
           160.75,
-          160.75,
-          127862
+          160.86,
+          239584
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-02T11:06:51.202613+05:30"
+      "outcome_at": "2026-12-02T11:09:04.500224+05:30"
     },
     {
       "ticker": "COALINDIA",
       "signal": "SELL",
-      "ltp": 390.7,
-      "stop": 392.58,
-      "target": 386.0,
+      "ltp": 391.2,
+      "stop": 393.08,
+      "target": 386.5,
       "qty": 49,
       "indicators": {
         "rsi": 38.16,
         "atr": 1.254,
         "atr_5m": 0.7717,
-        "vwap": 392.53,
+        "vwap": 392.46,
         "vol_ratio": 4.28
       },
-      "scout_reason": "NIFTY 50 -1.15% oversold for SELL; size cut 50%",
+      "scout_reason": "NIFTY 50 -1.17% oversold for SELL; size cut 50%",
       "candles_5m": [
         [
           "09:30",
@@ -356,16 +356,16 @@
         [
           "11:05",
           391.2,
-          391.2,
+          391.4,
           390.65,
-          390.7,
-          62375
+          391.25,
+          222116
         ]
       ],
       "stop_floor_bound": false,
-      "outcome": "dropped_other",
-      "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-02T11:06:51.202636+05:30"
+      "outcome": "executed",
+      "outcome_reason": "",
+      "outcome_at": "2026-12-02T11:09:04.500247+05:30"
     }
   ]
 }
