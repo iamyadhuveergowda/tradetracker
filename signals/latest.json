@@ -1,23 +1,23 @@
 {
-  "signal_id": "20261202-124128-BAJAJFINSV",
-  "generated_at": "2026-12-02T12:41:28.780790+05:30",
-  "nifty_ltp": 25607.9,
+  "signal_id": "20261202-124332-BAJAJFINSV",
+  "generated_at": "2026-12-02T12:43:32.214276+05:30",
+  "nifty_ltp": 25605.4,
   "candidates": [
     {
       "ticker": "BAJAJFINSV",
       "signal": "SELL",
-      "ltp": 1815.3,
-      "stop": 1825.74,
-      "target": 1789.2,
+      "ltp": 1814.4,
+      "stop": 1824.84,
+      "target": 1788.3,
       "qty": 10,
       "indicators": {
         "rsi": 49.31,
         "atr": 6.9587,
         "atr_5m": 3.2394,
-        "vwap": 1819.9,
+        "vwap": 1819.89,
         "vol_ratio": 2.5
       },
-      "scout_reason": "NIFTY 50 -1.10% oversold for SELL; size cut 50%",
+      "scout_reason": "NIFTY 50 -1.11% oversold for SELL; size cut 50%",
       "candles_5m": [
         [
           "11:05",
@@ -175,15 +175,15 @@
           "12:40",
           1815.4,
           1815.7,
-          1814.5,
-          1815.5,
-          1400
+          1814.4,
+          1815.2,
+          3448
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-02T12:41:29.882485+05:30"
+      "outcome_at": "2026-12-02T12:43:33.183262+05:30"
     }
   ]
 }
