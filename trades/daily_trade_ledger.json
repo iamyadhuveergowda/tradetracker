@@ -2660,7 +2660,7 @@
     "ticker": "COALINDIA",
     "action": "SELL",
     "qty": 49,
-    "remaining_qty": 49,
+    "remaining_qty": 0,
     "requested_qty": 49,
     "locked_margin_per_share": 78.25,
     "partial_booked": false,
@@ -2671,21 +2671,26 @@
     "open": 392.4,
     "high": 392.5,
     "low": 391.2,
-    "close": 391.05,
+    "close": 391.3,
     "time": "11:09:03",
-    "status": "OPEN ⏳",
-    "exit_price": null,
-    "net_pnl": 0.0,
+    "status": "LOSS 🔴",
+    "exit_price": 391.5,
+    "net_pnl": -66.21,
     "rationale": "BULL: Supply increase news supports downside, entry below VWAP, target within 3.8 ATR and stop tight (1.5 ATR) offering good R/R. BEAR: Target 386.5 lies 3.8 points below the session low (390.3) requiring break of morning range and stop is close, risk of early hit. VERDICT: APPROVE",
     "events": [
       {
         "time": "2026-12-02T11:09:03+05:30",
         "type": "ENTRY",
         "text": "PAPER SELL 49 @ ₹391.25"
+      },
+      {
+        "time": "2026-12-02T15:10:40+05:30",
+        "type": "EXIT",
+        "text": "15:10 square-off: 49 @ ₹391.50, net ₹-66.21"
       }
     ],
     "mode": "PAPER",
-    "last_price": 391.05,
+    "last_price": 391.5,
     "atr": 1.254,
     "target_booked": false,
     "breakeven_set": false,
@@ -2697,10 +2702,21 @@
     "stop_atr_mult": 1.5,
     "rvol": 0.72,
     "rule_version": "v14",
-    "entry_brokerage_remaining": 20.0,
-    "charges": {},
-    "pnl_by_date": {},
+    "entry_brokerage_remaining": 0.0,
+    "charges": {
+      "brokerage": 40.0,
+      "exchange": 1.14,
+      "sebi": 0.04,
+      "stt": 4.79,
+      "stamp": 0.58,
+      "gst": 7.41,
+      "total": 53.96
+    },
+    "pnl_by_date": {
+      "2026-12-02": -66.21
+    },
     "orders": {},
-    "breakeven_price": 389.65
+    "breakeven_price": 389.65,
+    "exit_time": "2026-12-02T15:10:40+05:30"
   }
 ]
