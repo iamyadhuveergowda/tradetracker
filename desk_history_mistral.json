@@ -7486,5 +7486,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261202-132049-JSWSTEEL",
+    "signal_time": "2026-12-02T13:20:49+05:30",
+    "judged_at": "2026-12-02T13:21:10+05:30",
+    "age_min": 0.3,
+    "ticker": "JSWSTEEL",
+    "action": "SELL",
+    "entry": 1318.0,
+    "stop": 1324.34,
+    "target": 1302.16,
+    "qty": 14,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break below 1317.8 with follow-through volume > 30k",
+    "setup_hash": "673abc08b49392a4004cca065a14146aa799b42d",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.96,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 43.15 suggests neither extreme overbought nor oversold. The last 5m candle (13:20) closed at 1317.8, the lowest in the last 12 candles, but lacks a clear breakout or breakdown structure. The 13:15 candle shows a strong bearish close (1318.3) after a high of 1321.3, but the 13:20 candle is a doji-like indecision candle with minimal volume (5031). ATR buffer (4.2245) suggests a stop at 1324.34 is reasonable, but the target (1302.16) is 3.75 ATR away, which is aggressive for 130 minutes left. The tape shows no clear momentum shift yet.",
+      "sentiment": "No headline information available. Volume behavior is mixed: the 12:40-12:50 candles show strong buying (21220, 16712), but the 13:15 candle (28486) suggests a late-session profit-booking or distribution phase. The vol_ratio (2.07) is elevated but not extreme. No clear sector-wide prints visible in the data.",
+      "macro": "NIFTY is down -0.95% at 25647.7, but JSWSTEEL’s SELL action is counterintuitive in a late-session index rally attempt (130 minutes left). Late-session entries require exceptional structure, which is lacking here. The index is still in a choppy phase, and a SELL in a metal stock may not align with broader tape behavior unless a clear breakdown occurs.",
+      "risk": "Reward:risk is 2.5, which is mathematically appealing, but the target (1302.16) is 3.75 ATR away, and with only 130 minutes left, this is a TIGHT feasibility. Stop distance (1.5 ATR) is reasonable, but the lack of follow-through volume and clear momentum makes this a high-risk setup. No results_risk identified, but the late-session timing adds to the risk."
+    },
+    "rationale": "JSWSTEEL’s SELL setup lacks conviction due to weak candle structure, absence of follow-through volume, and misalignment with the late-session index tape. The target is TIGHT for the remaining time (130 minutes), and the trigger requires a break below 1317.8 with volume > 30k to validate. Defaulting to SKIP unless exceptional structure emerges.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
