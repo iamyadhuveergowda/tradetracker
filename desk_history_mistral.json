@@ -7516,5 +7516,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261202-133058-HEROMOTOCO",
+    "signal_time": "2026-12-02T13:30:58+05:30",
+    "judged_at": "2026-12-02T13:31:23+05:30",
+    "age_min": 0.4,
+    "ticker": "HEROMOTOCO",
+    "action": "SELL",
+    "entry": 5374.0,
+    "stop": 5409.56,
+    "target": 5285.11,
+    "qty": 3,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break below 5367.0 with volume > 20k and RSI < 40",
+    "setup_hash": "cc1fb893e7f36bb4498a7611968bd357ec8382f9",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -1.01,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI (47.46) is neutral, not oversold. The 13:30 candle shows a bullish engulfing pattern (close at 5375.5 after a low of 5367.0), rejecting the SELL thesis. ATR buffer (1.5x) is tight, but the stop (5409.56) is too far from current price (5375.5) to be actionable. No clear momentum breakdown; last 5m candle closed near high, indicating buying pressure.",
+      "sentiment": "No headline information available. Volume spike at 13:10 (19094) and 13:15 (23984) suggests sector-wide participation, but the 13:25 candle (17028 volume) closed at 5367.0, a rejection level. Follow-through is lacking for a SELL; tape shows indecision rather than distribution.",
+      "macro": "NIFTY is -1.01% from session highs, but the time-to-close (120 mins) is too short for a SELL setup. Late-session entries require exceptional structure, and this lacks it. The index tape is not showing a clear downtrend; Hero MotoCorp’s move is isolated without broader sector weakness.",
+      "risk": "Target (5285.11) is 3.75 ATR away, but with only 120 mins left, feasibility is questionable. Stop distance (1.5 ATR) is too wide for a SELL in this liquidity regime. No results risk, but the lack of momentum and weak follow-through elevates risk of a false breakdown. Reward:risk (2.5) is mathematically appealing, but execution risk is high."
+    },
+    "rationale": "Hero MotoCorp’s SELL setup fails on technical (bullish engulfing at 13:30), sentiment (no clear distribution), and macro (late-session indecision). The trigger requires a break below 5367.0 with volume > 20k and RSI < 40, which hasn’t materialized. Feasibility is tight (3.75 ATR in 120 mins), and the stop is too distant. SKIP unless structure improves dramatically.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
