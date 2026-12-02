@@ -7246,5 +7246,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261202-113523-KOTAKBANK",
+    "signal_time": "2026-12-02T11:35:23+05:30",
+    "judged_at": "2026-12-02T11:35:41+05:30",
+    "age_min": 0.3,
+    "ticker": "KOTAKBANK",
+    "action": "SELL",
+    "entry": 515.25,
+    "stop": 517.9,
+    "target": 508.63,
+    "qty": 37,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "b7c9799e9d7ccb2730c3154327268e0b6d078e30",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -1.09,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 39.71 suggests oversold conditions, but the last 5-minute candle (11:35) is a doji with minimal range (515.25-515.15), indicating indecision. The stock has been consolidating between 514.05 and 516.50 since 10:40, with no clear breakout or breakdown. ATR buffer (1.7665) is not being meaningfully tested, and the stop (517.9) is placed well above the recent highs, reducing risk-reward efficiency. The target (508.63) is 3.75 ATR away, which is aggressive for the remaining 235 minutes (4.75 hours).",
+      "sentiment": "No headline information available. Volume behavior shows a spike at 11:30 (516,502) but no follow-through into the 11:35 candle, suggesting lack of conviction. The vol_ratio (3.4) is elevated but not extreme, and the stock is not showing sector-wide leadership or lagging prints.",
+      "macro": "NIFTY is down -1.09% at 25611.6, but the time of day (11:35) is not ideal for late-session shorts. The index is likely to see increased volatility as it approaches the 15:30 close, and a short entry here risks being caught in a late-session reversal or gap. The trade direction (SELL) aligns with the index tape but lacks macro tailwinds.",
+      "risk": "Reward:risk is 2.5, which is mathematically favorable but relies on a sharp move to 508.63 in 235 minutes. The stop distance (1.5 ATR) is tight, and the target distance (3.75 ATR) is aggressive for the remaining time. No results risk is present, but the lack of clear momentum and the late-session timing increase execution risk. Feasibility is not flagged, but the target is TIGHT given the time left."
+    },
+    "rationale": "KOTAKBANK shows oversold RSI and a late-session short signal, but the technical structure is weak (doji candle, consolidation), sentiment lacks conviction (no follow-through on volume spike), and the macro environment is unfavorable for late-session shorts. The reward:risk is mathematically attractive but relies on an aggressive move in limited time. Default to SKIP due to lack of clarity and timing risks.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
