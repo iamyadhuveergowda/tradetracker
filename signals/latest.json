@@ -1,23 +1,23 @@
 {
-  "signal_id": "20261202-112659-BAJFINANCE",
-  "generated_at": "2026-12-02T11:26:59.530781+05:30",
-  "nifty_ltp": 25601.6,
+  "signal_id": "20261202-112907-BAJFINANCE",
+  "generated_at": "2026-12-02T11:29:07.406170+05:30",
+  "nifty_ltp": 25598.8,
   "candidates": [
     {
       "ticker": "BAJFINANCE",
       "signal": "SELL",
-      "ltp": 1077.7,
-      "stop": 1083.95,
-      "target": 1062.08,
+      "ltp": 1078.1,
+      "stop": 1084.35,
+      "target": 1062.48,
       "qty": 18,
       "indicators": {
         "rsi": 37.97,
         "atr": 4.1646,
         "atr_5m": 2.3472,
-        "vwap": 1081.6,
+        "vwap": 1081.59,
         "vol_ratio": 1.7
       },
-      "scout_reason": "NIFTY 50 -1.13% oversold for SELL; size cut 50%",
+      "scout_reason": "NIFTY 50 -1.14% oversold for SELL; size cut 50%",
       "candles_5m": [
         [
           "09:50",
@@ -176,30 +176,30 @@
           1078.7,
           1078.7,
           1077.3,
-          1077.7,
-          277918
+          1078.0,
+          307728
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-02T11:27:07.289720+05:30"
+      "outcome_at": "2026-12-02T11:29:08.672192+05:30"
     },
     {
       "ticker": "NTPC",
       "signal": "SELL",
-      "ltp": 325.25,
-      "stop": 326.92,
-      "target": 321.08,
+      "ltp": 325.95,
+      "stop": 327.62,
+      "target": 321.78,
       "qty": 59,
       "indicators": {
         "rsi": 43.7,
         "atr": 1.1122,
         "atr_5m": 0.6741,
-        "vwap": 325.88,
+        "vwap": 325.91,
         "vol_ratio": 3.03
       },
-      "scout_reason": "NIFTY 50 -1.13% oversold for SELL; size cut 50%",
+      "scout_reason": "NIFTY 50 -1.14% oversold for SELL; size cut 50%",
       "candles_5m": [
         [
           "09:50",
@@ -356,23 +356,23 @@
         [
           "11:25",
           325.35,
-          325.55,
-          325.25,
-          325.25,
-          81188
+          326.1,
+          325.2,
+          326.05,
+          490516
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
-      "outcome_reason": "DISTRIBUTION: heaviest volume bar at 11:05 had volume 352267 and closed at 325.9, opposite to SELL direction",
-      "outcome_at": "2026-12-02T11:27:07.289741+05:30"
+      "outcome_reason": "scout: omitted from LLM output",
+      "outcome_at": "2026-12-02T11:29:08.672211+05:30"
     },
     {
       "ticker": "TECHM",
       "signal": "SELL",
-      "ltp": 904.25,
-      "stop": 910.53,
-      "target": 888.56,
+      "ltp": 904.05,
+      "stop": 910.33,
+      "target": 888.36,
       "qty": 21,
       "indicators": {
         "rsi": 37.2,
@@ -381,7 +381,7 @@
         "vwap": 905.44,
         "vol_ratio": 2.66
       },
-      "scout_reason": "NIFTY 50 -1.13% oversold for SELL; size cut 50%",
+      "scout_reason": "NIFTY 50 -1.14% oversold for SELL; size cut 50%",
       "candles_5m": [
         [
           "09:50",
@@ -540,21 +540,21 @@
           903.7,
           904.8,
           903.7,
-          904.1,
-          3929
+          904.0,
+          9063
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-02T11:27:07.289750+05:30"
+      "outcome_at": "2026-12-02T11:29:08.672219+05:30"
     },
     {
       "ticker": "BEL",
       "signal": "SELL",
-      "ltp": 414.75,
-      "stop": 417.01,
-      "target": 409.1,
+      "ltp": 415.0,
+      "stop": 417.26,
+      "target": 409.35,
       "qty": 47,
       "indicators": {
         "rsi": 42.18,
@@ -563,7 +563,7 @@
         "vwap": 415.37,
         "vol_ratio": 1.76
       },
-      "scout_reason": "NIFTY 50 -1.13% oversold for SELL; size cut 50%",
+      "scout_reason": "NIFTY 50 -1.14% oversold for SELL; size cut 50%",
       "candles_5m": [
         [
           "09:50",
@@ -720,16 +720,16 @@
         [
           "11:25",
           414.65,
-          414.9,
+          415.2,
           414.6,
-          414.8,
-          104197
+          415.05,
+          198208
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-02T11:27:07.289757+05:30"
+      "outcome_at": "2026-12-02T11:29:08.672225+05:30"
     }
   ]
 }
