@@ -7606,5 +7606,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261202-134133-SBILIFE",
+    "signal_time": "2026-12-02T13:41:33+05:30",
+    "judged_at": "2026-12-02T13:42:01+05:30",
+    "age_min": 0.5,
+    "ticker": "SBILIFE",
+    "action": "SELL",
+    "entry": 1842.0,
+    "stop": 1850.77,
+    "target": 1820.06,
+    "qty": 10,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break below 1841.20 with follow-through volume > 20k",
+    "setup_hash": "55ca2294fe3991d3de30be269915dac1f950003f",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -1.16,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 36.25 suggests oversold territory, but the last 12 candles show erratic momentum with no clear breakout or breakdown. The 13:30 candle (1847.5 → 1841.4) is a violent rejection, but the 13:40 candle (1840.2 → 1841.0) lacks conviction. ATR buffer (5.85) is tight for a SELL entry; stop at 1850.77 is 1.5 ATR away, but the target (1820.06) is 3.75 ATR away—unrealistic in 109 minutes. Candle structure is choppy, not a clean setup.",
+      "sentiment": "No headline information available. Volume spikes at 13:10 (28,745) and 13:30 (24,963) suggest distribution, but no clear follow-through into the SELL zone. Sector-wide prints are not visible in the data.",
+      "macro": "NIFTY is -1.15% from session highs, but late-session entries (109 minutes left) require exceptional structure. The SELL action is counterintuitive to the index’s late-day exhaustion; index is likely consolidating or reversing near close.",
+      "risk": "Reward:risk of 2.5 is mathematically appealing, but the target is **INFEASIBLE** (3.75 ATR in 109 minutes is unattainable for a stock this volatile). Stop distance (1.5 ATR) is reasonable, but the lack of follow-through volume and erratic tape make this a high-risk setup. No results risk, but the tape shows no conviction for a SELL."
+    },
+    "rationale": "SKIP: Choppy tape, no clean breakdown, and **INFEASIBLE** target distance (3.75 ATR in 109 minutes). Requires a decisive break below 1841.20 with volume > 20k to reconsider—even then, macro context (late-session index exhaustion) remains a headwind.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
