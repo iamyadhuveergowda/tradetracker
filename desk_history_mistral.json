@@ -7306,5 +7306,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261202-121259-BRITANNIA",
+    "signal_time": "2026-12-02T12:12:59+05:30",
+    "judged_at": "2026-12-02T12:13:21+05:30",
+    "age_min": 0.4,
+    "ticker": "BRITANNIA",
+    "action": "SELL",
+    "entry": 4884.0,
+    "stop": 4914.59,
+    "target": 4807.52,
+    "qty": 3,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break below 4875.1 (12:05 low) with follow-through volume > 20k",
+    "setup_hash": "80a49a118db1fbe45e4360f762237174d9f6098d",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -1.22,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 41.06 suggests oversold but not extreme. Candle structure shows choppy action with no clear momentum: 12:00-12:10 range-bound between 4882-4900, no follow-through on 12:05 breakdown. ATR buffer (20.3951) is wide, but entry at 4884.0 is not near a meaningful structure (e.g., 12:05 low of 4882.0). Stop at 4914.59 is 1.5 ATR away, but target (4807.52) is 3.75 ATR away—unrealistic in 198 minutes (3.3 hours).",
+      "sentiment": "No headline information available. Volume behavior is inconsistent: 12:00 spike (16507) suggests short-covering or profit-taking, but 12:05-12:10 volume (13967, 10155) lacks conviction. Sector-wide prints not visible in data; no clear tape-driven sentiment.",
+      "macro": "NIFTY is -1.27% from spot (25565.05), but late-session entries (198 minutes left) require exceptional structure. SELL aligns with index direction, but lack of follow-through on breakdowns (e.g., 12:05 low) raises macro skepticism.",
+      "risk": "Reward:risk of 2.5 is mathematically appealing, but target distance (3.75 ATR) is infeasible in remaining time (198 minutes). Stop distance (1.5 ATR) is reasonable, but entry lacks confirmation. No results risk, but late-session liquidity is thin. Feasibility is TIGHT due to time constraints."
+    },
+    "rationale": "SKIP Britannia SELL: No clean breakdown structure, target unreachable in 198 minutes (3.75 ATR vs. 3.3-hour window), and volume lacks conviction. Valid only on a confirmed break below 4875.1 with follow-through volume > 20k—structure not present at signal time.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
