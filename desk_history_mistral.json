@@ -8000,5 +8000,37 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261203-111030-BHARTIARTL",
+    "signal_time": "2026-12-03T11:10:30+05:30",
+    "judged_at": "2026-12-03T11:10:51+05:30",
+    "age_min": 0.3,
+    "ticker": "POWERGRID",
+    "action": "SELL",
+    "entry": 266.8,
+    "stop": 268.73,
+    "target": 261.97,
+    "qty": 146,
+    "verdict": "SKIP",
+    "confidence": null,
+    "filter": "SELL_FILTER_REGIME",
+    "raw_verdict": null,
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.18,
+    "setup_hash": "0be7ef315f95e3b7d462b6f801e24698f6391ca6",
+    "trigger": "",
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "",
+      "sentiment": "",
+      "macro": "",
+      "risk": "SELL filtered: NIFTY 50 day -0.18% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
+    },
+    "rationale": "SELL filtered: NIFTY 50 day -0.18% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
