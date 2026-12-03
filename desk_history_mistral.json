@@ -8128,5 +8128,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261203-114124-DRREDDY",
+    "signal_time": "2026-12-03T11:41:24+05:30",
+    "judged_at": "2026-12-03T11:41:42+05:30",
+    "age_min": 0.3,
+    "ticker": "DRREDDY",
+    "action": "BUY",
+    "entry": 1382.4,
+    "stop": 1373.85,
+    "target": 1403.77,
+    "qty": 14,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break above 1384.30 with follow-through volume > 60k",
+    "setup_hash": "1287b20e62acd7ff43aca8d0af5ba3254ba6a19d",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.32,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 60.08 is neutral; ATR buffer (1.5x) is tight for a late-session entry. The last 5-minute candle (11:40) is a doji with low volume (11,790), suggesting indecision. The 11:35 candle shows a bullish engulfing pattern but lacks follow-through. Target (1403.77) is 3.75 ATRs away, which is aggressive for 229 minutes left. No clear momentum breakout yet.",
+      "sentiment": "No headline information available. Volume ratio (2.13) is elevated but not exceptional; sector-wide prints are not visible in the data. The tape shows no clear follow-through on the breakout attempt.",
+      "macro": "NIFTY is trending lower (-0.32%), and late-session entries require exceptional structure. This trade direction (BUY) is counter to the index tape and time of day (229 minutes to close).",
+      "risk": "Reward:risk is 2.5, but the stop distance (1.5 ATR) is tight, and the target is unlikely to be reached in the remaining time (229 minutes). Feasibility is not flagged as INFEASIBLE, but the structure is weak for a late-session entry. No results risk identified."
+    },
+    "rationale": "SKIP DRREDDY due to weak late-session structure, lack of follow-through volume, and counter-trend index bias. Requires a break above 1384.30 with volume > 60k to reconsider.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
