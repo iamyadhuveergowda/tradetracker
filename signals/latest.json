@@ -1,196 +1,14 @@
 {
-  "signal_id": "20261203-124153-EICHERMOT",
-  "generated_at": "2026-12-03T12:41:53.844171+05:30",
-  "nifty_ltp": 25529.05,
+  "signal_id": "20261203-124411-DRREDDY",
+  "generated_at": "2026-12-03T12:44:11.467392+05:30",
+  "nifty_ltp": 25507.55,
   "candidates": [
-    {
-      "ticker": "EICHERMOT",
-      "signal": "BUY",
-      "ltp": 8120.0,
-      "stop": 8074.62,
-      "target": 8233.44,
-      "qty": 2,
-      "indicators": {
-        "rsi": 51.08,
-        "atr": 30.2506,
-        "atr_5m": 15.3289,
-        "vwap": 8114.42,
-        "vol_ratio": 2.2
-      },
-      "scout_reason": "NIFTY 50 -0.55% trending; BUY size cut 50%",
-      "candles_5m": [
-        [
-          "11:05",
-          8114.0,
-          8120.0,
-          8111.0,
-          8115.0,
-          4853
-        ],
-        [
-          "11:10",
-          8116.5,
-          8128.0,
-          8100.0,
-          8125.5,
-          6919
-        ],
-        [
-          "11:15",
-          8124.0,
-          8150.0,
-          8121.0,
-          8144.0,
-          7416
-        ],
-        [
-          "11:20",
-          8142.0,
-          8142.0,
-          8118.0,
-          8125.5,
-          4881
-        ],
-        [
-          "11:25",
-          8125.5,
-          8138.5,
-          8125.0,
-          8137.0,
-          5931
-        ],
-        [
-          "11:30",
-          8136.0,
-          8153.5,
-          8127.0,
-          8127.0,
-          11690
-        ],
-        [
-          "11:35",
-          8127.0,
-          8135.0,
-          8125.0,
-          8130.5,
-          9284
-        ],
-        [
-          "11:40",
-          8133.0,
-          8137.5,
-          8122.0,
-          8122.0,
-          6212
-        ],
-        [
-          "11:45",
-          8122.0,
-          8128.5,
-          8116.5,
-          8119.0,
-          3763
-        ],
-        [
-          "11:50",
-          8118.0,
-          8128.5,
-          8111.5,
-          8125.0,
-          5845
-        ],
-        [
-          "11:55",
-          8125.0,
-          8126.5,
-          8117.0,
-          8126.5,
-          6674
-        ],
-        [
-          "12:00",
-          8121.0,
-          8124.0,
-          8106.5,
-          8119.5,
-          4762
-        ],
-        [
-          "12:05",
-          8119.0,
-          8131.0,
-          8112.5,
-          8131.0,
-          5224
-        ],
-        [
-          "12:10",
-          8130.0,
-          8130.0,
-          8125.0,
-          8125.0,
-          3719
-        ],
-        [
-          "12:15",
-          8125.0,
-          8129.5,
-          8123.0,
-          8128.0,
-          1660
-        ],
-        [
-          "12:20",
-          8127.5,
-          8130.0,
-          8120.5,
-          8123.5,
-          3303
-        ],
-        [
-          "12:25",
-          8123.0,
-          8130.0,
-          8121.5,
-          8126.0,
-          3513
-        ],
-        [
-          "12:30",
-          8127.5,
-          8130.5,
-          8114.5,
-          8117.0,
-          4097
-        ],
-        [
-          "12:35",
-          8113.5,
-          8121.5,
-          8104.5,
-          8119.5,
-          12510
-        ],
-        [
-          "12:40",
-          8116.5,
-          8121.0,
-          8116.5,
-          8120.0,
-          1312
-        ]
-      ],
-      "stop_floor_bound": false,
-      "outcome": "dropped_other",
-      "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-03T12:42:01.534007+05:30"
-    },
     {
       "ticker": "DRREDDY",
       "signal": "BUY",
-      "ltp": 1380.8,
-      "stop": 1373.09,
-      "target": 1400.09,
+      "ltp": 1381.1,
+      "stop": 1373.39,
+      "target": 1400.39,
       "qty": 14,
       "indicators": {
         "rsi": 55.05,
@@ -199,7 +17,7 @@
         "vwap": 1379.58,
         "vol_ratio": 2.15
       },
-      "scout_reason": "NIFTY 50 -0.55% trending; BUY size cut 50%",
+      "scout_reason": "NIFTY 50 -0.63% trending; BUY size cut 50%",
       "candles_5m": [
         [
           "11:05",
@@ -356,32 +174,32 @@
         [
           "12:40",
           1380.1,
-          1381.1,
+          1381.4,
           1380.0,
-          1381.1,
-          2096
+          1380.6,
+          7748
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
-      "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-03T12:42:01.534026+05:30"
+      "outcome_reason": "DISTRIBUTION: heaviest volume bar in last 6 candles at 12:35 (vol 53720) closed near the high (1380.3) indicating supply against BUY direction",
+      "outcome_at": "2026-12-03T12:44:18.438159+05:30"
     },
     {
       "ticker": "SHRIRAMFIN",
       "signal": "SELL",
-      "ltp": 913.0,
-      "stop": 917.48,
-      "target": 901.81,
-      "qty": 42,
+      "ltp": 912.85,
+      "stop": 917.33,
+      "target": 901.66,
+      "qty": 21,
       "indicators": {
         "rsi": 36.53,
         "atr": 2.9833,
         "atr_5m": 1.5918,
-        "vwap": 917.21,
+        "vwap": 917.13,
         "vol_ratio": 3.66
       },
-      "scout_reason": "NIFTY BEARISH, sector FINANCIAL SERVICES BEARISH",
+      "scout_reason": "NIFTY 50 -0.63% oversold for SELL; size cut 50%",
       "candles_5m": [
         [
           "11:05",
@@ -538,16 +356,16 @@
         [
           "12:40",
           912.75,
-          913.4,
+          913.5,
           912.3,
-          913.1,
-          23200
+          912.7,
+          54193
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
-      "outcome_reason": "DISTRIBUTION: heaviest volume bar in last 6 candles (121557 at 12:35) shows low 911.45 and close 912.75, absorbing lows against SELL direction",
-      "outcome_at": "2026-12-03T12:42:01.534034+05:30"
+      "outcome_reason": "scout: omitted from LLM output",
+      "outcome_at": "2026-12-03T12:44:18.438184+05:30"
     }
   ]
 }
