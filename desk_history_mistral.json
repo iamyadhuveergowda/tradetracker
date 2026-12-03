@@ -8158,5 +8158,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261203-123205-JSWSTEEL",
+    "signal_time": "2026-12-03T12:32:05+05:30",
+    "judged_at": "2026-12-03T12:32:30+05:30",
+    "age_min": 0.4,
+    "ticker": "JSWSTEEL",
+    "action": "SELL",
+    "entry": 1307.9,
+    "stop": 1315.79,
+    "target": 1288.18,
+    "qty": 29,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "dd91ff211921ab07131830f40fbaeee3ffc09d3e",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.56,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 43.76 suggests neither overbought nor oversold conditions. The last 5-minute candle (12:25-12:30) shows a doji-like structure with minimal range (1308.1-1307.3), indicating indecision. The ATR buffer (5.2592) is not violated by the stop (1315.79), but the target (1288.18) is 3.75 ATR away, which is aggressive for a late-session short. Volume ratio (2.41) is elevated but not exceptional. The setup lacks clear momentum or follow-through.",
+      "sentiment": "No headline information available. Volume behavior shows a spike at 11:55 (28,006) and 12:25 (37,052), but no clear sector-wide follow-through. The metal sector is labeled bearish, but the tape lacks conviction in the short direction.",
+      "macro": "NIFTY is bearish, aligning with the short bias. However, with 178 minutes left in the session, late-session entries require exceptional structure. The index tape may not provide enough tailwind for a short to play out in this timeframe.",
+      "risk": "Reward:risk of 2.5 is mathematically appealing, but the target distance (3.75 ATR) is tight for a short with only 178 minutes left. Stop distance (1.5 ATR) is reasonable, but the lack of momentum and indecisive candle structure increases the risk of a false break. No results risk identified, but the late-session timing is a significant hurdle."
+    },
+    "rationale": "JSWSTEEL short is skipped due to lack of clear momentum, indecisive candle structure, and late-session timing. The target is tight (3.75 ATR) with only 178 minutes left, and the setup does not justify the risk despite the sector and index bias.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
