@@ -1,23 +1,23 @@
 {
-  "signal_id": "20261203-140530-ICICIBANK",
-  "generated_at": "2026-12-03T14:05:30.066390+05:30",
-  "nifty_ltp": 25613.55,
+  "signal_id": "20261203-140743-ICICIBANK",
+  "generated_at": "2026-12-03T14:07:43.772988+05:30",
+  "nifty_ltp": 25602.65,
   "candidates": [
     {
       "ticker": "ICICIBANK",
       "signal": "SELL",
-      "ltp": 1640.1,
-      "stop": 1647.95,
-      "target": 1620.47,
+      "ltp": 1639.0,
+      "stop": 1646.85,
+      "target": 1619.37,
       "qty": 23,
       "indicators": {
         "rsi": 40.19,
         "atr": 5.2356,
         "atr_5m": 2.8991,
-        "vwap": 1646.86,
+        "vwap": 1646.81,
         "vol_ratio": 4.17
       },
-      "scout_reason": "NIFTY NEUTRAL, sector BANK BEARISH",
+      "scout_reason": "NIFTY BEARISH, sector BANK BEARISH",
       "candles_5m": [
         [
           "12:30",
@@ -174,32 +174,32 @@
         [
           "14:05",
           1640.2,
-          1640.2,
-          1640.0,
-          1640.1,
-          4660
+          1640.4,
+          1639.0,
+          1639.0,
+          61334
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-03T14:05:38.473203+05:30"
+      "outcome_at": "2026-12-03T14:07:53.363121+05:30"
     },
     {
       "ticker": "SBILIFE",
       "signal": "SELL",
-      "ltp": 1830.0,
-      "stop": 1839.01,
-      "target": 1807.48,
+      "ltp": 1830.5,
+      "stop": 1839.51,
+      "target": 1807.98,
       "qty": 21,
       "indicators": {
         "rsi": 46.3,
         "atr": 6.0044,
         "atr_5m": 2.927,
-        "vwap": 1833.26,
+        "vwap": 1833.24,
         "vol_ratio": 1.53
       },
-      "scout_reason": "NIFTY NEUTRAL, sector LIFE INSURANCE NEUTRAL",
+      "scout_reason": "NIFTY BEARISH, sector LIFE INSURANCE NEUTRAL",
       "candles_5m": [
         [
           "12:30",
@@ -356,32 +356,32 @@
         [
           "14:05",
           1829.5,
-          1830.0,
-          1829.1,
-          1830.0,
-          932
+          1830.8,
+          1829.0,
+          1830.1,
+          5160
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-03T14:05:38.473226+05:30"
+      "outcome_at": "2026-12-03T14:07:53.363145+05:30"
     },
     {
       "ticker": "EICHERMOT",
       "signal": "BUY",
-      "ltp": 8150.5,
-      "stop": 8109.17,
-      "target": 8253.83,
-      "qty": 4,
+      "ltp": 8146.5,
+      "stop": 8105.17,
+      "target": 8249.83,
+      "qty": 2,
       "indicators": {
         "rsi": 59.97,
         "atr": 27.5535,
         "atr_5m": 13.4742,
-        "vwap": 8118.39,
+        "vwap": 8118.85,
         "vol_ratio": 3.18
       },
-      "scout_reason": "NIFTY NEUTRAL, sector AUTO NEUTRAL",
+      "scout_reason": "NIFTY 50 -0.26% trending; BUY size cut 50%",
       "candles_5m": [
         [
           "12:30",
@@ -539,15 +539,197 @@
           "14:05",
           8151.0,
           8152.0,
-          8150.5,
-          8150.5,
-          180
+          8144.5,
+          8146.0,
+          5929
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
-      "outcome_reason": "DISTRIBUTION: heaviest volume bar (13,219) in last 6 candles at 14:00 showed supply into highs (high 8153.0, close 8150.5) against BUY direction; TIME_DECAY: target distance 103.33 exceeds 1.5*expecte",
-      "outcome_at": "2026-12-03T14:05:38.473235+05:30"
+      "outcome_reason": "DISTRIBUTION: heaviest volume bar in last 6 candles at 14:00 (vol 13219) showed supply into highs, price closed below high, opposing BUY; TIME_DECAY: target distance 103.33 exceeds 1.5×expected travel",
+      "outcome_at": "2026-12-03T14:07:53.363154+05:30"
+    },
+    {
+      "ticker": "TATACONSUM",
+      "signal": "BUY",
+      "ltp": 1127.1,
+      "stop": 1121.72,
+      "target": 1140.56,
+      "qty": 17,
+      "indicators": {
+        "rsi": 53.92,
+        "atr": 3.5892,
+        "atr_5m": 1.7389,
+        "vwap": 1122.02,
+        "vol_ratio": 2.02
+      },
+      "scout_reason": "NIFTY 50 -0.26% trending; BUY size cut 50%",
+      "candles_5m": [
+        [
+          "12:30",
+          1124.7,
+          1125.0,
+          1122.9,
+          1123.0,
+          5796
+        ],
+        [
+          "12:35",
+          1123.4,
+          1123.4,
+          1121.6,
+          1122.4,
+          5349
+        ],
+        [
+          "12:40",
+          1122.9,
+          1122.9,
+          1121.6,
+          1121.6,
+          8358
+        ],
+        [
+          "12:45",
+          1122.0,
+          1123.6,
+          1121.6,
+          1122.8,
+          10536
+        ],
+        [
+          "12:50",
+          1122.8,
+          1122.9,
+          1121.7,
+          1122.2,
+          4123
+        ],
+        [
+          "12:55",
+          1122.1,
+          1123.4,
+          1122.0,
+          1123.3,
+          2367
+        ],
+        [
+          "13:00",
+          1123.3,
+          1124.1,
+          1122.9,
+          1124.1,
+          3835
+        ],
+        [
+          "13:05",
+          1124.0,
+          1125.0,
+          1123.5,
+          1124.3,
+          9783
+        ],
+        [
+          "13:10",
+          1124.3,
+          1128.0,
+          1123.3,
+          1127.8,
+          44099
+        ],
+        [
+          "13:15",
+          1128.0,
+          1129.4,
+          1127.6,
+          1128.4,
+          14139
+        ],
+        [
+          "13:20",
+          1128.8,
+          1129.9,
+          1128.4,
+          1129.3,
+          9682
+        ],
+        [
+          "13:25",
+          1129.7,
+          1130.8,
+          1128.9,
+          1130.1,
+          15166
+        ],
+        [
+          "13:30",
+          1130.1,
+          1130.5,
+          1128.9,
+          1130.4,
+          9125
+        ],
+        [
+          "13:35",
+          1130.4,
+          1130.5,
+          1129.1,
+          1129.3,
+          10224
+        ],
+        [
+          "13:40",
+          1129.9,
+          1130.3,
+          1129.0,
+          1130.2,
+          11768
+        ],
+        [
+          "13:45",
+          1129.6,
+          1129.9,
+          1127.1,
+          1127.9,
+          19483
+        ],
+        [
+          "13:50",
+          1127.5,
+          1128.0,
+          1127.3,
+          1127.4,
+          9941
+        ],
+        [
+          "13:55",
+          1127.9,
+          1127.9,
+          1126.1,
+          1126.7,
+          10828
+        ],
+        [
+          "14:00",
+          1127.3,
+          1127.3,
+          1127.0,
+          1127.1,
+          21221
+        ],
+        [
+          "14:05",
+          1127.3,
+          1127.3,
+          1126.4,
+          1127.1,
+          4128
+        ]
+      ],
+      "stop_floor_bound": false,
+      "outcome": "dropped_other",
+      "outcome_reason": "scout: omitted from LLM output",
+      "outcome_at": "2026-12-03T14:07:53.363162+05:30"
     }
   ]
 }
