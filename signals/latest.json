@@ -1,18 +1,18 @@
 {
-  "signal_id": "20261203-104742-COALINDIA",
-  "generated_at": "2026-12-03T10:47:42.210744+05:30",
-  "nifty_ltp": 25576.05,
+  "signal_id": "20261203-104951-COALINDIA",
+  "generated_at": "2026-12-03T10:49:51.039914+05:30",
+  "nifty_ltp": 25568.5,
   "candidates": [
     {
       "ticker": "COALINDIA",
       "signal": "SELL",
       "ltp": 390.5,
-      "stop": 392.36,
-      "target": 385.86,
+      "stop": 392.32,
+      "target": 385.94,
       "qty": 99,
       "indicators": {
         "rsi": 46.84,
-        "atr": 1.2367,
+        "atr": 1.2166,
         "atr_5m": 0.763,
         "vwap": 392.05,
         "vol_ratio": 3.16
@@ -175,15 +175,15 @@
           "10:45",
           390.6,
           390.7,
-          390.4,
+          390.3,
           390.5,
-          6584
+          10442
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-03T10:47:43.246947+05:30"
+      "outcome_at": "2026-12-03T10:49:51.969011+05:30"
     }
   ]
 }
