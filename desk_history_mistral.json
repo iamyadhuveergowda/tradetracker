@@ -7878,5 +7878,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261203-104453-BHARTIARTL",
+    "signal_time": "2026-12-03T10:44:53+05:30",
+    "judged_at": "2026-12-03T10:45:13+05:30",
+    "age_min": 0.3,
+    "ticker": "BHARTIARTL",
+    "action": "SELL",
+    "entry": 2025.1,
+    "stop": 2035.63,
+    "target": 1998.79,
+    "qty": 19,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "5fb24b504f373cbf6bcb45a394b45aaa253a83d4",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.35,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 35.91 suggests oversold conditions, but the last 5-minute candle (10:40) closed at 2025.0 with a low of 2024.2, showing weak follow-through. The 10:30 candle was a strong bullish candle (close at 2029.9, high at 2029.9), but the subsequent candles have failed to sustain momentum. ATR buffer (1.5x) is tight, and the stop-loss (2035.63) is above the recent highs, making it vulnerable to a quick reversal. The target (1998.79) is 3.75 ATR away, which is aggressive for the remaining 286 minutes (4.77 hours).",
+      "sentiment": "No headline information available. Volume behavior shows a spike at 10:30 (194319) but has since tapered off. Telecom sector prints are neutral per the scout reason, but the lack of follow-through in the last few candles suggests weak sector-wide participation.",
+      "macro": "NIFTY is bearish, which aligns with the SELL action. However, the time of day (10:44 IST) is early in the session, and late-session entries typically require exceptional structure. The index is at 25580.5, and a SELL entry on a stock with weak follow-through in a neutral sector is risky without a clear macro catalyst.",
+      "risk": "Reward:risk is 2.5, which is favorable, but the target distance (3.75 ATR) is tight for the time remaining (286 minutes). The stop-loss is only 1.5 ATR away, which is too close given the volatility in the last 12 candles (e.g., 10:30 candle range: 2022.0–2029.9). No results risk, but the lack of follow-through and early-session timing increase the risk of a false break."
+    },
+    "rationale": "SKIP due to weak follow-through in the last few candles, tight stop-loss, and early-session timing despite favorable RSI and macro alignment. The target is aggressive for the remaining time, and the lack of sector-wide momentum increases the risk of a false move.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
