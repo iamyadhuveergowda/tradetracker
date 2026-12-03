@@ -2709,5 +2709,37 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261203-133852-GRASIM",
+    "signal_time": "2026-12-03T13:38:52+05:30",
+    "judged_at": "2026-12-03T13:41:55+05:30",
+    "age_min": 3.0,
+    "ticker": "GRASIM",
+    "action": "SELL",
+    "entry": 3048.1,
+    "stop": 3062.6,
+    "target": 3011.85,
+    "qty": 12,
+    "verdict": "SKIP",
+    "confidence": null,
+    "filter": "SELL_FILTER_REGIME",
+    "raw_verdict": null,
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.25,
+    "setup_hash": "3b2b45d9212c286342b1328c91c2bbebf4d5f4ad",
+    "trigger": "",
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "",
+      "sentiment": "",
+      "macro": "",
+      "risk": "SELL filtered: NIFTY 50 day -0.25% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
+    },
+    "rationale": "SELL filtered: NIFTY 50 day -0.25% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
