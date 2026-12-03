@@ -1,20 +1,20 @@
 {
-  "signal_id": "20261203-111235-BHARTIARTL",
-  "generated_at": "2026-12-03T11:12:35.105960+05:30",
-  "nifty_ltp": 25620.5,
+  "signal_id": "20261203-111439-BHARTIARTL",
+  "generated_at": "2026-12-03T11:14:39.052636+05:30",
+  "nifty_ltp": 25639.5,
   "candidates": [
     {
       "ticker": "BHARTIARTL",
       "signal": "SELL",
-      "ltp": 2024.9,
-      "stop": 2035.47,
-      "target": 1998.48,
+      "ltp": 2027.2,
+      "stop": 2037.77,
+      "target": 2000.78,
       "qty": 19,
       "indicators": {
         "rsi": 35.2,
         "atr": 7.0451,
         "atr_5m": 4.2338,
-        "vwap": 2030.21,
+        "vwap": 2030.22,
         "vol_ratio": 1.86
       },
       "scout_reason": "NIFTY NEUTRAL, sector TELECOM NEUTRAL",
@@ -174,16 +174,16 @@
         [
           "11:10",
           2024.4,
-          2025.3,
+          2028.0,
           2024.0,
-          2024.9,
-          24143
+          2028.0,
+          45950
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-03T11:12:39.073133+05:30"
+      "outcome_at": "2026-12-03T11:14:43.187168+05:30"
     },
     {
       "ticker": "POWERGRID",
@@ -196,7 +196,7 @@
         "rsi": 44.07,
         "atr": 1.2884,
         "atr_5m": 0.7109,
-        "vwap": 268.49,
+        "vwap": 268.48,
         "vol_ratio": 3.31
       },
       "scout_reason": "NIFTY NEUTRAL, sector ENERGY NEUTRAL",
@@ -357,22 +357,22 @@
           "11:10",
           266.9,
           266.95,
-          266.6,
-          266.85,
-          13666
+          266.55,
+          266.55,
+          34570
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-03T11:12:39.073153+05:30"
+      "outcome_at": "2026-12-03T11:14:43.187188+05:30"
     },
     {
       "ticker": "COALINDIA",
       "signal": "SELL",
-      "ltp": 390.05,
-      "stop": 391.91,
-      "target": 385.4,
+      "ltp": 390.15,
+      "stop": 392.01,
+      "target": 385.5,
       "qty": 99,
       "indicators": {
         "rsi": 41.99,
@@ -538,16 +538,16 @@
         [
           "11:10",
           389.65,
-          390.1,
+          390.25,
           389.65,
-          390.0,
-          129313
+          390.2,
+          142346
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-03T11:12:39.073161+05:30"
+      "outcome_at": "2026-12-03T11:14:43.187196+05:30"
     }
   ]
 }
