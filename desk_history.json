@@ -2388,9 +2388,9 @@
       "risk": "Target of 158.56 lies 3.75 ATR away (2.22 pts), while stop of 161.67 sits 1.5 ATR (0.89 pts) above entry. Reward-to-risk is acceptable at 2.49, but target reachability is constrained by the 160.20 base and oversold macro backdrop across 264 minutes remaining."
     },
     "rationale": "TATASTEEL rebounded from 160.21 to 161.35 and is currently caught mid-range at 160.75. With NIFTY already -1.15% down and oversold, initiating a short here carries poor location; skip unless 160.20 breaks cleanly.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-03T18:08:27+05:30"
   },
   {
     "signal_id": "20261202-110646-TATASTEEL",
@@ -2418,9 +2418,9 @@
       "risk": "Stop at 392.58 provides a logical 1.5 ATR buffer above the 392.50 high. However, the 386.00 target requires a 3.75 ATR (4.70 pts) move in an already stretched index tape, colliding first with 390.30 support."
     },
     "rationale": "COALINDIA showed a high-volume rejection at 392.50, but entering a short at 390.70 places the trade right on top of immediate support at 390.30 in an oversold NIFTY (-1.15%). Skip until support yields.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-03T18:08:27+05:30"
   },
   {
     "signal_id": "20261203-094646-MARUTI",
@@ -2450,9 +2450,9 @@
       "risk": "SELL filtered: NIFTY 50 day +0.04% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day +0.04% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-03T18:08:27+05:30"
   },
   {
     "signal_id": "20261203-110046-SBILIFE",
@@ -2482,9 +2482,9 @@
       "risk": "SELL filtered: NIFTY 50 day -0.24% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day -0.24% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": -0.13,
+    "outcome_at": "2026-12-03T18:08:27+05:30"
   },
   {
     "signal_id": "20261203-110617-BRITANNIA",
@@ -2514,9 +2514,9 @@
       "risk": "SELL filtered: NIFTY 50 day -0.16% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day -0.16% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": -0.71,
+    "outcome_at": "2026-12-03T18:08:27+05:30"
   },
   {
     "signal_id": "20261203-111030-BHARTIARTL",
@@ -2546,9 +2546,9 @@
       "risk": "SELL filtered: NIFTY 50 day -0.18% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day -0.18% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-03T18:08:27+05:30"
   },
   {
     "signal_id": "20261203-111030-BHARTIARTL",
@@ -2578,9 +2578,9 @@
       "risk": "SELL filtered: NIFTY 50 day -0.18% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day -0.18% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.93,
+    "outcome_at": "2026-12-03T18:08:27+05:30"
   },
   {
     "signal_id": "20261203-111235-BHARTIARTL",
@@ -2610,9 +2610,9 @@
       "risk": "SELL filtered: NIFTY 50 day -0.23% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day -0.23% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.13,
+    "outcome_at": "2026-12-03T18:08:27+05:30"
   },
   {
     "signal_id": "20261203-111645-TCS",
@@ -2642,9 +2642,9 @@
       "risk": "SELL filtered: NIFTY 50 day -0.12% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day -0.12% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.23,
+    "outcome_at": "2026-12-03T18:08:27+05:30"
   },
   {
     "signal_id": "20261203-111645-TCS",
@@ -2674,9 +2674,9 @@
       "risk": "SELL filtered: NIFTY 50 day -0.12% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day -0.12% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-03T18:08:27+05:30"
   },
   {
     "signal_id": "20261203-112051-TATASTEEL",
@@ -2706,9 +2706,9 @@
       "risk": "SELL filtered: NIFTY 50 day -0.12% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day -0.12% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": -0.21,
+    "outcome_at": "2026-12-03T18:08:27+05:30"
   },
   {
     "signal_id": "20261203-133852-GRASIM",
@@ -2738,9 +2738,9 @@
       "risk": "SELL filtered: NIFTY 50 day -0.25% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day -0.25% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.71,
+    "outcome_at": "2026-12-03T18:08:27+05:30"
   },
   {
     "signal_id": "20261203-141207-ICICIBANK",
@@ -2770,8 +2770,8 @@
       "risk": "SELL filtered: NIFTY 50 day -0.24% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day -0.24% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.59,
+    "outcome_at": "2026-12-03T18:08:27+05:30"
   }
 ]
