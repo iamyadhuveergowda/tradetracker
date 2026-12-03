@@ -1,20 +1,20 @@
 {
-  "signal_id": "20261203-105153-BRITANNIA",
-  "generated_at": "2026-12-03T10:51:53.398648+05:30",
+  "signal_id": "20261203-105355-BRITANNIA",
+  "generated_at": "2026-12-03T10:53:55.776913+05:30",
   "nifty_ltp": 25576.05,
   "candidates": [
     {
       "ticker": "BRITANNIA",
       "signal": "SELL",
-      "ltp": 4812.2,
-      "stop": 4841.6,
-      "target": 4738.69,
+      "ltp": 4810.6,
+      "stop": 4840.0,
+      "target": 4737.09,
       "qty": 8,
       "indicators": {
         "rsi": 37.53,
         "atr": 19.6023,
         "atr_5m": 12.1033,
-        "vwap": 4826.65,
+        "vwap": 4826.16,
         "vol_ratio": 2.48
       },
       "scout_reason": "NIFTY BEARISH, sector FMCG BEARISH",
@@ -176,14 +176,14 @@
           4816.9,
           4818.0,
           4809.6,
-          4812.0,
-          17957
+          4810.1,
+          18975
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-03T10:51:56.219312+05:30"
+      "outcome_at": "2026-12-03T10:53:56.602898+05:30"
     }
   ]
 }
