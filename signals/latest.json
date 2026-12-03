@@ -1,202 +1,20 @@
 {
-  "signal_id": "20261203-140743-ICICIBANK",
-  "generated_at": "2026-12-03T14:07:43.772988+05:30",
-  "nifty_ltp": 25602.65,
+  "signal_id": "20261203-140956-SBILIFE",
+  "generated_at": "2026-12-03T14:09:56.306953+05:30",
+  "nifty_ltp": 25601.25,
   "candidates": [
-    {
-      "ticker": "ICICIBANK",
-      "signal": "SELL",
-      "ltp": 1639.0,
-      "stop": 1646.85,
-      "target": 1619.37,
-      "qty": 23,
-      "indicators": {
-        "rsi": 40.19,
-        "atr": 5.2356,
-        "atr_5m": 2.8991,
-        "vwap": 1646.81,
-        "vol_ratio": 4.17
-      },
-      "scout_reason": "NIFTY BEARISH, sector BANK BEARISH",
-      "candles_5m": [
-        [
-          "12:30",
-          1639.0,
-          1639.7,
-          1637.8,
-          1637.8,
-          71913
-        ],
-        [
-          "12:35",
-          1637.9,
-          1639.9,
-          1637.0,
-          1639.7,
-          145627
-        ],
-        [
-          "12:40",
-          1639.7,
-          1641.0,
-          1638.1,
-          1638.2,
-          300962
-        ],
-        [
-          "12:45",
-          1638.3,
-          1639.0,
-          1637.3,
-          1639.0,
-          104964
-        ],
-        [
-          "12:50",
-          1638.9,
-          1639.3,
-          1637.7,
-          1639.2,
-          147576
-        ],
-        [
-          "12:55",
-          1639.3,
-          1641.0,
-          1639.1,
-          1640.8,
-          50555
-        ],
-        [
-          "13:00",
-          1640.6,
-          1642.3,
-          1639.5,
-          1641.0,
-          136730
-        ],
-        [
-          "13:05",
-          1641.0,
-          1644.3,
-          1640.6,
-          1642.7,
-          153462
-        ],
-        [
-          "13:10",
-          1643.0,
-          1644.4,
-          1641.8,
-          1642.4,
-          204412
-        ],
-        [
-          "13:15",
-          1642.3,
-          1643.0,
-          1641.4,
-          1641.5,
-          80113
-        ],
-        [
-          "13:20",
-          1641.4,
-          1642.3,
-          1639.0,
-          1642.1,
-          281640
-        ],
-        [
-          "13:25",
-          1641.9,
-          1644.5,
-          1641.9,
-          1643.5,
-          98101
-        ],
-        [
-          "13:30",
-          1643.9,
-          1646.0,
-          1643.0,
-          1645.1,
-          113663
-        ],
-        [
-          "13:35",
-          1645.6,
-          1646.8,
-          1644.5,
-          1644.9,
-          81229
-        ],
-        [
-          "13:40",
-          1645.0,
-          1645.5,
-          1642.2,
-          1644.1,
-          423804
-        ],
-        [
-          "13:45",
-          1643.9,
-          1644.0,
-          1642.0,
-          1642.8,
-          80877
-        ],
-        [
-          "13:50",
-          1642.8,
-          1644.0,
-          1642.4,
-          1643.3,
-          140342
-        ],
-        [
-          "13:55",
-          1643.3,
-          1643.5,
-          1638.7,
-          1641.0,
-          197572
-        ],
-        [
-          "14:00",
-          1641.1,
-          1641.4,
-          1637.0,
-          1640.0,
-          709397
-        ],
-        [
-          "14:05",
-          1640.2,
-          1640.4,
-          1639.0,
-          1639.0,
-          61334
-        ]
-      ],
-      "stop_floor_bound": false,
-      "outcome": "dropped_other",
-      "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-03T14:07:53.363121+05:30"
-    },
     {
       "ticker": "SBILIFE",
       "signal": "SELL",
-      "ltp": 1830.5,
-      "stop": 1839.51,
-      "target": 1807.98,
+      "ltp": 1831.4,
+      "stop": 1840.41,
+      "target": 1808.88,
       "qty": 21,
       "indicators": {
         "rsi": 46.3,
         "atr": 6.0044,
         "atr_5m": 2.927,
-        "vwap": 1833.24,
+        "vwap": 1833.22,
         "vol_ratio": 1.53
       },
       "scout_reason": "NIFTY BEARISH, sector LIFE INSURANCE NEUTRAL",
@@ -356,32 +174,32 @@
         [
           "14:05",
           1829.5,
-          1830.8,
+          1832.0,
           1829.0,
-          1830.1,
-          5160
+          1830.7,
+          10176
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-03T14:07:53.363145+05:30"
+      "outcome_at": "2026-12-03T14:10:04.541372+05:30"
     },
     {
       "ticker": "EICHERMOT",
       "signal": "BUY",
-      "ltp": 8146.5,
-      "stop": 8105.17,
-      "target": 8249.83,
+      "ltp": 8144.0,
+      "stop": 8102.67,
+      "target": 8247.33,
       "qty": 2,
       "indicators": {
         "rsi": 59.97,
         "atr": 27.5535,
         "atr_5m": 13.4742,
-        "vwap": 8118.85,
+        "vwap": 8118.89,
         "vol_ratio": 3.18
       },
-      "scout_reason": "NIFTY 50 -0.26% trending; BUY size cut 50%",
+      "scout_reason": "NIFTY 50 -0.27% trending; BUY size cut 50%",
       "candles_5m": [
         [
           "12:30",
@@ -539,31 +357,31 @@
           "14:05",
           8151.0,
           8152.0,
-          8144.5,
-          8146.0,
-          5929
+          8142.0,
+          8144.0,
+          6926
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
-      "outcome_reason": "DISTRIBUTION: heaviest volume bar in last 6 candles at 14:00 (vol 13219) showed supply into highs, price closed below high, opposing BUY; TIME_DECAY: target distance 103.33 exceeds 1.5×expected travel",
-      "outcome_at": "2026-12-03T14:07:53.363154+05:30"
+      "outcome_reason": "TIME_DECAY: target distance 103.33 exceeds 1.5*expected_travel 82.67",
+      "outcome_at": "2026-12-03T14:10:04.541393+05:30"
     },
     {
       "ticker": "TATACONSUM",
       "signal": "BUY",
-      "ltp": 1127.1,
-      "stop": 1121.72,
-      "target": 1140.56,
+      "ltp": 1127.3,
+      "stop": 1121.92,
+      "target": 1140.76,
       "qty": 17,
       "indicators": {
         "rsi": 53.92,
         "atr": 3.5892,
         "atr_5m": 1.7389,
-        "vwap": 1122.02,
+        "vwap": 1122.04,
         "vol_ratio": 2.02
       },
-      "scout_reason": "NIFTY 50 -0.26% trending; BUY size cut 50%",
+      "scout_reason": "NIFTY 50 -0.27% trending; BUY size cut 50%",
       "candles_5m": [
         [
           "12:30",
@@ -722,14 +540,14 @@
           1127.3,
           1127.3,
           1126.4,
-          1127.1,
-          4128
+          1127.3,
+          6211
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-03T14:07:53.363162+05:30"
+      "outcome_at": "2026-12-03T14:10:04.541402+05:30"
     }
   ]
 }
