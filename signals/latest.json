@@ -1,20 +1,20 @@
 {
-  "signal_id": "20261203-111645-TCS",
-  "generated_at": "2026-12-03T11:16:45.844525+05:30",
-  "nifty_ltp": 25632.3,
+  "signal_id": "20261203-111847-TCS",
+  "generated_at": "2026-12-03T11:18:47.521072+05:30",
+  "nifty_ltp": 25638.9,
   "candidates": [
     {
       "ticker": "TCS",
       "signal": "SELL",
-      "ltp": 2503.5,
-      "stop": 2518.8,
-      "target": 2465.26,
+      "ltp": 2501.8,
+      "stop": 2517.1,
+      "target": 2463.56,
       "qty": 15,
       "indicators": {
         "rsi": 39.59,
         "atr": 10.1983,
         "atr_5m": 5.6007,
-        "vwap": 2515.54,
+        "vwap": 2515.47,
         "vol_ratio": 1.89
       },
       "scout_reason": "NIFTY NEUTRAL, sector IT BEARISH",
@@ -174,29 +174,29 @@
         [
           "11:15",
           2503.8,
-          2503.9,
-          2503.0,
-          2503.5,
-          3762
+          2504.4,
+          2500.7,
+          2501.8,
+          10539
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-03T11:16:49.117860+05:30"
+      "outcome_at": "2026-12-03T11:18:50.653184+05:30"
     },
     {
       "ticker": "ULTRACEMCO",
       "signal": "SELL",
-      "ltp": 12123.0,
-      "stop": 12188.07,
-      "target": 11960.33,
+      "ltp": 12126.0,
+      "stop": 12191.07,
+      "target": 11963.33,
       "qty": 3,
       "indicators": {
         "rsi": 36.13,
         "atr": 43.3794,
         "atr_5m": 25.2907,
-        "vwap": 12160.71,
+        "vwap": 12160.58,
         "vol_ratio": 2.03
       },
       "scout_reason": "NIFTY NEUTRAL, sector CEMENT NEUTRAL",
@@ -356,16 +356,16 @@
         [
           "11:15",
           12131.0,
-          12136.0,
+          12137.0,
           12123.0,
-          12126.0,
-          205
+          12130.0,
+          773
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-03T11:16:49.117880+05:30"
+      "outcome_at": "2026-12-03T11:18:50.653204+05:30"
     }
   ]
 }
