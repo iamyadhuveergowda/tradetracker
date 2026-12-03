@@ -1,14 +1,14 @@
 {
-  "signal_id": "20261203-124623-BHARTIARTL",
-  "generated_at": "2026-12-03T12:46:23.175352+05:30",
-  "nifty_ltp": 25491.45,
+  "signal_id": "20261203-124829-BHARTIARTL",
+  "generated_at": "2026-12-03T12:48:29.118684+05:30",
+  "nifty_ltp": 25489.45,
   "candidates": [
     {
       "ticker": "BHARTIARTL",
       "signal": "SELL",
-      "ltp": 2019.9,
-      "stop": 2030.31,
-      "target": 1993.87,
+      "ltp": 2021.5,
+      "stop": 2031.91,
+      "target": 1995.47,
       "qty": 9,
       "indicators": {
         "rsi": 44.58,
@@ -174,29 +174,29 @@
         [
           "12:45",
           2021.3,
-          2021.9,
+          2022.2,
           2019.7,
-          2019.7,
-          20878
+          2021.5,
+          34277
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-03T12:46:24.647157+05:30"
+      "outcome_at": "2026-12-03T12:48:30.380712+05:30"
     },
     {
       "ticker": "ULTRACEMCO",
       "signal": "SELL",
-      "ltp": 12092.0,
-      "stop": 12148.46,
-      "target": 11950.86,
+      "ltp": 12093.0,
+      "stop": 12149.46,
+      "target": 11951.86,
       "qty": 1,
       "indicators": {
         "rsi": 37.67,
         "atr": 37.6378,
         "atr_5m": 17.0318,
-        "vwap": 12140.72,
+        "vwap": 12140.62,
         "vol_ratio": 4.35
       },
       "scout_reason": "NIFTY 50 -0.70% oversold for SELL; size cut 50%",
@@ -359,13 +359,13 @@
           12094.0,
           12092.0,
           12094.0,
-          922
+          1309
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-03T12:46:24.647177+05:30"
+      "outcome_at": "2026-12-03T12:48:30.380732+05:30"
     }
   ]
 }
