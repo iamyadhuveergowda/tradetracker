@@ -2741,5 +2741,37 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261203-141207-ICICIBANK",
+    "signal_time": "2026-12-03T14:12:07+05:30",
+    "judged_at": "2026-12-03T14:15:45+05:30",
+    "age_min": 3.6,
+    "ticker": "ICICIBANK",
+    "action": "SELL",
+    "entry": 1640.4,
+    "stop": 1648.25,
+    "target": 1620.77,
+    "qty": 23,
+    "verdict": "SKIP",
+    "confidence": null,
+    "filter": "SELL_FILTER_REGIME",
+    "raw_verdict": null,
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.24,
+    "setup_hash": "72d71d8d1c41cddadc0812d88d096bcb62a625c0",
+    "trigger": "",
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "",
+      "sentiment": "",
+      "macro": "",
+      "risk": "SELL filtered: NIFTY 50 day -0.24% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
+    },
+    "rationale": "SELL filtered: NIFTY 50 day -0.24% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
