@@ -8248,5 +8248,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261203-124623-BHARTIARTL",
+    "signal_time": "2026-12-03T12:46:23+05:30",
+    "judged_at": "2026-12-03T12:46:44+05:30",
+    "age_min": 0.4,
+    "ticker": "BHARTIARTL",
+    "action": "SELL",
+    "entry": 2019.9,
+    "stop": 2030.31,
+    "target": 1993.87,
+    "qty": 9,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "42703ebf54d71db1554fa0d789cc67ee719bf5c5",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.69,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI (44.58) is neutral, not extreme. Candle structure shows a choppy tape with no clear momentum: the last 5m candle (12:45) is a doji-like indecision candle, and the 12:40 candle (entry price 2021.0) is a shooting star with a long lower wick, suggesting rejection. ATR buffer (6.94) is not violated, and the stop (2030.31) is placed above the recent highs, which is illogical for a SELL. The target (1993.87) is 3.75 ATR away, but the lack of follow-through on the downside (e.g., no sustained volume-driven decline) makes this a chase setup.",
+      "sentiment": "No headline information available. Volume behavior is inconsistent: the 12:40 candle saw a spike (299011), but it was a failed breakout. The vol_ratio (2.72) is elevated but not extreme, and there is no clear sector-wide downside momentum in the tape. The NIFTY is down -0.70%, but this stock is not leading the decline.",
+      "macro": "Late-session SELL entries require exceptional structure, especially with 164 minutes left. The NIFTY is already in negative territory, and this trade direction (SELL) aligns with the index tape, but the lack of conviction in the stock’s downside momentum (no clear breakout or follow-through) makes this a high-risk macro play. The time of day favors consolidation over directional trades.",
+      "risk": "Reward:risk (2.5) is mathematically attractive, but the stop distance (1.5 ATR) is too tight given the choppy tape. The target (1993.87) is reachable in time (3.75 ATR in 164 minutes is feasible), but the lack of a clear trigger (e.g., break of 2019.7 with volume) makes this speculative. No results_risk, but the volatility profile suggests this is a low-probability setup."
+    },
+    "rationale": "SKIP: The SELL setup on BHARTIARTL lacks conviction due to choppy tape, no clear momentum, and inconsistent volume behavior. The stop placement is illogical for a SELL, and the late-session timing does not justify the trade. Even if the target is reachable in time, the absence of a high-probability trigger (e.g., a breakout with volume) makes this a low-confidence play. Default to skepticism.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
