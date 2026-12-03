@@ -2581,5 +2581,37 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261203-111235-BHARTIARTL",
+    "signal_time": "2026-12-03T11:12:35+05:30",
+    "judged_at": "2026-12-03T11:13:03+05:30",
+    "age_min": 0.5,
+    "ticker": "COALINDIA",
+    "action": "SELL",
+    "entry": 390.05,
+    "stop": 391.91,
+    "target": 385.4,
+    "qty": 99,
+    "verdict": "SKIP",
+    "confidence": null,
+    "filter": "SELL_FILTER_REGIME",
+    "raw_verdict": null,
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.23,
+    "setup_hash": "920cef6791ad28c7bc4e58aef8deaadd1b08c919",
+    "trigger": "",
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "",
+      "sentiment": "",
+      "macro": "",
+      "risk": "SELL filtered: NIFTY 50 day -0.23% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
+    },
+    "rationale": "SELL filtered: NIFTY 50 day -0.23% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
