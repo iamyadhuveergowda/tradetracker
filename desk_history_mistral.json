@@ -8308,5 +8308,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261203-135109-LTIM",
+    "signal_time": "2026-12-03T13:51:09+05:30",
+    "judged_at": "2026-12-03T13:51:29+05:30",
+    "age_min": 0.3,
+    "ticker": "LTIM",
+    "action": "SELL",
+    "entry": 4178.1,
+    "stop": 4204.31,
+    "target": 4112.57,
+    "qty": 9,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "7c88af7552df269d4db6605428bdbc9a62028b0f",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.27,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 43.27 suggests moderate bearish momentum, but the recent candle structure (13:45) shows a sharp drop from 4189.4 to 4176.7 (12.7 points) with high volume (3282), indicating a potential exhaustion move. The 13:50 candle closed at 4179.6 with minimal range (2.6 points), suggesting indecision. The stop at 4204.31 is 1.5 ATR (~17.48) away, which is tight for a late-session short given the volatility spike in the 13:45 candle. The target of 4112.57 is 3.75 ATR away, a 2.5:1 reward:risk ratio, but the time-to-close (99 minutes) may not suffice for a full retracement given the current lack of follow-through.",
+      "sentiment": "No headline information available. Volume behavior shows a spike in the 13:45 candle (3282 vs. average ~1000-2000), but the 13:50 candle volume dropped to 155, signaling potential profit-taking or hesitation. The IT sector appears weak, but LTIM’s specific tape lacks clear follow-through for a short entry at this juncture.",
+      "macro": "The NIFTY is bearish, and the IT sector is also bearish, aligning with the short thesis. However, late-session entries require exceptional structure, and LTIM’s current candle action (13:50) lacks conviction. The index is trading at 25595.65, and a short in LTIM must justify its divergence from the broader tape’s momentum.",
+      "risk": "The stop is tight (1.5 ATR), and the target is feasible in time (99 minutes), but the lack of follow-through on the 13:50 candle and the volatility spike in the 13:45 candle introduce execution risk. No earnings risk is present (results_risk: empty). The reward:risk ratio is mathematically favorable, but the structure is not compelling for a late-session short."
+    },
+    "rationale": "LTIM’s short setup lacks conviction due to indecisive candle action (13:50) and weak follow-through despite a bearish IT sector and NIFTY. The tight stop and lack of clear momentum make this a high-risk, low-reward proposition in the remaining 99 minutes. SKIP unless a break below 4177.0 (13:50 low) with volume confirms bearish intent.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
