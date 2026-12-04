@@ -1,20 +1,20 @@
 {
-  "signal_id": "20261204-123604-TCS",
-  "generated_at": "2026-12-04T12:36:04.428037+05:30",
-  "nifty_ltp": 25705.8,
+  "signal_id": "20261204-123810-TCS",
+  "generated_at": "2026-12-04T12:38:10.723522+05:30",
+  "nifty_ltp": 25702.35,
   "candidates": [
     {
       "ticker": "TCS",
       "signal": "BUY",
-      "ltp": 2546.0,
-      "stop": 2528.05,
-      "target": 2590.87,
+      "ltp": 2546.4,
+      "stop": 2528.45,
+      "target": 2591.27,
       "qty": 15,
       "indicators": {
         "rsi": 54.8,
         "atr": 11.9659,
         "atr_5m": 6.7521,
-        "vwap": 2543.96,
+        "vwap": 2543.97,
         "vol_ratio": 2.12
       },
       "scout_reason": "NIFTY NEUTRAL, sector IT BULLISH",
@@ -174,16 +174,16 @@
         [
           "12:35",
           2544.0,
-          2547.0,
+          2548.7,
           2544.0,
-          2546.0,
-          5575
+          2546.4,
+          23345
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
-      "outcome_reason": "DISTRIBUTION: heaviest volume bar in last 6 candles at 12:30 had volume 69562, high 2546.0, close 2544.0, showing supply into highs against BUY direction.",
-      "outcome_at": "2026-12-04T12:36:10.821924+05:30"
+      "outcome_reason": "scout: omitted from LLM output",
+      "outcome_at": "2026-12-04T12:38:13.834403+05:30"
     }
   ]
 }
