@@ -1,7 +1,7 @@
 {
-  "signal_id": "20261204-132709-COALINDIA",
-  "generated_at": "2026-12-04T13:27:09.495522+05:30",
-  "nifty_ltp": 25715.55,
+  "signal_id": "20261204-132907-COALINDIA",
+  "generated_at": "2026-12-04T13:29:07.506950+05:30",
+  "nifty_ltp": 25714.4,
   "candidates": [
     {
       "ticker": "COALINDIA",
@@ -176,14 +176,14 @@
           388.0,
           388.05,
           387.8,
-          387.8,
-          11312
+          387.9,
+          19466
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
-      "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-04T13:27:11.989357+05:30"
+      "outcome_reason": "INTO_WALL: entry 388.0 is 0.35 above session low 387.65, within 0.5*ATR (0.5262)",
+      "outcome_at": "2026-12-04T13:29:12.946979+05:30"
     }
   ]
 }
