@@ -8840,5 +8840,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261204-134815-TCS",
+    "signal_time": "2026-12-04T13:48:15+05:30",
+    "judged_at": "2026-12-04T13:48:40+05:30",
+    "age_min": 0.4,
+    "ticker": "HINDUNILVR",
+    "action": "BUY",
+    "entry": 2208.8,
+    "stop": 2194.81,
+    "target": 2243.77,
+    "qty": 17,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "f1d652812de53f699858998e70703d983a223f3d",
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.21,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 59.01 is neutral, not extreme. Candle structure shows a late-session breakdown: the 13:45 candle closed at 2208.7 (below the 13:40 high of 2213.9) with a wide range (2207.1-2212.7) and high volume (21892), indicating distribution. ATR buffer (9.32) suggests a tight stop (1.5 ATR = ~14.5 points), but the entry is already below the 13:40 high, signaling late-session weakness. No clear momentum reversal or bullish candle pattern (e.g., hammer, engulfing) is present.",
+      "sentiment": "No headline information available. Volume behavior shows a spike in the 13:45 candle (21892 vs. prior 5m avg ~15k), suggesting profit-taking or short-covering exhaustion. Sector-wide FMCG prints are not visible in the data, but the tape shows no follow-through on the 13:40 high (2213.9).",
+      "macro": "NIFTY is neutral, but the late-session entry (102 minutes to close) requires exceptional structure. The stock is trading below its 13:40 high and lacks alignment with the index tape, which is not showing a clear late-session rally. Late-session entries in FMCG are risky unless driven by a broader sector or index move.",
+      "risk": "Reward:risk is 2.5 (target 2243.77 from 2208.8), but the target is 3.75 ATR away, which is aggressive for the remaining time (102 minutes). Stop distance is tight (1.5 ATR), and the stock is already showing signs of weakness. No results risk, but the late-session breakdown increases the likelihood of a gap-down open or extended weakness into the close. Feasibility is empty, but the target is unlikely to be reached in the remaining time given the current structure."
+    },
+    "rationale": "HINDUNILVR lacks a clean technical setup for a late-session BUY, with a breakdown in the 13:45 candle and no follow-through on prior highs. The volume spike suggests distribution, and the macro context (NIFTY neutral) does not support a late-session FMCG play. The reward:risk ratio is mathematically attractive, but the execution risk outweighs it. SKIP unless the stock reverses sharply above 2213.9 with volume confirmation.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
