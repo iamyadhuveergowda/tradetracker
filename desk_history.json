@@ -3155,5 +3155,37 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261204-140602-M&M",
+    "signal_time": "2026-12-04T14:06:02+05:30",
+    "judged_at": "2026-12-04T14:06:22+05:30",
+    "age_min": 0.3,
+    "ticker": "M&M",
+    "action": "SELL",
+    "entry": 3385.2,
+    "stop": 3402.28,
+    "target": 3342.5,
+    "qty": 5,
+    "verdict": "SKIP",
+    "confidence": null,
+    "filter": "SELL_FILTER_REGIME",
+    "raw_verdict": null,
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.32,
+    "setup_hash": "3b977432cfff4ad3d75369aec0d8e44788da9d10",
+    "trigger": "",
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "",
+      "sentiment": "",
+      "macro": "",
+      "risk": "SELL filtered: NIFTY 50 day +0.32% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
+    },
+    "rationale": "SELL filtered: NIFTY 50 day +0.32% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
