@@ -3187,5 +3187,37 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261204-141215-BAJAJFINSV",
+    "signal_time": "2026-12-04T14:12:15+05:30",
+    "judged_at": "2026-12-04T14:12:33+05:30",
+    "age_min": 0.3,
+    "ticker": "BAJAJFINSV",
+    "action": "SELL",
+    "entry": 1782.2,
+    "stop": 1794.55,
+    "target": 1751.33,
+    "qty": 10,
+    "verdict": "SKIP",
+    "confidence": null,
+    "filter": "SELL_FILTER_REGIME",
+    "raw_verdict": null,
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.26,
+    "setup_hash": "03ee93774c74841afe84ec4de34046dca2fc5e39",
+    "trigger": "",
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "",
+      "sentiment": "",
+      "macro": "",
+      "risk": "SELL filtered: NIFTY 50 day +0.26% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
+    },
+    "rationale": "SELL filtered: NIFTY 50 day +0.26% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
