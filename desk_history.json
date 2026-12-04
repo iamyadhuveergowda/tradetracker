@@ -2965,5 +2965,37 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261204-130538-HDFCLIFE",
+    "signal_time": "2026-12-04T13:05:38+05:30",
+    "judged_at": "2026-12-04T13:07:53+05:30",
+    "age_min": 2.3,
+    "ticker": "HDFCLIFE",
+    "action": "SELL",
+    "entry": 574.4,
+    "stop": 578.67,
+    "target": 563.73,
+    "qty": 67,
+    "verdict": "SKIP",
+    "confidence": null,
+    "filter": "SELL_FILTER_REGIME",
+    "raw_verdict": null,
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.13,
+    "setup_hash": "88c5afa56397470217b0308f4b66dfbcf53e0576",
+    "trigger": "",
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "",
+      "sentiment": "",
+      "macro": "",
+      "risk": "SELL filtered: NIFTY 50 day +0.13% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
+    },
+    "rationale": "SELL filtered: NIFTY 50 day +0.13% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
