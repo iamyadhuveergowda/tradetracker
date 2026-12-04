@@ -8620,5 +8620,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261204-123604-TCS",
+    "signal_time": "2026-12-04T12:36:04+05:30",
+    "judged_at": "2026-12-04T12:36:28+05:30",
+    "age_min": 0.4,
+    "ticker": "TCS",
+    "action": "BUY",
+    "entry": 2546.0,
+    "stop": 2528.05,
+    "target": 2590.87,
+    "qty": 15,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "f3af15b9a1825b8af3dcb0efe29a0b8510f1f8b8",
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.19,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 54.8 is neutral, not extreme. The last 12 candles show a choppy, sideways structure with no clear momentum. The 12:30 candle (12:30-12:35) is a bullish engulfing, but it follows a series of lower highs and lows since 11:50, indicating weak follow-through. Volume spikes at 12:30 (69562) suggest a late attempt at momentum, but the 12:35 candle closes at 2546.0 (entry price) with no clear breakout structure. ATR buffer (11.9659) suggests a stop at 2528.05 is reasonable, but the target (2590.87) requires a 44.82-point move (~3.75 ATR) in 174 minutes, which is aggressive for a stock showing no clear intraday trend.",
+      "sentiment": "No headline information available. Volume behavior shows a late-session surge at 12:30, but the lack of follow-through in the 12:35 candle (volume drops to 5575) suggests weak conviction. Sector-wide IT prints are not visible in the data, so sentiment cannot be confirmed as broad-based.",
+      "macro": "NIFTY is neutral per scout reason, but the trade direction (BUY) aligns poorly with the index tape at this late stage (174 minutes left). Late-session entries require exceptional structure, which is absent here. The index is not showing a clear upward bias, and TCS is not leading the tape.",
+      "risk": "Reward:risk is 2.5, which is mathematically favorable, but the target distance (3.75 ATR) in 174 minutes is highly speculative. Stop distance (1.5 ATR) is tight but appropriate. No results risk, but the lack of momentum and weak candle structure make this a high-risk setup for a late-session trade. Feasibility is empty, but the target is TIGHT given the time remaining and the stock's current structure."
+    },
+    "rationale": "TCS lacks a clean technical setup, shows no broad sector-wide momentum, and the trade direction misaligns with the neutral NIFTY tape in the late session. The target is TIGHT and speculative, with no follow-through in the last candle. SKIP due to weak structure and poor macro alignment.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
