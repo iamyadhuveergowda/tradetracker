@@ -8524,5 +8524,37 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261204-112843-ONGC",
+    "signal_time": "2026-12-04T11:28:43+05:30",
+    "judged_at": "2026-12-04T11:29:01+05:30",
+    "age_min": 0.3,
+    "ticker": "ONGC",
+    "action": "SELL",
+    "entry": 221.91,
+    "stop": 222.8,
+    "target": 219.69,
+    "qty": 87,
+    "verdict": "SKIP",
+    "confidence": null,
+    "filter": "SELL_FILTER_REGIME",
+    "raw_verdict": null,
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.5,
+    "setup_hash": "dfc2964e11e5ea1d7c5359003184eccbbf9063bf",
+    "trigger": "",
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "",
+      "sentiment": "",
+      "macro": "",
+      "risk": "SELL filtered: NIFTY 50 day +0.50% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
+    },
+    "rationale": "SELL filtered: NIFTY 50 day +0.50% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
