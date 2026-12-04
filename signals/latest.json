@@ -1,20 +1,20 @@
 {
-  "signal_id": "20261204-125555-BRITANNIA",
-  "generated_at": "2026-12-04T12:55:55.681754+05:30",
-  "nifty_ltp": 25690.35,
+  "signal_id": "20261204-125807-BRITANNIA",
+  "generated_at": "2026-12-04T12:58:07.055161+05:30",
+  "nifty_ltp": 25694.25,
   "candidates": [
     {
       "ticker": "BRITANNIA",
       "signal": "BUY",
-      "ltp": 4896.0,
-      "stop": 4861.01,
-      "target": 4983.47,
+      "ltp": 4894.9,
+      "stop": 4859.56,
+      "target": 4983.25,
       "qty": 7,
       "indicators": {
         "rsi": 62.27,
-        "atr": 23.3264,
+        "atr": 23.5602,
         "atr_5m": 13.5313,
-        "vwap": 4869.15,
+        "vwap": 4869.6,
         "vol_ratio": 2.18
       },
       "scout_reason": "NIFTY NEUTRAL, sector FMCG BULLISH",
@@ -174,16 +174,16 @@
         [
           "12:55",
           4897.5,
-          4897.6,
-          4893.4,
-          4895.8,
-          523
+          4900.0,
+          4892.2,
+          4896.5,
+          5106
         ]
       ],
       "stop_floor_bound": false,
-      "outcome": "dropped_other",
-      "outcome_reason": "DISTRIBUTION: heaviest volume bar at 12:35 (vol 16868) showed supply into highs against BUY direction",
-      "outcome_at": "2026-12-04T12:56:00.763596+05:30"
+      "outcome": "dropped_sector_dedup",
+      "outcome_reason": "sector FMCG already taken",
+      "outcome_at": "2026-12-04T12:58:12.115068+05:30"
     }
   ]
 }
