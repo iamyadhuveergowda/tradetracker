@@ -8808,5 +8808,37 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261204-133638-TCS",
+    "signal_time": "2026-12-04T13:36:38+05:30",
+    "judged_at": "2026-12-04T13:37:00+05:30",
+    "age_min": 0.4,
+    "ticker": "BEL",
+    "action": "SELL",
+    "entry": 419.15,
+    "stop": 421.58,
+    "target": 413.08,
+    "qty": 93,
+    "verdict": "SKIP",
+    "confidence": null,
+    "filter": "SELL_FILTER_REGIME",
+    "raw_verdict": null,
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.25,
+    "setup_hash": "ab5fc016af1ec67a62ef06122910030019a45080",
+    "trigger": "",
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "",
+      "sentiment": "",
+      "macro": "",
+      "risk": "SELL filtered: NIFTY 50 day +0.25% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
+    },
+    "rationale": "SELL filtered: NIFTY 50 day +0.25% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
