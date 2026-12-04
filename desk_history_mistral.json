@@ -8556,5 +8556,37 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261204-114137-HINDALCO",
+    "signal_time": "2026-12-04T11:41:37+05:30",
+    "judged_at": "2026-12-04T11:41:56+05:30",
+    "age_min": 0.3,
+    "ticker": "HINDALCO",
+    "action": "SELL",
+    "entry": 904.8,
+    "stop": 909.53,
+    "target": 892.96,
+    "qty": 21,
+    "verdict": "SKIP",
+    "confidence": null,
+    "filter": "SELL_FILTER_REGIME",
+    "raw_verdict": null,
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.39,
+    "setup_hash": "0d08c8045792533c864fd6d891ad6f1c9ae1753a",
+    "trigger": "",
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "",
+      "sentiment": "",
+      "macro": "",
+      "risk": "SELL filtered: NIFTY 50 day +0.39% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
+    },
+    "rationale": "SELL filtered: NIFTY 50 day +0.39% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
