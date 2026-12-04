@@ -2725,7 +2725,7 @@
     "ticker": "TATACONSUM",
     "action": "SELL",
     "qty": 17,
-    "remaining_qty": 17,
+    "remaining_qty": 0,
     "requested_qty": 17,
     "locked_margin_per_share": 224.52,
     "partial_booked": false,
@@ -2736,21 +2736,26 @@
     "open": 1126.0,
     "high": 1126.0,
     "low": 1121.0,
-    "close": 1119.7,
+    "close": 1119.6,
     "time": "11:07:49",
-    "status": "OPEN ⏳",
-    "exit_price": null,
-    "net_pnl": 0.0,
+    "status": "LOSS 🔴",
+    "exit_price": 1120.16,
+    "net_pnl": -12.44,
     "rationale": "BULL: Entry 1122.4 is below VWAP (1125.22) and near recent swing low, with target 3.75 ATR away and expected travel 35.41 points, making the move feasible. / BEAR: Target 1105.96 lies 13.2 points below the session low (1119.2), requiring a breakout beyond the day range and the stop is only 6.58 points above entry, risking early exit. / VERDICT: APPROVE",
     "events": [
       {
         "time": "2026-12-04T11:07:49+05:30",
         "type": "ENTRY",
         "text": "PAPER SELL 17 @ ₹1122.60"
+      },
+      {
+        "time": "2026-12-04T15:10:36+05:30",
+        "type": "EXIT",
+        "text": "15:10 square-off: 17 @ ₹1120.16, net ₹-12.44"
       }
     ],
     "mode": "PAPER",
-    "last_price": 1119.7,
+    "last_price": 1120.16,
     "atr": 4.3844,
     "target_booked": false,
     "breakeven_set": false,
@@ -2762,10 +2767,21 @@
     "stop_atr_mult": 1.5,
     "rvol": 0.73,
     "rule_version": "v14",
-    "entry_brokerage_remaining": 20.0,
-    "charges": {},
-    "pnl_by_date": {},
+    "entry_brokerage_remaining": 0.0,
+    "charges": {
+      "brokerage": 40.0,
+      "exchange": 1.13,
+      "sebi": 0.04,
+      "stt": 4.77,
+      "stamp": 0.57,
+      "gst": 7.41,
+      "total": 53.92
+    },
+    "pnl_by_date": {
+      "2026-12-04": -12.44
+    },
     "orders": {},
-    "breakeven_price": 1117.87
+    "breakeven_price": 1117.87,
+    "exit_time": "2026-12-04T15:10:36+05:30"
   }
 ]
