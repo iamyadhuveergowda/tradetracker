@@ -1,14 +1,14 @@
 {
-  "signal_id": "20261204-123810-TCS",
-  "generated_at": "2026-12-04T12:38:10.723522+05:30",
-  "nifty_ltp": 25702.35,
+  "signal_id": "20261204-124015-TCS",
+  "generated_at": "2026-12-04T12:40:15.433223+05:30",
+  "nifty_ltp": 25708.0,
   "candidates": [
     {
       "ticker": "TCS",
       "signal": "BUY",
-      "ltp": 2546.4,
-      "stop": 2528.45,
-      "target": 2591.27,
+      "ltp": 2544.9,
+      "stop": 2526.95,
+      "target": 2589.77,
       "qty": 15,
       "indicators": {
         "rsi": 54.8,
@@ -175,15 +175,15 @@
           "12:35",
           2544.0,
           2548.7,
-          2544.0,
-          2546.4,
-          23345
+          2543.5,
+          2544.9,
+          35535
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-04T12:38:13.834403+05:30"
+      "outcome_at": "2026-12-04T12:40:16.618731+05:30"
     }
   ]
 }
