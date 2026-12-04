@@ -1,14 +1,14 @@
 {
-  "signal_id": "20261204-133638-TCS",
-  "generated_at": "2026-12-04T13:36:38.933463+05:30",
-  "nifty_ltp": 25708.05,
+  "signal_id": "20261204-133841-TCS",
+  "generated_at": "2026-12-04T13:38:41.093722+05:30",
+  "nifty_ltp": 25708.25,
   "candidates": [
     {
       "ticker": "TCS",
       "signal": "BUY",
-      "ltp": 2542.9,
-      "stop": 2525.88,
-      "target": 2585.46,
+      "ltp": 2544.0,
+      "stop": 2526.98,
+      "target": 2586.56,
       "qty": 15,
       "indicators": {
         "rsi": 55.63,
@@ -174,23 +174,23 @@
         [
           "13:35",
           2543.3,
-          2544.2,
+          2545.8,
           2542.9,
-          2542.9,
-          1125
+          2544.5,
+          5323
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-04T13:36:40.019959+05:30"
+      "outcome_at": "2026-12-04T13:38:44.025011+05:30"
     },
     {
       "ticker": "BEL",
       "signal": "SELL",
-      "ltp": 419.15,
-      "stop": 421.58,
-      "target": 413.08,
+      "ltp": 419.1,
+      "stop": 421.53,
+      "target": 413.03,
       "qty": 93,
       "indicators": {
         "rsi": 46.24,
@@ -356,16 +356,16 @@
         [
           "13:35",
           419.4,
-          419.45,
+          419.5,
           419.05,
-          419.1,
-          11150
+          419.3,
+          26362
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-04T13:36:40.019980+05:30"
+      "outcome_at": "2026-12-04T13:38:44.025031+05:30"
     }
   ]
 }
