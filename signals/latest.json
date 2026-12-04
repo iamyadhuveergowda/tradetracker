@@ -1,23 +1,23 @@
 {
-  "signal_id": "20261204-115148-HINDALCO",
-  "generated_at": "2026-12-04T11:51:48.935713+05:30",
-  "nifty_ltp": 25707.2,
+  "signal_id": "20261204-115400-HINDALCO",
+  "generated_at": "2026-12-04T11:54:00.030424+05:30",
+  "nifty_ltp": 25712.8,
   "candidates": [
     {
       "ticker": "HINDALCO",
       "signal": "SELL",
-      "ltp": 904.3,
-      "stop": 909.03,
-      "target": 892.46,
+      "ltp": 904.55,
+      "stop": 909.47,
+      "target": 892.26,
       "qty": 43,
       "indicators": {
         "rsi": 41.3,
-        "atr": 3.1563,
+        "atr": 3.2773,
         "atr_5m": 1.8271,
         "vwap": 906.59,
         "vol_ratio": 2.65
       },
-      "scout_reason": "NIFTY NEUTRAL, sector METAL BEARISH",
+      "scout_reason": "NIFTY BULLISH, sector METAL BEARISH",
       "candles_5m": [
         [
           "10:15",
@@ -174,16 +174,16 @@
         [
           "11:50",
           904.5,
-          904.5,
+          905.05,
           904.0,
-          904.25,
-          4836
+          904.2,
+          8067
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-04T11:51:49.883643+05:30"
+      "outcome_at": "2026-12-04T11:54:01.188898+05:30"
     }
   ]
 }
