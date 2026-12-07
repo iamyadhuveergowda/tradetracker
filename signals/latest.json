@@ -1,20 +1,20 @@
 {
-  "signal_id": "20261207-110725-HINDUNILVR",
-  "generated_at": "2026-12-07T11:07:25.608747+05:30",
-  "nifty_ltp": 25779.05,
+  "signal_id": "20261207-110928-HINDUNILVR",
+  "generated_at": "2026-12-07T11:09:28.895795+05:30",
+  "nifty_ltp": 25782.45,
   "candidates": [
     {
       "ticker": "HINDUNILVR",
       "signal": "BUY",
-      "ltp": 2219.4,
-      "stop": 2207.38,
-      "target": 2249.46,
+      "ltp": 2219.1,
+      "stop": 2207.08,
+      "target": 2249.16,
       "qty": 17,
       "indicators": {
         "rsi": 58.48,
         "atr": 8.0162,
         "atr_5m": 4.3868,
-        "vwap": 2216.95,
+        "vwap": 2216.96,
         "vol_ratio": 8.13
       },
       "scout_reason": "NIFTY BULLISH, sector FMCG BULLISH",
@@ -176,14 +176,14 @@
           2218.0,
           2219.6,
           2218.0,
-          2218.6,
-          5227
+          2219.1,
+          7650
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
-      "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-07T11:07:27.889949+05:30"
+      "outcome_reason": "INTO_WALL: entry 2219.1 is 3.4 (<0.5*ATR=4.01) below recent swing high 2222.5; STOP_IN_NOISE: stop 2207.08 is within 1*ATR (8.02) of repeatedly tested level around 2207",
+      "outcome_at": "2026-12-07T11:09:34.168382+05:30"
     }
   ]
 }
