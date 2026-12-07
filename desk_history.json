@@ -3375,5 +3375,37 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261207-112142-BAJFINANCE",
+    "signal_time": "2026-12-07T11:21:42+05:30",
+    "judged_at": "2026-12-07T11:22:00+05:30",
+    "age_min": 0.3,
+    "ticker": "BAJFINANCE",
+    "action": "SELL",
+    "entry": 1056.4,
+    "stop": 1064.39,
+    "target": 1036.43,
+    "qty": 18,
+    "verdict": "SKIP",
+    "confidence": null,
+    "filter": "SELL_FILTER_REGIME",
+    "raw_verdict": null,
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.29,
+    "setup_hash": "d713bbd7ca47105aaab5f46ae62d14f66d52fe61",
+    "trigger": "",
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "",
+      "sentiment": "",
+      "macro": "",
+      "risk": "SELL filtered: NIFTY 50 day +0.29% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
+    },
+    "rationale": "SELL filtered: NIFTY 50 day +0.29% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
