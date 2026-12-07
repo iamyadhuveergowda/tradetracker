@@ -1,7 +1,7 @@
 {
-  "signal_id": "20261207-113602-HINDUNILVR",
-  "generated_at": "2026-12-07T11:36:02.704715+05:30",
-  "nifty_ltp": 25759.8,
+  "signal_id": "20261207-113804-HINDUNILVR",
+  "generated_at": "2026-12-07T11:38:04.569915+05:30",
+  "nifty_ltp": 25756.4,
   "candidates": [
     {
       "ticker": "HINDUNILVR",
@@ -14,7 +14,7 @@
         "rsi": 57.19,
         "atr": 7.5969,
         "atr_5m": 4.1558,
-        "vwap": 2217.38,
+        "vwap": 2217.4,
         "vol_ratio": 2.8
       },
       "scout_reason": "NIFTY NEUTRAL, sector FMCG BULLISH",
@@ -174,16 +174,16 @@
         [
           "11:35",
           2220.3,
+          2220.6,
+          2218.9,
           2220.4,
-          2219.9,
-          2220.1,
-          1063
+          6044
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-07T11:36:05.529871+05:30"
+      "outcome_at": "2026-12-07T11:38:06.216811+05:30"
     }
   ]
 }
