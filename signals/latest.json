@@ -1,20 +1,20 @@
 {
-  "signal_id": "20261207-133307-KOTAKBANK",
-  "generated_at": "2026-12-07T13:33:07.546861+05:30",
-  "nifty_ltp": 25750.45,
+  "signal_id": "20261207-133515-KOTAKBANK",
+  "generated_at": "2026-12-07T13:35:15.949681+05:30",
+  "nifty_ltp": 25753.7,
   "candidates": [
     {
       "ticker": "KOTAKBANK",
       "signal": "SELL",
-      "ltp": 520.5,
-      "stop": 523.34,
-      "target": 513.4,
+      "ltp": 521.05,
+      "stop": 523.89,
+      "target": 513.95,
       "qty": 74,
       "indicators": {
         "rsi": 47.14,
         "atr": 1.894,
         "atr_5m": 0.9072,
-        "vwap": 521.37,
+        "vwap": 521.38,
         "vol_ratio": 1.65
       },
       "scout_reason": "NIFTY NEUTRAL, sector BANK BEARISH",
@@ -174,16 +174,16 @@
         [
           "13:30",
           520.0,
-          520.85,
+          521.1,
           520.0,
-          520.4,
-          164517
+          521.05,
+          216910
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
-      "outcome_reason": "DEBATE: BULL: SELL entry at 520.5 is below VWAP (521.37) with a tight stop 1.5 ATR above entry, indicating bearish bias and good risk‑reward (target 7.1 pts ≈3.75 ATR). / BEAR: Target 513.4 lies 3.5 p",
-      "outcome_at": "2026-12-07T13:33:14.681349+05:30"
+      "outcome_reason": "scout: omitted from LLM output",
+      "outcome_at": "2026-12-07T13:35:17.284029+05:30"
     }
   ]
 }
