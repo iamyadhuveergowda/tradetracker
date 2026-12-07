@@ -2855,7 +2855,7 @@
     "ticker": "ICICIBANK",
     "action": "SELL",
     "qty": 11,
-    "remaining_qty": 11,
+    "remaining_qty": 0,
     "requested_qty": 11,
     "locked_margin_per_share": 330.5,
     "partial_booked": false,
@@ -2866,37 +2866,53 @@
     "open": 1651.3,
     "high": 1652.9,
     "low": 1649.8,
-    "close": 1657.0,
+    "close": 1657.4,
     "time": "12:54:38",
-    "status": "OPEN ⏳",
-    "exit_price": null,
-    "net_pnl": 0.0,
+    "status": "LOSS 🔴",
+    "exit_price": 1658.23,
+    "net_pnl": -116.64,
     "rationale": "BULL: Sell just below VWAP (1652.6) with descending closes and heavy down‑bar volume at 12:45 supporting downside; target 1634.91 is 3.75 ATR away giving ~2.5 RRR. BEAR: Target sits 10.2 points below the session low (1645.1) requiring a break of day low and, despite 135 min left, is marginal against expected travel of 21.5 points; recent candles show price bouncing near 1650‑1652 indicating possible support. VERDICT: APPROVED",
     "events": [
       {
         "time": "2026-12-07T12:54:38+05:30",
         "type": "ENTRY",
         "text": "PAPER SELL 11 @ ₹1652.50"
+      },
+      {
+        "time": "2026-12-07T15:10:35+05:30",
+        "type": "EXIT",
+        "text": "15:10 square-off: 11 @ ₹1658.23, net ₹-116.64"
       }
     ],
     "mode": "PAPER",
-    "last_price": 1657.0,
+    "last_price": 1658.23,
     "atr": 4.7696,
     "target_booked": false,
     "breakeven_set": false,
     "mfe_r": 0.14,
-    "mae_r": -0.685,
+    "mae_r": -0.727,
     "size_tag": "short_halfsize_ab",
     "size_reason": "short_halfsize",
     "vol_ratio": 2.21,
     "stop_atr_mult": 1.5,
     "rvol": 0.53,
     "rule_version": "v14",
-    "entry_brokerage_remaining": 20.0,
-    "charges": {},
-    "pnl_by_date": {},
+    "entry_brokerage_remaining": 0.0,
+    "charges": {
+      "brokerage": 40.0,
+      "exchange": 1.08,
+      "sebi": 0.04,
+      "stt": 4.54,
+      "stamp": 0.55,
+      "gst": 7.4,
+      "total": 53.61
+    },
+    "pnl_by_date": {
+      "2026-12-07": -116.64
+    },
     "orders": {},
-    "breakeven_price": 1645.05
+    "breakeven_price": 1645.05,
+    "exit_time": "2026-12-07T15:10:35+05:30"
   },
   {
     "trade_id": "20261207132107-SUNPHARMA",
@@ -2904,7 +2920,7 @@
     "ticker": "SUNPHARMA",
     "action": "BUY",
     "qty": 20,
-    "remaining_qty": 20,
+    "remaining_qty": 0,
     "requested_qty": 20,
     "locked_margin_per_share": 382.24,
     "partial_booked": false,
@@ -2915,21 +2931,26 @@
     "open": 1908.4,
     "high": 1913.5,
     "low": 1907.0,
-    "close": 1912.0,
+    "close": 1911.4,
     "time": "13:21:07",
-    "status": "OPEN ⏳",
-    "exit_price": null,
-    "net_pnl": 0.0,
+    "status": "LOSS 🔴",
+    "exit_price": 1910.44,
+    "net_pnl": -75.87,
     "rationale": "BULL: Entry 1911.1 is just above VWAP (1907.24) with a tight stop 1902.76 (~1.5 ATR) and strong bullish momentum (RSI 64.84, high‑volume up candle at 13:15) offering ~1.9 RRR; BEAR: Target 1931.95 lies 17.9 points above the session high (1914) requiring a breakout beyond resistance and the remaining 108.9 min allows only ~20.2 points expected travel, making the target marginally beyond typical move; VERDICT: APPROVE",
     "events": [
       {
         "time": "2026-12-07T13:21:07+05:30",
         "type": "ENTRY",
         "text": "PAPER BUY 20 @ ₹1911.20"
+      },
+      {
+        "time": "2026-12-07T15:10:36+05:30",
+        "type": "EXIT",
+        "text": "15:10 square-off: 20 @ ₹1910.44, net ₹-75.87"
       }
     ],
     "mode": "PAPER",
-    "last_price": 1912.0,
+    "last_price": 1910.44,
     "atr": 5.5609,
     "target_booked": false,
     "breakeven_set": false,
@@ -2941,10 +2962,21 @@
     "stop_atr_mult": 1.5,
     "rvol": 1.05,
     "rule_version": "v14",
-    "entry_brokerage_remaining": 20.0,
-    "charges": {},
-    "pnl_by_date": {},
+    "entry_brokerage_remaining": 0.0,
+    "charges": {
+      "brokerage": 40.0,
+      "exchange": 2.27,
+      "sebi": 0.08,
+      "stt": 9.55,
+      "stamp": 1.15,
+      "gst": 7.62,
+      "total": 60.67
+    },
+    "pnl_by_date": {
+      "2026-12-07": -75.87
+    },
     "orders": {},
-    "breakeven_price": 1915.41
+    "breakeven_price": 1915.41,
+    "exit_time": "2026-12-07T15:10:36+05:30"
   }
 ]
