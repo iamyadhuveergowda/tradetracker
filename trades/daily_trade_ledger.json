@@ -2790,7 +2790,7 @@
     "ticker": "BAJFINANCE",
     "action": "SELL",
     "qty": 18,
-    "remaining_qty": 18,
+    "remaining_qty": 0,
     "requested_qty": 18,
     "locked_margin_per_share": 211.34,
     "partial_booked": false,
@@ -2801,36 +2801,52 @@
     "open": 1056.8,
     "high": 1057.4,
     "low": 1055.9,
-    "close": 1059.9,
+    "close": 1064.7,
     "time": "11:28:34",
-    "status": "OPEN ⏳",
-    "exit_price": null,
-    "net_pnl": 0.0,
+    "status": "LOSS 🔴",
+    "exit_price": 1066.29,
+    "net_pnl": -226.54,
     "rationale": "BULL: Entry near session low with decent ATR (5.33) gives room for a ~3.8 ATR move; target 19.97 points is within expected travel (39.32) and stop 8 points above entry limits risk. / BEAR: Target lies below the day low (1052.2) requiring a break of the session low and recent heavy volume at 11:15 showed buying pressure, plus a modestly bullish Nifty (+0.26%) may curb downside. / VERDICT: APPROVE",
     "events": [
       {
         "time": "2026-12-07T11:28:34+05:30",
         "type": "ENTRY",
         "text": "PAPER SELL 18 @ ₹1056.70"
+      },
+      {
+        "time": "2026-12-07T12:27:06+05:30",
+        "type": "EXIT",
+        "text": "Stop hit: 18 @ ₹1066.29, net ₹-226.54"
       }
     ],
     "mode": "PAPER",
-    "last_price": 1059.9,
+    "last_price": 1066.29,
     "atr": 5.325,
     "target_booked": false,
     "breakeven_set": false,
     "mfe_r": 0.776,
-    "mae_r": -0.401,
+    "mae_r": -1.001,
     "size_tag": "short_halfsize_ab",
     "size_reason": "short_halfsize",
     "vol_ratio": 1.57,
     "stop_atr_mult": 1.5,
     "rvol": 0.69,
     "rule_version": "v14",
-    "entry_brokerage_remaining": 20.0,
-    "charges": {},
-    "pnl_by_date": {},
+    "entry_brokerage_remaining": 0.0,
+    "charges": {
+      "brokerage": 40.0,
+      "exchange": 1.13,
+      "sebi": 0.04,
+      "stt": 4.76,
+      "stamp": 0.58,
+      "gst": 7.41,
+      "total": 53.92
+    },
+    "pnl_by_date": {
+      "2026-12-07": -226.54
+    },
     "orders": {},
-    "breakeven_price": 1052.4
+    "breakeven_price": 1052.4,
+    "exit_time": "2026-12-07T12:27:06+05:30"
   }
 ]
