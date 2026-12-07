@@ -9492,5 +9492,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261207-141218-HINDUNILVR",
+    "signal_time": "2026-12-07T14:12:18+05:30",
+    "judged_at": "2026-12-07T14:12:46+05:30",
+    "age_min": 0.5,
+    "ticker": "NTPC",
+    "action": "BUY",
+    "entry": 324.1,
+    "stop": 322.55,
+    "target": 327.98,
+    "qty": 119,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "bd349fdb00a912a1b4d9585f9f411b80f35096df",
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.2,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "Weak candle structure: last 12 candles show a descending triangle formation with no clear breakout. RSI (50.44) is neutral, and the stock is trading within an ATR (1.0341) buffer without momentum. The 14:10 candle closed flat with low volume (11655), lacking follow-through. No clean setup; appears to be chasing.",
+      "sentiment": "No headline information available. Volume behavior shows no sector-wide follow-through; Energy sector remains neutral per scout reason. The 14:05-14:10 candles saw a spike in volume (80499 → 116555) but failed to sustain momentum, indicating weak participation.",
+      "macro": "Trade direction (BUY) does not align with the late-session tape (78 minutes to close). NIFTY is neutral, and late-session entries require exceptional structure, which is absent here. No macro tailwind is evident.",
+      "risk": "Target (327.98) is 3.75 ATR away, but feasibility is questionable given only 78 minutes left. Stop (322.55) is 1.5 ATR away, offering a 2.5 reward:risk ratio, but the lack of momentum and time constraints make this a high-risk setup. No results risk identified."
+    },
+    "rationale": "NTPC lacks a clean technical setup, sector follow-through, and macro alignment for a late-session BUY. The descending triangle, weak volume, and time-to-close constraints make this a speculative chase. Default to SKIP despite the reward:risk ratio.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
