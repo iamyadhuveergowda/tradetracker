@@ -33,3 +33,5 @@ pick_date,market,ticker,yf_symbol,ref_price,stop,target,watch_level,score,reason
 2026-12-03,NIFTY,HINDUNILVR,HINDUNILVR.NS,2167.4,2090.14,2360.55,2190.1,6,above 50d MA; 20d return +13.3%; RSI 66 strong; near 20d high; ATR 2.4% alive,51.51,66.3,0.1328,0.0242,PENDING,,,1
 2026-12-04,NIFTY,CIPLA,CIPLA.NS,1470.0,1424.36,1584.11,1471.9,7,above 50d MA; 20d return +4.8%; RSI 65 strong; volume 1.2x avg; near 20d high; ATR 2.1% alive,30.43,64.7,0.048,0.0205,PENDING,,,1
 2026-12-04,NIFTY,HDFCBANK,HDFCBANK.NS,862.1,830.21,941.83,875.0,6,above 50d MA; 20d return +18.8%; RSI 68 strong; near 20d high; ATR 2.4% alive,21.26,67.8,0.1881,0.0237,PENDING,,,1
+2026-12-07,NIFTY,AXISBANK,AXISBANK.NS,1443.0,1384.63,1588.93,1462.7,7,above 50d MA; 20d return +17.1%; RSI 67 strong; volume 1.2x avg; near 20d high; ATR 2.7% alive,38.91,67.3,0.1713,0.027,,,,0
+2026-12-07,NIFTY,HDFCBANK,HDFCBANK.NS,862.1,830.21,941.83,875.0,6,above 50d MA; 20d return +17.0%; RSI 68 strong; near 20d high; ATR 2.5% alive,21.26,67.9,0.1702,0.0247,,,,0
