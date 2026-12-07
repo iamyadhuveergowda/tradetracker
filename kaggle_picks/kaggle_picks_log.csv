@@ -23,7 +23,7 @@ pick_date,market,ticker,yf_symbol,ref_price,stop,target,watch_level,score,reason
 2026-11-26,NIFTY,HDFCLIFE,HDFCLIFE.NS,594.4,566.76,663.49,609.75,7,above 50d MA; 20d return +15.9%; RSI 64 strong; volume 1.2x avg; near 20d high; ATR 3.0% alive,18.42,63.7,0.1586,0.0304,CLOSE,2026-12-03,-0.7235881181598223,1
 2026-11-27,NIFTY,BRITANNIA,BRITANNIA.NS,5065.0,4850.43,5601.44,5098.3,7,above 50d MA; 20d return +10.8%; RSI 63 strong; volume 1.2x avg; near 20d high; ATR 2.6% alive,143.05,63.5,0.1083,0.0258,LOSS,2026-12-03,-1.0,1
 2026-11-27,NIFTY,CIPLA,CIPLA.NS,1439.9,1398.6,1543.16,1447.0,7,above 50d MA; 20d return +5.8%; RSI 64 strong; volume 1.2x avg; near 20d high; ATR 1.8% alive,27.54,63.6,0.0577,0.0178,CLOSE,2026-12-04,0.7288135593220285,1
-2026-11-30,NIFTY,BEL,BEL.NS,410.65,398.76,440.38,414.5,7,above 50d MA; 20d return +13.2%; RSI 65 strong; volume 1.2x avg; near 20d high; ATR 1.9% alive,7.93,64.8,0.1324,0.0188,PENDING,,,1
+2026-11-30,NIFTY,BEL,BEL.NS,410.65,398.76,440.38,414.5,7,above 50d MA; 20d return +13.2%; RSI 65 strong; volume 1.2x avg; near 20d high; ATR 1.9% alive,7.93,64.8,0.1324,0.0188,CLOSE,2026-12-07,0.8620684521854003,1
 2026-11-30,NIFTY,RELIANCE,RELIANCE.NS,1383.4,1341.5,1488.16,1401.7,6,above 50d MA; 20d return +19.4%; RSI 67 strong; near 20d high; ATR 2.1% alive,27.94,67.4,0.194,0.0206,LOSS,2026-12-02,-1.0,1
 2026-12-01,NIFTY,HINDUNILVR,HINDUNILVR.NS,2176.0,2098.82,2368.94,2190.1,7,above 50d MA; 20d return +15.5%; RSI 69 strong; volume 1.2x avg; near 20d high; ATR 2.3% alive,51.45,68.5,0.1553,0.0231,PENDING,,,1
 2026-12-01,NIFTY,KOTAKBANK,KOTAKBANK.NS,519.7,501.99,563.98,521.5,7,above 50d MA; 20d return +11.4%; RSI 68 strong; volume 1.2x avg; near 20d high; ATR 2.2% alive,11.81,67.8,0.1145,0.0222,PENDING,,,1
@@ -33,5 +33,5 @@ pick_date,market,ticker,yf_symbol,ref_price,stop,target,watch_level,score,reason
 2026-12-03,NIFTY,HINDUNILVR,HINDUNILVR.NS,2167.4,2090.14,2360.55,2190.1,6,above 50d MA; 20d return +13.3%; RSI 66 strong; near 20d high; ATR 2.4% alive,51.51,66.3,0.1328,0.0242,PENDING,,,1
 2026-12-04,NIFTY,CIPLA,CIPLA.NS,1470.0,1424.36,1584.11,1471.9,7,above 50d MA; 20d return +4.8%; RSI 65 strong; volume 1.2x avg; near 20d high; ATR 2.1% alive,30.43,64.7,0.048,0.0205,PENDING,,,1
 2026-12-04,NIFTY,HDFCBANK,HDFCBANK.NS,862.1,830.21,941.83,875.0,6,above 50d MA; 20d return +18.8%; RSI 68 strong; near 20d high; ATR 2.4% alive,21.26,67.8,0.1881,0.0237,PENDING,,,1
-2026-12-07,NIFTY,AXISBANK,AXISBANK.NS,1443.0,1384.63,1588.93,1462.7,7,above 50d MA; 20d return +17.1%; RSI 67 strong; volume 1.2x avg; near 20d high; ATR 2.7% alive,38.91,67.3,0.1713,0.027,,,,0
-2026-12-07,NIFTY,HDFCBANK,HDFCBANK.NS,862.1,830.21,941.83,875.0,6,above 50d MA; 20d return +17.0%; RSI 68 strong; near 20d high; ATR 2.5% alive,21.26,67.9,0.1702,0.0247,,,,0
+2026-12-07,NIFTY,AXISBANK,AXISBANK.NS,1454.0,1395.06,1601.35,1462.7,7,above 50d MA; 20d return +17.1%; RSI 67 strong; volume 1.2x avg; near 20d high; ATR 2.7% alive,39.29,67.3,0.1713,0.027,PENDING,,,1
+2026-12-07,NIFTY,HDFCBANK,HDFCBANK.NS,869.0,837.56,947.59,875.0,6,above 50d MA; 20d return +17.0%; RSI 68 strong; near 20d high; ATR 2.5% alive,20.96,67.9,0.1702,0.0247,PENDING,,,1
