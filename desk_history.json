@@ -3219,5 +3219,35 @@
     "outcome": "CLOSE",
     "outcome_r": 0.45,
     "outcome_at": "2026-12-05T00:37:10+05:30"
+  },
+  {
+    "signal_id": "20261207-095726-HINDUNILVR",
+    "signal_time": "2026-12-07T09:57:26+05:30",
+    "judged_at": "2026-12-07T09:57:44+05:30",
+    "age_min": 0.3,
+    "ticker": "HINDUNILVR",
+    "action": "BUY",
+    "entry": 2217.3,
+    "stop": 2204.45,
+    "target": 2249.42,
+    "qty": 17,
+    "verdict": "GO",
+    "confidence": 72,
+    "trigger": "Enter at market at 2217.30",
+    "setup_hash": "1f9c80110895bba9a851dec4220d5f58dfd9b5b2",
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.22,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "Clean morning breakout and retest structure. After consolidating between 2206.70 and 2210.00, price expanded to 2223.50 on the 09:50 bar with strong volume (59,463). The 09:55 candle pulled back to 2217.00 on reduced volume (19,985), offering an attractive retest entry. RSI at 62.38 confirms firm bullish momentum without being overextended.",
+      "sentiment": "No headline information or news feed is available. Tape indicates bullish institutional interest with volume surging to 59,463 on the 09:50 green push, accompanied by volume ratio of 1.88. Sector-wide FMCG strength supports constructive follow-through.",
+      "macro": "NIFTY spot is neutral at 25755.05, and defensive sector strength (FMCG BULLISH) aligns well with broader index consolidation. With 333 minutes remaining in the session, there is ample runway for an intraday trend to develop.",
+      "risk": "Stop at 2204.45 provides a 1.5 ATR buffer, safely placed below the morning base low of 2203.70. Target at 2249.42 requires a 3.75 ATR move (+1.45%), which is demanding for a low-beta name but feasible over 333 minutes with no results risk indicated. Reward-to-risk is favorable at 2.5:1."
+    },
+    "rationale": "Approved GO for HINDUNILVR at 2217.30. Clean breakout and orderly pullback on lower volume, supported by sector strength and 2.5:1 R:R with 333 minutes remaining.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
