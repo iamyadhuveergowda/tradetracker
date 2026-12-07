@@ -1,23 +1,23 @@
 {
-  "signal_id": "20261207-124205-JSWSTEEL",
-  "generated_at": "2026-12-07T12:42:05.358727+05:30",
-  "nifty_ltp": 25764.65,
+  "signal_id": "20261207-124410-JSWSTEEL",
+  "generated_at": "2026-12-07T12:44:10.398252+05:30",
+  "nifty_ltp": 25757.85,
   "candidates": [
     {
       "ticker": "JSWSTEEL",
       "signal": "BUY",
-      "ltp": 1335.2,
-      "stop": 1327.41,
-      "target": 1354.67,
+      "ltp": 1334.7,
+      "stop": 1326.91,
+      "target": 1354.17,
       "qty": 29,
       "indicators": {
         "rsi": 63.13,
         "atr": 5.1922,
         "atr_5m": 2.5422,
-        "vwap": 1327.93,
+        "vwap": 1327.96,
         "vol_ratio": 2.62
       },
-      "scout_reason": "NIFTY BULLISH, sector METAL BULLISH",
+      "scout_reason": "NIFTY NEUTRAL, sector METAL BULLISH",
       "candles_5m": [
         [
           "11:05",
@@ -175,31 +175,31 @@
           "12:40",
           1336.2,
           1336.2,
-          1335.1,
-          1335.4,
-          2844
+          1334.7,
+          1335.3,
+          6581
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
-      "outcome_reason": "INTO_WALL: entry 1335.2 is within 0.5*ATR (2.596) of session high 1337.8 (distance 2.6)",
-      "outcome_at": "2026-12-07T12:42:11.468261+05:30"
+      "outcome_reason": "scout: omitted from LLM output",
+      "outcome_at": "2026-12-07T12:44:13.312321+05:30"
     },
     {
       "ticker": "BAJAJ-AUTO",
       "signal": "BUY",
-      "ltp": 10236.0,
-      "stop": 10168.27,
-      "target": 10405.33,
+      "ltp": 10244.0,
+      "stop": 10176.27,
+      "target": 10413.33,
       "qty": 3,
       "indicators": {
         "rsi": 57.52,
         "atr": 45.1547,
         "atr_5m": 26.1084,
-        "vwap": 10203.14,
+        "vwap": 10203.42,
         "vol_ratio": 2.75
       },
-      "scout_reason": "NIFTY BULLISH, sector AUTO BULLISH",
+      "scout_reason": "NIFTY NEUTRAL, sector AUTO BULLISH",
       "candles_5m": [
         [
           "11:05",
@@ -356,16 +356,16 @@
         [
           "12:40",
           10231.0,
-          10245.0,
+          10254.0,
           10222.0,
-          10236.0,
-          4107
+          10246.0,
+          5682
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-07T12:42:11.468284+05:30"
+      "outcome_at": "2026-12-07T12:44:13.312341+05:30"
     }
   ]
 }
