@@ -3471,5 +3471,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261207-123430-POWERGRID",
+    "signal_time": "2026-12-07T12:34:30+05:30",
+    "judged_at": "2026-12-07T12:37:27+05:30",
+    "age_min": 2.9,
+    "ticker": "POWERGRID",
+    "action": "BUY",
+    "entry": 263.75,
+    "stop": 262.45,
+    "target": 267.01,
+    "qty": 147,
+    "verdict": "SKIP",
+    "confidence": 75,
+    "trigger": "Valid only on a break above 264.35 with expanding volume",
+    "setup_hash": "76d43c7e2558271ecdcd4fa1f5849f2dc33a578c",
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.24,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "After an initial push to 264.30 at 12:00, price action has stalled in a tight range between 263.25 and 264.00. RSI sits neutral at 53.95, indicating lack of directional momentum. Entering at 263.75 without a breakout above 264.30 offers poor entry structure.",
+      "sentiment": "No headline information is available. Tape analysis shows volume surged to 447,971 shares at 11:40 but subsequently dried up to just 38,830 shares by 12:30, reflecting fading institutional follow-through.",
+      "macro": "NIFTY at 25755.55 is flagged neutral, and the Energy sector is also neutral. Without an index or sectoral catalyst, a large directional thrust in midday is improbable.",
+      "risk": "While R:R stands at 2.51 with a 1.5 ATR stop at 262.45, the target of 267.01 demands a 3.75 ATR expansion (3.26 points on ATR 0.8684) in the remaining 176 minutes, which is unrealistic in a low-beta utility name without strong momentum. Results risk is clean."
+    },
+    "rationale": "SKIP. POWERGRID has stalled below resistance at 264.30 with declining volume (38.8k at 12:30) and neutral RSI (53.95). Target of 267.01 requires an improbable 3.75 ATR run in 176 minutes amidst a neutral NIFTY and sector backdrop.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
