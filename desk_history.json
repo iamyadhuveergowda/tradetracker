@@ -3565,5 +3565,37 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261207-133112-KOTAKBANK",
+    "signal_time": "2026-12-07T13:31:12+05:30",
+    "judged_at": "2026-12-07T13:31:30+05:30",
+    "age_min": 0.3,
+    "ticker": "KOTAKBANK",
+    "action": "SELL",
+    "entry": 520.15,
+    "stop": 522.99,
+    "target": 513.05,
+    "qty": 74,
+    "verdict": "SKIP",
+    "confidence": null,
+    "filter": "SELL_FILTER_REGIME",
+    "raw_verdict": null,
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.19,
+    "setup_hash": "8924caf51b0b651db9abcecb024bc403b63a05e7",
+    "trigger": "",
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "",
+      "sentiment": "",
+      "macro": "",
+      "risk": "SELL filtered: NIFTY 50 day +0.19% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
+    },
+    "rationale": "SELL filtered: NIFTY 50 day +0.19% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
