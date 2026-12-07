@@ -1,23 +1,23 @@
 {
-  "signal_id": "20261207-112542-BAJFINANCE",
-  "generated_at": "2026-12-07T11:25:42.387462+05:30",
-  "nifty_ltp": 25769.45,
+  "signal_id": "20261207-112827-BAJFINANCE",
+  "generated_at": "2026-12-07T11:28:27.066780+05:30",
+  "nifty_ltp": 25764.6,
   "candidates": [
     {
       "ticker": "BAJFINANCE",
       "signal": "SELL",
-      "ltp": 1055.9,
-      "stop": 1063.89,
-      "target": 1035.93,
+      "ltp": 1056.3,
+      "stop": 1064.29,
+      "target": 1036.33,
       "qty": 18,
       "indicators": {
         "rsi": 43.09,
         "atr": 5.325,
         "atr_5m": 2.6106,
-        "vwap": 1059.29,
+        "vwap": 1059.25,
         "vol_ratio": 1.57
       },
-      "scout_reason": "NIFTY 50 +0.27% trending; SELL size cut 50%",
+      "scout_reason": "NIFTY 50 +0.26% trending; SELL size cut 50%",
       "candles_5m": [
         [
           "09:50",
@@ -174,16 +174,16 @@
         [
           "11:25",
           1055.9,
-          1056.0,
+          1056.5,
           1055.9,
-          1055.9,
-          3851
+          1056.3,
+          28183
         ]
       ],
       "stop_floor_bound": false,
-      "outcome": "dropped_other",
-      "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-07T11:25:43.565046+05:30"
+      "outcome": "executed",
+      "outcome_reason": "",
+      "outcome_at": "2026-12-07T11:28:34.873308+05:30"
     }
   ]
 }
