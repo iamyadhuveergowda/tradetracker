@@ -8964,5 +8964,37 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261207-101717-SBILIFE",
+    "signal_time": "2026-12-07T10:17:17+05:30",
+    "judged_at": "2026-12-07T10:17:36+05:30",
+    "age_min": 0.3,
+    "ticker": "SBILIFE",
+    "action": "SELL",
+    "entry": 1822.0,
+    "stop": 1835.0,
+    "target": 1789.51,
+    "qty": 21,
+    "verdict": "SKIP",
+    "confidence": null,
+    "filter": "SELL_FILTER_REGIME",
+    "raw_verdict": null,
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.01,
+    "setup_hash": "c61b056c5730b0c74dfbc5b897245c92719f5ee7",
+    "trigger": "",
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "",
+      "sentiment": "",
+      "macro": "",
+      "risk": "SELL filtered: NIFTY 50 day -0.01% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
+    },
+    "rationale": "SELL filtered: NIFTY 50 day -0.01% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
