@@ -1,23 +1,23 @@
 {
-  "signal_id": "20261207-125023-HDFCBANK",
-  "generated_at": "2026-12-07T12:50:23.018076+05:30",
-  "nifty_ltp": 25754.4,
+  "signal_id": "20261207-125225-HDFCBANK",
+  "generated_at": "2026-12-07T12:52:25.040982+05:30",
+  "nifty_ltp": 25766.5,
   "candidates": [
     {
       "ticker": "HDFCBANK",
       "signal": "SELL",
-      "ltp": 862.5,
-      "stop": 866.83,
-      "target": 851.68,
-      "qty": 45,
+      "ltp": 863.5,
+      "stop": 867.83,
+      "target": 852.68,
+      "qty": 22,
       "indicators": {
         "rsi": 49.56,
         "atr": 2.8854,
         "atr_5m": 1.5178,
-        "vwap": 862.93,
+        "vwap": 862.94,
         "vol_ratio": 2.61
       },
-      "scout_reason": "NIFTY NEUTRAL, sector BANK BEARISH",
+      "scout_reason": "NIFTY 50 +0.26% trending; SELL size cut 50%",
       "candles_5m": [
         [
           "11:15",
@@ -174,32 +174,32 @@
         [
           "12:50",
           862.6,
-          862.65,
-          862.5,
-          862.65,
-          973
+          863.5,
+          862.25,
+          863.5,
+          84740
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-07T12:50:24.570598+05:30"
+      "outcome_at": "2026-12-07T12:52:28.992949+05:30"
     },
     {
       "ticker": "ICICIBANK",
       "signal": "SELL",
-      "ltp": 1650.9,
-      "stop": 1658.05,
-      "target": 1633.01,
-      "qty": 23,
+      "ltp": 1651.8,
+      "stop": 1658.95,
+      "target": 1633.91,
+      "qty": 11,
       "indicators": {
         "rsi": 45.42,
         "atr": 4.7696,
         "atr_5m": 2.3752,
-        "vwap": 1652.6,
+        "vwap": 1652.58,
         "vol_ratio": 2.21
       },
-      "scout_reason": "NIFTY NEUTRAL, sector BANK BEARISH",
+      "scout_reason": "NIFTY 50 +0.26% trending; SELL size cut 50%",
       "candles_5m": [
         [
           "11:15",
@@ -356,32 +356,32 @@
         [
           "12:50",
           1650.7,
-          1650.9,
+          1652.1,
           1650.7,
-          1650.9,
-          640
+          1651.9,
+          85360
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-07T12:50:24.570619+05:30"
+      "outcome_at": "2026-12-07T12:52:28.992970+05:30"
     },
     {
       "ticker": "SHRIRAMFIN",
       "signal": "SELL",
-      "ltp": 893.15,
-      "stop": 900.17,
-      "target": 875.61,
-      "qty": 43,
+      "ltp": 893.2,
+      "stop": 900.22,
+      "target": 875.66,
+      "qty": 21,
       "indicators": {
         "rsi": 40.37,
         "atr": 4.6786,
         "atr_5m": 2.5259,
-        "vwap": 898.85,
+        "vwap": 898.8,
         "vol_ratio": 3.29
       },
-      "scout_reason": "NIFTY NEUTRAL, sector FINANCIAL SERVICES BEARISH",
+      "scout_reason": "NIFTY 50 +0.26% trending; SELL size cut 50%",
       "candles_5m": [
         [
           "11:15",
@@ -538,16 +538,16 @@
         [
           "12:50",
           893.1,
-          893.15,
+          893.5,
           893.0,
-          893.1,
-          3397
+          893.3,
+          32281
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-07T12:50:24.570626+05:30"
+      "outcome_at": "2026-12-07T12:52:28.992977+05:30"
     }
   ]
 }
