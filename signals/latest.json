@@ -1,20 +1,20 @@
 {
-  "signal_id": "20261207-115135-HDFCBANK",
-  "generated_at": "2026-12-07T11:51:35.945515+05:30",
-  "nifty_ltp": 25740.3,
+  "signal_id": "20261207-115425-HDFCBANK",
+  "generated_at": "2026-12-07T11:54:25.608052+05:30",
+  "nifty_ltp": 25747.1,
   "candidates": [
     {
       "ticker": "HDFCBANK",
       "signal": "SELL",
-      "ltp": 861.5,
-      "stop": 866.24,
-      "target": 849.65,
+      "ltp": 861.8,
+      "stop": 866.37,
+      "target": 850.38,
       "qty": 45,
       "indicators": {
         "rsi": 44.09,
-        "atr": 3.1592,
+        "atr": 3.0442,
         "atr_5m": 1.4276,
-        "vwap": 863.03,
+        "vwap": 863.02,
         "vol_ratio": 2.26
       },
       "scout_reason": "NIFTY NEUTRAL, sector BANK BEARISH",
@@ -174,16 +174,16 @@
         [
           "11:50",
           861.5,
-          861.7,
-          861.4,
-          861.5,
-          11525
+          861.8,
+          861.15,
+          861.8,
+          46164
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-07T11:51:37.032919+05:30"
+      "outcome_at": "2026-12-07T11:54:26.729914+05:30"
     }
   ]
 }
