@@ -1,20 +1,20 @@
 {
-  "signal_id": "20261208-140523-BAJAJ-AUTO",
-  "generated_at": "2026-12-08T14:05:23.289618+05:30",
-  "nifty_ltp": 25973.15,
+  "signal_id": "20261208-140807-BAJAJ-AUTO",
+  "generated_at": "2026-12-08T14:08:07.312367+05:30",
+  "nifty_ltp": 25979.2,
   "candidates": [
     {
       "ticker": "BAJAJ-AUTO",
       "signal": "BUY",
-      "ltp": 10311.0,
-      "stop": 10256.93,
-      "target": 10446.16,
+      "ltp": 10317.0,
+      "stop": 10262.93,
+      "target": 10452.16,
       "qty": 3,
       "indicators": {
         "rsi": 59.08,
         "atr": 36.0436,
         "atr_5m": 20.3361,
-        "vwap": 10295.49,
+        "vwap": 10295.6,
         "vol_ratio": 5.39
       },
       "scout_reason": "NIFTY NEUTRAL, sector AUTO BULLISH",
@@ -174,16 +174,16 @@
         [
           "14:05",
           10311.0,
-          10312.0,
+          10323.0,
           10311.0,
-          10312.0,
-          235
+          10322.0,
+          1818
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-08T14:05:24.208206+05:30"
+      "outcome_at": "2026-12-08T14:08:08.170181+05:30"
     }
   ]
 }
