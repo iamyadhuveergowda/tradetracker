@@ -9794,5 +9794,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261208-140523-BAJAJ-AUTO",
+    "signal_time": "2026-12-08T14:05:23+05:30",
+    "judged_at": "2026-12-08T14:05:40+05:30",
+    "age_min": 0.3,
+    "ticker": "BAJAJ-AUTO",
+    "action": "BUY",
+    "entry": 10311.0,
+    "stop": 10256.93,
+    "target": 10446.16,
+    "qty": 3,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break above 10331.0 with follow-through volume > 20k",
+    "setup_hash": "cc610ca702f60035b4bdcae96d0264dde19a5aa4",
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.2,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 59.08 suggests neutral momentum; candle at 14:05 is a tiny bullish engulfing with minimal volume (235), lacking conviction. ATR buffer (1.5x) is tight, and the last 12 candles show choppy, low-volume action with no clear breakout structure. The 14:00 candle (10300-10331) had high volume (47964) but failed to sustain momentum into 14:05. No higher-timeframe alignment (e.g., 15m/30m) visible.",
+      "sentiment": "No headline information available. Volume spike at 14:00 (47964) suggests sector-wide interest, but the lack of follow-through in the 14:05 candle (volume collapse to 235) implies fading participation. Sector AUTO may be bullish, but this stock is not leading the tape.",
+      "macro": "NIFTY is neutral per scout reason, and late-session entries (85 minutes to close) require exceptional structure. This trade direction (BUY) aligns with sector sentiment but not with the index tape or time-of-day dynamics. Late-session rallies often lack follow-through.",
+      "risk": "Reward:risk of 2.5 is mathematically appealing, but the target (10446.16) is 3.75 ATR away—a TIGHT feasibility given 85 minutes left (feasibility field empty, but target is aggressive for remaining time). Stop at 10256.93 (1.5 ATR) is reasonable, but the lack of momentum makes this a high-risk setup. No results risk (empty field)."
+    },
+    "rationale": "BAJAJ-AUTO lacks a clean technical setup, follow-through volume, and macro alignment for a late-session BUY. The 14:05 candle is inconclusive, and the target is TIGHT given time constraints. Default to SKIP unless a break above 10331.0 with volume > 20k materializes, signaling renewed momentum.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
