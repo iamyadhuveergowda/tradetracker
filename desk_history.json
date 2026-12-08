@@ -3597,5 +3597,35 @@
     "outcome": "CLOSE",
     "outcome_r": -0.28,
     "outcome_at": "2026-12-08T05:20:40+05:30"
+  },
+  {
+    "signal_id": "20261208-131637-BPCL",
+    "signal_time": "2026-12-08T13:16:37+05:30",
+    "judged_at": "2026-12-08T13:16:56+05:30",
+    "age_min": 0.3,
+    "ticker": "BPCL",
+    "action": "BUY",
+    "entry": 296.85,
+    "stop": 295.56,
+    "target": 300.07,
+    "qty": 130,
+    "verdict": "SKIP",
+    "confidence": 75,
+    "trigger": "Valid only on a break above 297.20",
+    "setup_hash": "520220a9eb5943cb88da68f6adaf4f3764287644",
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.49,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "Price has consolidated in a narrow 296.60-297.15 band for seven consecutive 5m bars. The 13:10 bar spiked volume to 93,602 with a test of 297.15 but failed to hold, closing back at 296.85 with an upper shadow, followed by anemic volume (1,820) at 13:15. RSI at 62.52 indicates mild momentum, but immediate overhead resistance at 297.15 is unresolved.",
+      "sentiment": "No headline information is available. Judging strictly from the tape, strong volume participation (volume ratio 3.31) between 12:45 and 13:10 has met supply rather than initiating a clean trend extension, showing clear seller presence above 297.00.",
+      "macro": "NIFTY is bullish at 26049.0, but the Energy sector remains neutral, providing no strong sectoral tailwind with 134 minutes remaining in the session.",
+      "risk": "Stop at 295.56 (1.50 ATR) is adequately placed, but reaching the 300.07 target requires a 3.75 ATR extension (+3.22 points) when the past hour's entire range was just 1.10 points. Risk-reward is 2.5 on paper, but probability of completing the move in 134 minutes against current tape absorption is low."
+    },
+    "rationale": "SKIP BPCL at 296.85. Despite a bullish NIFTY and 2.5 R:R, the tape shows clear supply absorption at 297.15 highlighted by a heavy-volume upper wick at 13:10. Chasing a 3.75 ATR target into overhead resistance with 134 minutes left is uncompelling; trade becomes valid only on a decisive breakout above 297.20.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
