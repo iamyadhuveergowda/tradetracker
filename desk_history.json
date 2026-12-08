@@ -3624,8 +3624,8 @@
       "risk": "Stop at 295.56 (1.50 ATR) is adequately placed, but reaching the 300.07 target requires a 3.75 ATR extension (+3.22 points) when the past hour's entire range was just 1.10 points. Risk-reward is 2.5 on paper, but probability of completing the move in 134 minutes against current tape absorption is low."
     },
     "rationale": "SKIP BPCL at 296.85. Despite a bullish NIFTY and 2.5 R:R, the tape shows clear supply absorption at 297.15 highlighted by a heavy-volume upper wick at 13:10. Chasing a 3.75 ATR target into overhead resistance with 134 minutes left is uncompelling; trade becomes valid only on a decisive breakout above 297.20.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 1.09,
+    "outcome_at": "2026-12-09T03:27:44+05:30"
   }
 ]
