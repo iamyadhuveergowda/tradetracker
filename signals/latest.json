@@ -1,7 +1,7 @@
 {
-  "signal_id": "20261208-114356-JSWSTEEL",
-  "generated_at": "2026-12-08T11:43:56.840814+05:30",
-  "nifty_ltp": 26107.5,
+  "signal_id": "20261208-114554-JSWSTEEL",
+  "generated_at": "2026-12-08T11:45:54.069248+05:30",
+  "nifty_ltp": 26108.6,
   "candidates": [
     {
       "ticker": "JSWSTEEL",
@@ -183,7 +183,7 @@
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-08T11:43:58.033291+05:30"
+      "outcome_at": "2026-12-08T11:45:55.098996+05:30"
     }
   ]
 }
