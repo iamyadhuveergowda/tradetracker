@@ -9549,9 +9549,9 @@
       "risk": "Reward:risk (2.5) is mathematically attractive, but the stop distance (1.5 ATR) is too tight for a late-session trade without a defined breakout. No results_risk identified, but the lack of follow-through and choppy tape increases the risk of a false breakout. Feasibility is not flagged, but the target (2088.66) is unlikely to be reached in 263 minutes without a catalyst."
     },
     "rationale": "BHARTIARTL fails on technical structure (no clear breakout or momentum), lacks late-session macro alignment, and shows no follow-through despite elevated volume spikes. The trade is speculative without a defined catalyst, and the risk of a false breakout outweighs the reward. Default to SKIP unless a break above 2067.5 with volume > 100k materializes.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-09T03:35:21+05:30"
   },
   {
     "signal_id": "20261208-111159-BHARTIARTL",
@@ -9581,9 +9581,9 @@
       "risk": "SELL filtered: NIFTY 50 day +0.71% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day +0.71% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.5,
+    "outcome_at": "2026-12-09T03:35:21+05:30"
   },
   {
     "signal_id": "20261208-112125-HINDALCO",
@@ -9611,9 +9611,9 @@
       "risk": "Reward:risk is 2.5, but the target (941.55) is 3.75 ATR away, and the stop (924.4) is 1.5 ATR away. Feasibility is **TIGHT** due to time constraints (249 minutes may not suffice for a 12.25-point move). No results risk, but the lack of volume follow-through and weak candle structure increase the probability of a false breakout. Late-session longs in metals are historically volatile; avoid unless structure improves dramatically."
     },
     "rationale": "HINDALCO’s BUY signal at 929.30 lacks conviction due to weak candle follow-through, neutral RSI (60.31), and no alignment with NIFTY’s late-session momentum. The target (941.55) is **TIGHT** for the remaining 249 minutes, and the stop (924.4) is too close to ATR (1.5x) for a high-conviction trade. SKIP unless a break above 930.20 with volume > 150k and RSI > 65 materializes, signaling renewed demand.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.13,
+    "outcome_at": "2026-12-09T03:35:21+05:30"
   },
   {
     "signal_id": "20261208-113139-ADANIPORTS",
@@ -9641,9 +9641,9 @@
       "risk": "Target distance (1939.8) is 3.75 ATR away, which is infeasible in 239 minutes (feasibility field empty, but ATR-based math confirms). Stop distance is tight (1.5 ATR), and no results risk is present. Reward:risk of 2.5 is misleading due to the impractical target distance. Late-session volatility is low, reducing the likelihood of a quick move."
     },
     "rationale": "ADANIPORTS lacks a clean technical setup, weak volume follow-through, and misaligned macro dynamics for a late-session BUY. The target is infeasible in the remaining time (3.75 ATR in 239 minutes), and the candle structure shows indecision. Default to SKIP unless a break above 1922.9 with volume > 30k and RSI > 60 materializes, which would warrant reconsideration.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-09T03:35:21+05:30"
   },
   {
     "signal_id": "20261208-114156-JSWSTEEL",
@@ -9671,9 +9671,9 @@
       "risk": "Reward:risk of 2.5 is mathematically appealing, but the target (1369.03) is 3.75 ATR away, requiring a strong move in 229 minutes (≈3.7 ATR/hour). Stop is 1.5 ATR away (1345.19), which is tight given the choppy tape. No results risk, but feasibility is TIGHT due to time constraints. Volume ratio (5.51) is not exceptional."
     },
     "rationale": "JSWSTEEL lacks a clean setup for a late-session BUY despite the NIFTY's +0.71% rally. The tape is choppy with no sustained momentum, volume spikes lack follow-through, and the entry is near recent highs without a breakout. While the reward:risk is attractive, the time-to-close (229 minutes) and absence of a decisive structure make this a high-risk SKIP. A break above 1355.0 with volume > 50k and RSI > 70 could reconsider, but current conditions do not justify the trade.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-09T03:35:21+05:30"
   },
   {
     "signal_id": "20261208-122121-BRITANNIA",
@@ -9701,9 +9701,9 @@
       "risk": "Reward:risk of 2.5 is mathematically appealing, but the stop distance (1.5 ATR) is too tight for a late-session trade, and the target (3.75 ATR) is unlikely to be reached in the remaining time (189 minutes). No results risk, but the lack of follow-through and weak candle structure elevate execution risk. Feasibility is TIGHT due to target distance (3.75 ATR) and time constraints."
     },
     "rationale": "BRITANNIA’s late-session BUY lacks a clean technical setup, sector-wide follow-through, and macro alignment. The reward:risk ratio is misleading due to tight stop placement and an unreachable target in the remaining time. Default to SKIP despite neutral RSI and sector bullishness.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-09T03:35:21+05:30"
   },
   {
     "signal_id": "20261208-123529-DRREDDY",
@@ -9731,9 +9731,9 @@
       "risk": "Reward:risk is 2.5, but the target distance (3.75 ATR) is aggressive for the time left. Stop distance (1.5 ATR) is tight, and the stock has no results risk. Feasibility is empty, but the trade lacks conviction for a late-session entry."
     },
     "rationale": "Weak candle structure, lack of follow-through, and insufficient time to target make this a high-risk, low-conviction setup. Requires a break above 1440.1 with volume > 100k and RSI > 60 to even consider, which is not present.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.62,
+    "outcome_at": "2026-12-09T03:35:21+05:30"
   },
   {
     "signal_id": "20261208-124542-TCS",
@@ -9761,9 +9761,9 @@
       "risk": "Reward:risk is 2.5, which is mathematically favorable, but the stop distance (1.5 ATR) is too close for comfort given the lack of momentum. The target (3.75 ATR) is feasible in theory, but the time remaining (165 minutes) is insufficient for a sustained move. No results risk is present, but the lack of structural clarity makes this a high-risk setup."
     },
     "rationale": "TCS is a SKIP due to insufficient technical momentum, weak follow-through in the last 5m candle, and inadequate time-to-close for a meaningful move. The reward:risk ratio is mathematically favorable, but the lack of structural clarity and late-session timing make this a high-risk, low-conviction setup. No meaningful trigger exists in-session to justify a GO.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": -0.38,
+    "outcome_at": "2026-12-09T03:35:21+05:30"
   },
   {
     "signal_id": "20261208-131637-BPCL",
@@ -9791,9 +9791,9 @@
       "risk": "Target (300.07) is 3.75 ATR away, requiring a 1.3% move in 134 minutes (~0.05%/min), which is implausible given the current tape. Stop (295.56) is 0.43% below entry, offering a 2.5:1 reward:risk—but the target is unachievable without a catalyst. No results risk, but feasibility is **INFEASIBLE** due to time constraints and lack of momentum."
     },
     "rationale": "BPCL’s BUY at 296.85 lacks a clean technical setup, macro alignment, and feasibility. The doji-like candle at entry, choppy tape, and detached volume from sector prints justify a SKIP. Even if entered, the target is unreachable in 134 minutes without a catalyst, and the stop is too tight for the risk profile. Confidence in SKIP is high (85) due to structural flaws.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 1.09,
+    "outcome_at": "2026-12-09T03:35:21+05:30"
   },
   {
     "signal_id": "20261208-140523-BAJAJ-AUTO",
@@ -9821,9 +9821,9 @@
       "risk": "Reward:risk of 2.5 is mathematically appealing, but the target (10446.16) is 3.75 ATR away—a TIGHT feasibility given 85 minutes left (feasibility field empty, but target is aggressive for remaining time). Stop at 10256.93 (1.5 ATR) is reasonable, but the lack of momentum makes this a high-risk setup. No results risk (empty field)."
     },
     "rationale": "BAJAJ-AUTO lacks a clean technical setup, follow-through volume, and macro alignment for a late-session BUY. The 14:05 candle is inconclusive, and the target is TIGHT given time constraints. Default to SKIP unless a break above 10331.0 with volume > 20k materializes, signaling renewed momentum.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-09T03:35:21+05:30"
   },
   {
     "signal_id": "20261208-141053-HDFCBANK",
@@ -9851,9 +9851,9 @@
       "risk": "Stop distance (1.5 ATR) is reasonable, but target (882.74) is 3.75 ATR away, requiring a 2.5:1 reward-to-risk. Feasibility is empty, but with 80 minutes left, reaching the target is tight given the lack of momentum. No results risk, but late-session volatility is low."
     },
     "rationale": "HDFCBANK lacks a clean technical setup for a late-session BUY, with neutral RSI, weak candle structure, and no sector-wide follow-through. The trade does not align with the NIFTY tape or time-of-day dynamics, and the target is tight given the remaining time. Default to SKIP despite neutral sector signals.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": -0.64,
+    "outcome_at": "2026-12-09T03:35:21+05:30"
   },
   {
     "signal_id": "20261208-141254-HDFCBANK",
@@ -9883,9 +9883,9 @@
       "risk": "SELL filtered: NIFTY 50 day +0.24% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day +0.24% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.29,
+    "outcome_at": "2026-12-09T03:35:21+05:30"
   },
   {
     "signal_id": "20261208-143044-TITAN",
@@ -9913,8 +9913,8 @@
       "risk": "Stop distance (1.0 ATR) is tight for intraday; target (2.5 ATR) is reachable in 60 minutes but assumes a 49-point move (4827.2 → 4875.47) without pullback. Reward:risk (2.5) is mathematically attractive but structurally unsupported. Feasibility is TIGHT (target_distance_atr: 2.5, minutes_left: 60), and no results_risk applies."
     },
     "rationale": "TITAN’s late-session BUY lacks a clean technical setup, follow-through volume, and macro alignment. The choppy tape, late-volume exhaustion prints, and absence of higher-timeframe confirmation make this a high-risk chase. Default to SKIP unless a break above 4837.0 with sustained volume (>20k) materializes, which would warrant a reassessment.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": -0.53,
+    "outcome_at": "2026-12-09T03:35:21+05:30"
   }
 ]
