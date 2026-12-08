@@ -1,20 +1,20 @@
 {
-  "signal_id": "20261208-124542-TCS",
-  "generated_at": "2026-12-08T12:45:42.826116+05:30",
-  "nifty_ltp": 26034.85,
+  "signal_id": "20261208-124828-TCS",
+  "generated_at": "2026-12-08T12:48:28.088802+05:30",
+  "nifty_ltp": 26032.3,
   "candidates": [
     {
       "ticker": "TCS",
       "signal": "BUY",
-      "ltp": 2680.8,
-      "stop": 2660.53,
-      "target": 2731.48,
+      "ltp": 2679.5,
+      "stop": 2659.23,
+      "target": 2730.18,
       "qty": 14,
       "indicators": {
         "rsi": 51.38,
         "atr": 13.5142,
         "atr_5m": 6.2707,
-        "vwap": 2667.52,
+        "vwap": 2667.55,
         "vol_ratio": 2.88
       },
       "scout_reason": "NIFTY BULLISH, sector IT BULLISH",
@@ -175,15 +175,15 @@
           "12:45",
           2681.3,
           2681.9,
-          2680.4,
-          2680.8,
-          1177
+          2679.0,
+          2679.6,
+          7971
         ]
       ],
       "stop_floor_bound": false,
-      "outcome": "dropped_other",
-      "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-08T12:45:44.098933+05:30"
+      "outcome": "executed",
+      "outcome_reason": "",
+      "outcome_at": "2026-12-08T12:48:36.355394+05:30"
     }
   ]
 }
