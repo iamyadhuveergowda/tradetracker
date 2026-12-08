@@ -1,14 +1,14 @@
 {
-  "signal_id": "20261208-113139-ADANIPORTS",
-  "generated_at": "2026-12-08T11:31:39.969662+05:30",
-  "nifty_ltp": 26129.25,
+  "signal_id": "20261208-113338-ADANIPORTS",
+  "generated_at": "2026-12-08T11:33:38.828180+05:30",
+  "nifty_ltp": 26132.65,
   "candidates": [
     {
       "ticker": "ADANIPORTS",
       "signal": "BUY",
-      "ltp": 1917.3,
-      "stop": 1908.3,
-      "target": 1939.8,
+      "ltp": 1916.9,
+      "stop": 1907.9,
+      "target": 1939.4,
       "qty": 10,
       "indicators": {
         "rsi": 50.72,
@@ -17,7 +17,7 @@
         "vwap": 1921.12,
         "vol_ratio": 2.41
       },
-      "scout_reason": "NIFTY 50 +0.80% overextended for BUY; size cut 50%",
+      "scout_reason": "NIFTY 50 +0.82% overextended for BUY; size cut 50%",
       "candles_5m": [
         [
           "09:55",
@@ -183,7 +183,7 @@
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-08T11:31:40.991921+05:30"
+      "outcome_at": "2026-12-08T11:33:39.882158+05:30"
     }
   ]
 }
