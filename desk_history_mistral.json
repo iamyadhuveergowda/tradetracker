@@ -9734,5 +9734,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261208-124542-TCS",
+    "signal_time": "2026-12-08T12:45:42+05:30",
+    "judged_at": "2026-12-08T12:46:02+05:30",
+    "age_min": 0.3,
+    "ticker": "TCS",
+    "action": "BUY",
+    "entry": 2680.8,
+    "stop": 2660.53,
+    "target": 2731.48,
+    "qty": 14,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "a4842577cdd23efb33b4efe5e7c65e7d1ac75063",
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.44,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 51.38 suggests neutral momentum; ATR buffer (13.51) is tight for a late-session entry. The last 5m candle (12:45) closed at 2680.8, near the entry price, but lacks follow-through momentum. The 12:40 candle shows a strong volume spike (136,902) but closed lower than its high, indicating potential exhaustion. No clear breakout or breakdown structure is visible. The target (2731.48) is 3.75 ATR away, but the time-to-close (165 minutes) is insufficient for a meaningful move given the current lack of momentum.",
+      "sentiment": "No headline information available. Volume behavior shows sector-wide IT prints are mixed: the 12:40 candle's volume spike suggests some interest, but the lack of follow-through in the 12:45 candle implies weak conviction. The NIFTY spot (26034.85) is not directly relevant here, but the IT sector's tape appears neutral at best.",
+      "macro": "The trade direction (BUY) aligns with the scout reason ('NIFTY BULLISH, sector IT BULLISH'), but the timing is problematic. Late-session entries require exceptional structure, and this lacks it. The NIFTY is not in a clear uptrend at this moment, and the IT sector's tape does not show strong follow-through.",
+      "risk": "Reward:risk is 2.5, which is mathematically favorable, but the stop distance (1.5 ATR) is too close for comfort given the lack of momentum. The target (3.75 ATR) is feasible in theory, but the time remaining (165 minutes) is insufficient for a sustained move. No results risk is present, but the lack of structural clarity makes this a high-risk setup."
+    },
+    "rationale": "TCS is a SKIP due to insufficient technical momentum, weak follow-through in the last 5m candle, and inadequate time-to-close for a meaningful move. The reward:risk ratio is mathematically favorable, but the lack of structural clarity and late-session timing make this a high-risk, low-conviction setup. No meaningful trigger exists in-session to justify a GO.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
