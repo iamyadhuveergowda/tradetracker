@@ -1,18 +1,18 @@
 {
-  "signal_id": "20261208-131637-BPCL",
-  "generated_at": "2026-12-08T13:16:37.645894+05:30",
-  "nifty_ltp": 26049.0,
+  "signal_id": "20261208-131843-BPCL",
+  "generated_at": "2026-12-08T13:18:43.398938+05:30",
+  "nifty_ltp": 26028.7,
   "candidates": [
     {
       "ticker": "BPCL",
       "signal": "BUY",
-      "ltp": 296.85,
-      "stop": 295.56,
-      "target": 300.07,
+      "ltp": 296.9,
+      "stop": 295.69,
+      "target": 299.92,
       "qty": 130,
       "indicators": {
         "rsi": 62.52,
-        "atr": 0.858,
+        "atr": 0.8056,
         "atr_5m": 0.3835,
         "vwap": 296.81,
         "vol_ratio": 3.31
@@ -174,16 +174,16 @@
         [
           "13:15",
           296.85,
-          296.85,
+          296.9,
           296.7,
           296.85,
-          1820
+          9040
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-08T13:16:38.949977+05:30"
+      "outcome_at": "2026-12-08T13:18:44.175455+05:30"
     }
   ]
 }
