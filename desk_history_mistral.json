@@ -9522,5 +9522,35 @@
     "outcome": "CLOSE",
     "outcome_r": 2.16,
     "outcome_at": "2026-12-08T05:33:47+05:30"
+  },
+  {
+    "signal_id": "20261208-110752-BHARTIARTL",
+    "signal_time": "2026-12-08T11:07:52+05:30",
+    "judged_at": "2026-12-08T11:08:12+05:30",
+    "age_min": 0.3,
+    "ticker": "BHARTIARTL",
+    "action": "BUY",
+    "entry": 2057.9,
+    "stop": 2045.6,
+    "target": 2088.66,
+    "qty": 9,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break above 2067.5 with follow-through volume > 2x avg. 5m volume (100k+)",
+    "setup_hash": "3d7967c6b05de37182dd33fd425d539b57b1455e",
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.68,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI (59.96) is neutral, not overbought. Candle structure shows a failed breakout attempt at 10:25 (2067.5 high) with no follow-through. The last 12 candles reveal a choppy tape with no clear momentum; the 11:05 candle closed lower than the 10:55 high (2058.0) and lacks conviction. ATR buffer (8.20) suggests a tight stop (1.5 ATR) but no clear breakout structure. The target (2088.66) is 3.75 ATR away, but the tape lacks a catalyst for a late-session push.",
+      "sentiment": "No headline information available. Volume behavior shows a spike at 10:25 (154k) but no sustained follow-through. Sector-wide prints are not visible in the data, and the tape lacks a clear directional bias. The vol_ratio (1.87) is elevated but not exceptional for a late-session entry.",
+      "macro": "NIFTY is +0.71% at 26105.35, but the time-to-close (263 minutes) is too late for a speculative long entry without a clear breakout or macro catalyst. Late-session entries require exceptional structure, and this setup lacks it. The index tape is not showing a strong upward bias post-11:07.",
+      "risk": "Reward:risk (2.5) is mathematically attractive, but the stop distance (1.5 ATR) is too tight for a late-session trade without a defined breakout. No results_risk identified, but the lack of follow-through and choppy tape increases the risk of a false breakout. Feasibility is not flagged, but the target (2088.66) is unlikely to be reached in 263 minutes without a catalyst."
+    },
+    "rationale": "BHARTIARTL fails on technical structure (no clear breakout or momentum), lacks late-session macro alignment, and shows no follow-through despite elevated volume spikes. The trade is speculative without a defined catalyst, and the risk of a false breakout outweighs the reward. Default to SKIP unless a break above 2067.5 with volume > 100k materializes.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
