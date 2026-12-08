@@ -9764,5 +9764,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261208-131637-BPCL",
+    "signal_time": "2026-12-08T13:16:37+05:30",
+    "judged_at": "2026-12-08T13:16:56+05:30",
+    "age_min": 0.3,
+    "ticker": "BPCL",
+    "action": "BUY",
+    "entry": 296.85,
+    "stop": 295.56,
+    "target": 300.07,
+    "qty": 130,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "520220a9eb5943cb88da68f6adaf4f3764287644",
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.49,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 62.52 indicates mild overbought conditions, but the 5m candle at 13:15 (entry price) is a doji-like candle with negligible range (296.70-296.85), suggesting indecision. The last 12 candles show a choppy tape with no clear follow-through momentum; the 13:10 candle (high 297.15) failed to sustain above 297.00, and volume spiked only on rejection (93,602). ATR buffer (0.858) is tight, and the stop (295.56) is 1.5 ATR away, but the target (300.07) is 3.75 ATR away—unrealistic in 134 minutes. No clean breakout structure.",
+      "sentiment": "No headline information available. Volume behavior shows sector-wide indecision: BPCL’s 13:10 spike (93,602) was not followed by sustained buying; instead, the 13:15 candle closed flat with low volume (18,200). Energy sector prints are neutral per scout, but tape lacks conviction.",
+      "macro": "NIFTY is bullish, but late-session entries (134 minutes left) require exceptional structure. BPCL’s action is detached from index momentum; the stock is trading in a narrow range (296.05-297.15) while NIFTY spot (26,049) is near session highs. No macro alignment.",
+      "risk": "Target (300.07) is 3.75 ATR away, requiring a 1.3% move in 134 minutes (~0.05%/min), which is implausible given the current tape. Stop (295.56) is 0.43% below entry, offering a 2.5:1 reward:risk—but the target is unachievable without a catalyst. No results risk, but feasibility is **INFEASIBLE** due to time constraints and lack of momentum."
+    },
+    "rationale": "BPCL’s BUY at 296.85 lacks a clean technical setup, macro alignment, and feasibility. The doji-like candle at entry, choppy tape, and detached volume from sector prints justify a SKIP. Even if entered, the target is unreachable in 134 minutes without a catalyst, and the stop is too tight for the risk profile. Confidence in SKIP is high (85) due to structural flaws.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
