@@ -9552,5 +9552,37 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261208-111159-BHARTIARTL",
+    "signal_time": "2026-12-08T11:11:59+05:30",
+    "judged_at": "2026-12-08T11:12:20+05:30",
+    "age_min": 0.4,
+    "ticker": "NTPC",
+    "action": "SELL",
+    "entry": 322.8,
+    "stop": 324.79,
+    "target": 317.82,
+    "qty": 60,
+    "verdict": "SKIP",
+    "confidence": null,
+    "filter": "SELL_FILTER_REGIME",
+    "raw_verdict": null,
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.71,
+    "setup_hash": "3ad0ca9e5776b53051d421046905336a82c02eea",
+    "trigger": "",
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "",
+      "sentiment": "",
+      "macro": "",
+      "risk": "SELL filtered: NIFTY 50 day +0.71% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
+    },
+    "rationale": "SELL filtered: NIFTY 50 day +0.71% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
