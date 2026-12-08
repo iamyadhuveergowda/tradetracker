@@ -1,23 +1,23 @@
 {
-  "signal_id": "20261208-110752-BHARTIARTL",
-  "generated_at": "2026-12-08T11:07:52.501180+05:30",
-  "nifty_ltp": 26105.35,
+  "signal_id": "20261208-110958-BHARTIARTL",
+  "generated_at": "2026-12-08T11:09:58.881898+05:30",
+  "nifty_ltp": 26101.3,
   "candidates": [
     {
       "ticker": "BHARTIARTL",
       "signal": "BUY",
-      "ltp": 2057.9,
-      "stop": 2045.6,
-      "target": 2088.66,
+      "ltp": 2058.2,
+      "stop": 2045.94,
+      "target": 2088.85,
       "qty": 9,
       "indicators": {
         "rsi": 59.96,
-        "atr": 8.2016,
+        "atr": 8.1729,
         "atr_5m": 5.0082,
-        "vwap": 2051.07,
+        "vwap": 2051.37,
         "vol_ratio": 1.87
       },
-      "scout_reason": "NIFTY 50 +0.71% overextended for BUY; size cut 50%",
+      "scout_reason": "NIFTY 50 +0.69% overextended for BUY; size cut 50%",
       "candles_5m": [
         [
           "09:30",
@@ -174,16 +174,16 @@
         [
           "11:05",
           2054.7,
-          2058.4,
+          2059.6,
           2053.8,
-          2057.0,
-          75128
+          2058.2,
+          133085
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-08T11:07:55.301886+05:30"
+      "outcome_at": "2026-12-08T11:10:00.137453+05:30"
     }
   ]
 }
