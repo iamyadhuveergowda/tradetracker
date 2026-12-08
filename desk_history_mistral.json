@@ -9614,5 +9614,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261208-113139-ADANIPORTS",
+    "signal_time": "2026-12-08T11:31:39+05:30",
+    "judged_at": "2026-12-08T11:31:58+05:30",
+    "age_min": 0.3,
+    "ticker": "ADANIPORTS",
+    "action": "BUY",
+    "entry": 1917.3,
+    "stop": 1908.3,
+    "target": 1939.8,
+    "qty": 10,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break above 1922.9 with volume > 30k and RSI > 60",
+    "setup_hash": "b107f411e3f14720bd8bad00b19bdffdd15c0044",
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.81,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 50.72 is neutral; no clear momentum. Last 5m candle (11:30) is a doji with low volume (3802), indicating indecision. ATR buffer (6.0013) suggests a tight stop at 1908.3 (1.5 ATR), but the target (1939.8) is 3.75 ATR away—unrealistic in 239 minutes. No follow-through on the 11:25 breakout attempt (volume 37188 was a spike but failed to sustain). Candle structure lacks conviction for a late-session entry.",
+      "sentiment": "No headline information available. Volume behavior shows weak follow-through: the 11:25 spike (37188) was unsustainable, and subsequent candles (11:30) show low participation. Sector-wide prints are not visible in the data, but the lack of volume on the 11:30 candle suggests fading interest.",
+      "macro": "NIFTY is +0.80% overextended, but late-session entries (239 minutes left) require exceptional structure. ADANIPORTS is not leading the index tape; it is lagging with no clear macro alignment. The trade direction (BUY) does not align with the time-of-day dynamics (typically consolidation or profit-booking in the last 2 hours).",
+      "risk": "Target distance (1939.8) is 3.75 ATR away, which is infeasible in 239 minutes (feasibility field empty, but ATR-based math confirms). Stop distance is tight (1.5 ATR), and no results risk is present. Reward:risk of 2.5 is misleading due to the impractical target distance. Late-session volatility is low, reducing the likelihood of a quick move."
+    },
+    "rationale": "ADANIPORTS lacks a clean technical setup, weak volume follow-through, and misaligned macro dynamics for a late-session BUY. The target is infeasible in the remaining time (3.75 ATR in 239 minutes), and the candle structure shows indecision. Default to SKIP unless a break above 1922.9 with volume > 30k and RSI > 60 materializes, which would warrant reconsideration.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
