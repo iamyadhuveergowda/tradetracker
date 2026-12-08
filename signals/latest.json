@@ -1,23 +1,23 @@
 {
-  "signal_id": "20261208-111159-BHARTIARTL",
-  "generated_at": "2026-12-08T11:11:59.104479+05:30",
-  "nifty_ltp": 26107.15,
+  "signal_id": "20261208-111401-BHARTIARTL",
+  "generated_at": "2026-12-08T11:14:01.817542+05:30",
+  "nifty_ltp": 26103.7,
   "candidates": [
     {
       "ticker": "BHARTIARTL",
       "signal": "BUY",
-      "ltp": 2058.8,
-      "stop": 2046.54,
-      "target": 2089.45,
+      "ltp": 2062.4,
+      "stop": 2050.14,
+      "target": 2093.05,
       "qty": 9,
       "indicators": {
         "rsi": 63.57,
         "atr": 8.1729,
         "atr_5m": 5.0648,
-        "vwap": 2051.48,
+        "vwap": 2051.79,
         "vol_ratio": 2.12
       },
-      "scout_reason": "NIFTY 50 +0.72% overextended for BUY; size cut 50%",
+      "scout_reason": "NIFTY 50 +0.70% overextended for BUY; size cut 50%",
       "candles_5m": [
         [
           "09:35",
@@ -174,32 +174,32 @@
         [
           "11:10",
           2058.1,
-          2058.8,
+          2064.0,
           2055.6,
-          2058.8,
-          21050
+          2062.4,
+          64448
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-08T11:12:02.411723+05:30"
+      "outcome_at": "2026-12-08T11:14:04.784943+05:30"
     },
     {
       "ticker": "NTPC",
       "signal": "SELL",
-      "ltp": 322.8,
-      "stop": 324.79,
-      "target": 317.82,
+      "ltp": 322.7,
+      "stop": 324.69,
+      "target": 317.72,
       "qty": 60,
       "indicators": {
         "rsi": 41.18,
         "atr": 1.3287,
         "atr_5m": 0.6515,
-        "vwap": 323.19,
+        "vwap": 323.17,
         "vol_ratio": 3.36
       },
-      "scout_reason": "NIFTY 50 +0.72% trending; SELL size cut 50%",
+      "scout_reason": "NIFTY 50 +0.70% trending; SELL size cut 50%",
       "candles_5m": [
         [
           "09:35",
@@ -357,15 +357,15 @@
           "11:10",
           322.9,
           322.9,
-          322.5,
-          322.75,
-          139853
+          322.45,
+          322.55,
+          219827
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-08T11:12:02.411743+05:30"
+      "outcome_at": "2026-12-08T11:14:04.784964+05:30"
     }
   ]
 }
