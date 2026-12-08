@@ -1,23 +1,23 @@
 {
-  "signal_id": "20261208-114156-JSWSTEEL",
-  "generated_at": "2026-12-08T11:41:56.049746+05:30",
-  "nifty_ltp": 26104.1,
+  "signal_id": "20261208-114356-JSWSTEEL",
+  "generated_at": "2026-12-08T11:43:56.840814+05:30",
+  "nifty_ltp": 26107.5,
   "candidates": [
     {
       "ticker": "JSWSTEEL",
       "signal": "BUY",
-      "ltp": 1352.0,
-      "stop": 1345.19,
-      "target": 1369.03,
+      "ltp": 1353.0,
+      "stop": 1346.19,
+      "target": 1370.03,
       "qty": 14,
       "indicators": {
         "rsi": 62.2,
         "atr": 4.5413,
         "atr_5m": 2.4448,
-        "vwap": 1349.89,
+        "vwap": 1349.93,
         "vol_ratio": 5.51
       },
-      "scout_reason": "NIFTY 50 +0.71% overextended for BUY; size cut 50%",
+      "scout_reason": "NIFTY 50 +0.72% overextended for BUY; size cut 50%",
       "candles_5m": [
         [
           "10:05",
@@ -176,14 +176,14 @@
           1353.0,
           1353.0,
           1351.7,
-          1352.4,
-          2742
+          1353.0,
+          8510
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-08T11:41:57.271084+05:30"
+      "outcome_at": "2026-12-08T11:43:58.033291+05:30"
     }
   ]
 }
