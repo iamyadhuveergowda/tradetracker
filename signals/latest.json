@@ -1,14 +1,14 @@
 {
-  "signal_id": "20261208-122326-BRITANNIA",
-  "generated_at": "2026-12-08T12:23:26.648831+05:30",
-  "nifty_ltp": 26012.65,
+  "signal_id": "20261208-122524-BRITANNIA",
+  "generated_at": "2026-12-08T12:25:24.471727+05:30",
+  "nifty_ltp": 26017.65,
   "candidates": [
     {
       "ticker": "BRITANNIA",
       "signal": "BUY",
-      "ltp": 4989.0,
-      "stop": 4960.45,
-      "target": 5060.38,
+      "ltp": 4995.4,
+      "stop": 4966.85,
+      "target": 5066.78,
       "qty": 7,
       "indicators": {
         "rsi": 52.78,
@@ -183,7 +183,7 @@
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-08T12:23:27.570978+05:30"
+      "outcome_at": "2026-12-08T12:25:28.522715+05:30"
     }
   ]
 }
