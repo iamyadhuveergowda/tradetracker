@@ -9704,5 +9704,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261208-123529-DRREDDY",
+    "signal_time": "2026-12-08T12:35:29+05:30",
+    "judged_at": "2026-12-08T12:35:55+05:30",
+    "age_min": 0.4,
+    "ticker": "DRREDDY",
+    "action": "BUY",
+    "entry": 1439.8,
+    "stop": 1429.72,
+    "target": 1465.0,
+    "qty": 26,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break above 1440.1 with volume > 100k and RSI > 60",
+    "setup_hash": "b0cc5f2b065b92bbe44baf9f8fb217b3ec4b856a",
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.42,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 50.24 is neutral; no clear momentum bias. The 12:35 candle is a small bullish candle with low volume (4372), failing to confirm the 1439.6 high from 12:30. ATR buffer (6.72) suggests a tight stop (1429.72) and a target (1465.0) that is 3.75 ATR away. The 12:30 candle shows a spike in volume (102468) but no follow-through; the 12:35 candle lacks conviction. Structure is weak for a late-session entry.",
+      "sentiment": "No headline information available. Volume ratio (2.71) is elevated but not exceptional; sector-wide prints are not visible in the data. The lack of follow-through on the 12:30 spike suggests caution.",
+      "macro": "NIFTY is at 26024.55, and the time remaining (175 minutes) is insufficient for a 2.5x reward:risk trade unless exceptional structure is present. Late-session entries require stronger confirmation, which is missing here.",
+      "risk": "Reward:risk is 2.5, but the target distance (3.75 ATR) is aggressive for the time left. Stop distance (1.5 ATR) is tight, and the stock has no results risk. Feasibility is empty, but the trade lacks conviction for a late-session entry."
+    },
+    "rationale": "Weak candle structure, lack of follow-through, and insufficient time to target make this a high-risk, low-conviction setup. Requires a break above 1440.1 with volume > 100k and RSI > 60 to even consider, which is not present.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
