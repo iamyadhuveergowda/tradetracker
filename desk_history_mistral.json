@@ -10010,5 +10010,37 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261209-113025-AXISBANK",
+    "signal_time": "2026-12-09T11:30:25+05:30",
+    "judged_at": "2026-12-09T11:30:50+05:30",
+    "age_min": 0.4,
+    "ticker": "AXISBANK",
+    "action": "SELL",
+    "entry": 1422.0,
+    "stop": 1429.8,
+    "target": 1402.5,
+    "qty": 27,
+    "verdict": "SKIP",
+    "confidence": null,
+    "filter": "SELL_FILTER_REGIME",
+    "raw_verdict": null,
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.06,
+    "setup_hash": "e4b67c99ecb60cf42b11f542b0f06cecaea926b6",
+    "trigger": "",
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "",
+      "sentiment": "",
+      "macro": "",
+      "risk": "SELL filtered: NIFTY 50 day -0.06% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
+    },
+    "rationale": "SELL filtered: NIFTY 50 day -0.06% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
