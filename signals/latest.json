@@ -1,32 +1,24 @@
 {
-  "signal_id": "20261209-111929-POWERGRID",
-  "generated_at": "2026-12-09T11:19:29.417527+05:30",
-  "nifty_ltp": 25921.8,
+  "signal_id": "20261209-112132-POWERGRID",
+  "generated_at": "2026-12-09T11:21:32.748695+05:30",
+  "nifty_ltp": 25921.2,
   "candidates": [
     {
       "ticker": "POWERGRID",
       "signal": "BUY",
-      "ltp": 267.5,
-      "stop": 265.89,
-      "target": 271.53,
+      "ltp": 267.55,
+      "stop": 265.94,
+      "target": 271.58,
       "qty": 144,
       "indicators": {
-        "rsi": 55.86,
+        "rsi": 58.85,
         "atr": 1.0751,
-        "atr_5m": 0.5647,
+        "atr_5m": 0.5815,
         "vwap": 267.2,
-        "vol_ratio": 4.82
+        "vol_ratio": 2.23
       },
       "scout_reason": "NIFTY NEUTRAL, sector ENERGY NEUTRAL",
       "candles_5m": [
-        [
-          "09:40",
-          268.0,
-          268.8,
-          267.7,
-          268.65,
-          331457
-        ],
         [
           "09:45",
           268.65,
@@ -176,14 +168,22 @@
           267.1,
           267.8,
           267.0,
+          267.45,
+          402422
+        ],
+        [
+          "11:20",
           267.5,
-          389698
+          267.7,
+          267.5,
+          267.55,
+          148349
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-09T11:19:30.403553+05:30"
+      "outcome_at": "2026-12-09T11:21:35.491764+05:30"
     }
   ]
 }
