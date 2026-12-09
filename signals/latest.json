@@ -1,20 +1,20 @@
 {
-  "signal_id": "20261209-124600-ADANIENT",
-  "generated_at": "2026-12-09T12:46:00.791274+05:30",
-  "nifty_ltp": 25951.9,
+  "signal_id": "20261209-124836-ADANIENT",
+  "generated_at": "2026-12-09T12:48:36.818330+05:30",
+  "nifty_ltp": 25936.25,
   "candidates": [
     {
       "ticker": "ADANIENT",
       "signal": "SELL",
-      "ltp": 2539.5,
-      "stop": 2558.39,
-      "target": 2492.28,
+      "ltp": 2535.4,
+      "stop": 2554.29,
+      "target": 2488.18,
       "qty": 15,
       "indicators": {
         "rsi": 49.92,
         "atr": 12.5923,
         "atr_5m": 7.0254,
-        "vwap": 2541.26,
+        "vwap": 2541.24,
         "vol_ratio": 4.04
       },
       "scout_reason": "NIFTY NEUTRAL, sector DIVERSIFIED NEUTRAL",
@@ -175,15 +175,15 @@
           "12:45",
           2540.2,
           2540.5,
-          2538.3,
-          2539.7,
-          2542
+          2535.0,
+          2535.4,
+          8220
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-09T12:46:01.519635+05:30"
+      "outcome_at": "2026-12-09T12:48:37.943229+05:30"
     }
   ]
 }
