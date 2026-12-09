@@ -10326,5 +10326,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261209-133956-KOTAKBANK",
+    "signal_time": "2026-12-09T13:39:56+05:30",
+    "judged_at": "2026-12-09T13:40:18+05:30",
+    "age_min": 0.4,
+    "ticker": "KOTAKBANK",
+    "action": "SELL",
+    "entry": 515.35,
+    "stop": 517.52,
+    "target": 509.91,
+    "qty": 75,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break below 515.30 with volume > 2x avg (509k) and RSI < 35",
+    "setup_hash": "05f26d92bccf4327f83de59857c05b787770f21c",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.3,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "Weak candle structure at entry: 13:35 candle is a doji with low volume (153k vs. 509k avg in last 5m), failing to close below 515.30 despite intraday low of 514.50. RSI (41.67) is neutral, not oversold. Stop distance (1.5 ATR) is tight for a late-session trade. ATR buffer (1.45) suggests limited room for error. No clear momentum shift; 13:30 candle (509k vol) was a bearish engulfing but failed to sustain follow-through.",
+      "sentiment": "No headline information available. Sector-wide bank prints show mixed tape: volume ratio (3.82) is elevated but not exceptional. Follow-through is weak; no clear sector-wide bearish momentum beyond NIFTY's neutral bias.",
+      "macro": "Trade direction (SELL) aligns with NIFTY's neutral-to-bearish bias but is misaligned with time-of-day dynamics. Late-session entries (111 mins left) require exceptional structure or a clear breakout/breakdown. Current setup lacks urgency; no catalyst for a forced move.",
+      "risk": "Reward:risk (2.51) is mathematically attractive but ignores feasibility. Target distance (3.75 ATR) is tight for 111 mins remaining (feasibility: TIGHT). No results risk, but pre-open or earnings-related volatility could disrupt the trade. Stop loss (517.52) is above recent highs (517.65 at 12:40), increasing exposure to a false break."
+    },
+    "rationale": "KOTAKBANK's SELL setup is invalid without a confirmed breakdown below 515.30 with volume > 509k and RSI < 35. Current structure lacks momentum, follow-through, and macro alignment for a late-session trade. Feasibility is TIGHT (3.75 ATR in 111 mins), and the stop loss is poorly placed above recent highs. Default to SKIP pending a clearer breakdown.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
