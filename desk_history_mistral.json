@@ -9948,5 +9948,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261209-111929-POWERGRID",
+    "signal_time": "2026-12-09T11:19:29+05:30",
+    "judged_at": "2026-12-09T11:19:47+05:30",
+    "age_min": 0.3,
+    "ticker": "POWERGRID",
+    "action": "BUY",
+    "entry": 267.5,
+    "stop": 265.89,
+    "target": 271.53,
+    "qty": 144,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "0340a122fb87ce48cfedebc4b015cd1d3d41fe8e",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.03,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 55.86 suggests neutral momentum; ATR buffer (1.0751) is tight, and the stop (265.89) is only 1.5 ATR away. The last 5m candle (11:15) shows a bullish close (267.5) but lacks follow-through momentum (high at 267.8, close at 267.5). No clear breakout structure; volume spike at 11:10 (755542) is isolated and not sustained. Candle structure is choppy with no defined trend direction.",
+      "sentiment": "No headline information available. Volume behavior is erratic: high volume at 11:10 (755542) but no follow-through in subsequent candles. Sector (ENERGY) and index (NIFTY NEUTRAL) are neutral, but tape lacks directional conviction.",
+      "macro": "Late-session entry (251 minutes to close) requires exceptional structure. NIFTY spot (25921.8) is neutral, and no macro alignment is evident. Energy sector is neutral, but no late-session rally is justified by the tape.",
+      "risk": "Target (271.53) is 3.75 ATR away, offering a 2.5 reward:risk ratio. However, stop is too close (1.5 ATR), and feasibility is TIGHT given time left (251 minutes). No results risk, but late-session entries are inherently risky without clear momentum."
+    },
+    "rationale": "POWERGRID lacks a clean technical setup, with choppy candles, neutral RSI, and no sustained volume follow-through. Late-session entry is high-risk without exceptional structure, and the stop is too close for comfort. Default to SKIP despite neutral sector/index.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
