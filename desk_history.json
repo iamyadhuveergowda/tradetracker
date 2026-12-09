@@ -3627,5 +3627,37 @@
     "outcome": "CLOSE",
     "outcome_r": 1.09,
     "outcome_at": "2026-12-09T03:27:44+05:30"
+  },
+  {
+    "signal_id": "20261209-110711-ASIANPAINT",
+    "signal_time": "2026-12-09T11:07:11+05:30",
+    "judged_at": "2026-12-09T11:07:30+05:30",
+    "age_min": 0.3,
+    "ticker": "ASIANPAINT",
+    "action": "SELL",
+    "entry": 2565.2,
+    "stop": 2580.59,
+    "target": 2526.72,
+    "qty": 15,
+    "verdict": "SKIP",
+    "confidence": null,
+    "filter": "SELL_FILTER_REGIME",
+    "raw_verdict": null,
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.13,
+    "setup_hash": "12ebc01c3c1e3ddf4fa002c68724bd73c3e27219",
+    "trigger": "",
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "",
+      "sentiment": "",
+      "macro": "",
+      "risk": "SELL filtered: NIFTY 50 day -0.13% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
+    },
+    "rationale": "SELL filtered: NIFTY 50 day -0.13% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
