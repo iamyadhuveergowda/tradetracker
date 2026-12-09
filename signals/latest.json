@@ -1,20 +1,20 @@
 {
-  "signal_id": "20261209-113025-AXISBANK",
-  "generated_at": "2026-12-09T11:30:25.007285+05:30",
-  "nifty_ltp": 25915.55,
+  "signal_id": "20261209-113238-AXISBANK",
+  "generated_at": "2026-12-09T11:32:38.239001+05:30",
+  "nifty_ltp": 25921.25,
   "candidates": [
     {
       "ticker": "AXISBANK",
       "signal": "SELL",
-      "ltp": 1422.0,
-      "stop": 1429.8,
-      "target": 1402.5,
+      "ltp": 1422.3,
+      "stop": 1430.08,
+      "target": 1402.85,
       "qty": 27,
       "indicators": {
         "rsi": 45.72,
-        "atr": 5.1996,
+        "atr": 5.1874,
         "atr_5m": 2.8123,
-        "vwap": 1425.65,
+        "vwap": 1425.63,
         "vol_ratio": 2.66
       },
       "scout_reason": "NIFTY NEUTRAL, sector BANK NEUTRAL",
@@ -177,13 +177,13 @@
           1422.7,
           1422.0,
           1422.3,
-          3664
+          10270
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
-      "outcome_reason": "INTO_WALL: entry 1422.0 is within 0.5*ATR (2.5998) of recent swing low 1421.0",
-      "outcome_at": "2026-12-09T11:30:31.167817+05:30"
+      "outcome_reason": "DEBATE: BULL: entry 1422.3 is below VWAP 1425.63, stop 1430.08 is correctly above entry, target 1402.85 is within expected travel 37.57 (19.45 pts < 1.5×37.57). BEAR: target lies 12.25 pts below the s",
+      "outcome_at": "2026-12-09T11:32:44.341600+05:30"
     }
   ]
 }
