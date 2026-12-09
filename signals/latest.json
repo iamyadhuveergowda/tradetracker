@@ -1,20 +1,20 @@
 {
-  "signal_id": "20261209-131622-DRREDDY",
-  "generated_at": "2026-12-09T13:16:22.481816+05:30",
-  "nifty_ltp": 25889.4,
+  "signal_id": "20261209-131835-DRREDDY",
+  "generated_at": "2026-12-09T13:18:35.659848+05:30",
+  "nifty_ltp": 25888.15,
   "candidates": [
     {
       "ticker": "DRREDDY",
       "signal": "BUY",
-      "ltp": 1445.0,
-      "stop": 1438.01,
-      "target": 1462.47,
+      "ltp": 1445.3,
+      "stop": 1438.31,
+      "target": 1462.77,
       "qty": 26,
       "indicators": {
         "rsi": 58.84,
         "atr": 4.6575,
         "atr_5m": 2.5493,
-        "vwap": 1439.49,
+        "vwap": 1439.51,
         "vol_ratio": 3.15
       },
       "scout_reason": "NIFTY NEUTRAL, sector PHARMA NEUTRAL",
@@ -176,14 +176,14 @@
           1445.5,
           1446.0,
           1445.0,
-          1446.0,
-          1861
+          1445.1,
+          5449
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
-      "outcome_reason": "DISTRIBUTION: heavy volume bar at 13:10 (53550) printed into highs against BUY direction",
-      "outcome_at": "2026-12-09T13:16:31.136062+05:30"
+      "outcome_reason": "scout: omitted from LLM output",
+      "outcome_at": "2026-12-09T13:18:39.456434+05:30"
     },
     {
       "ticker": "BAJAJ-AUTO",
@@ -196,7 +196,7 @@
         "rsi": 45.14,
         "atr": 34.8972,
         "atr_5m": 17.9757,
-        "vwap": 10203.15,
+        "vwap": 10203.0,
         "vol_ratio": 2.35
       },
       "scout_reason": "NIFTY NEUTRAL, sector AUTO BEARISH",
@@ -356,16 +356,16 @@
         [
           "13:15",
           10168.0,
-          10169.0,
+          10172.0,
+          10165.0,
           10166.0,
-          10169.0,
-          370
+          1088
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-09T13:16:31.136082+05:30"
+      "outcome_at": "2026-12-09T13:18:39.456455+05:30"
     }
   ]
 }
