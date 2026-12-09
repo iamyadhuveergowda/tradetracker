@@ -4007,5 +4007,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261209-133956-KOTAKBANK",
+    "signal_time": "2026-12-09T13:39:56+05:30",
+    "judged_at": "2026-12-09T13:40:18+05:30",
+    "age_min": 0.4,
+    "ticker": "KOTAKBANK",
+    "action": "SELL",
+    "entry": 515.35,
+    "stop": 517.52,
+    "target": 509.91,
+    "qty": 75,
+    "verdict": "SKIP",
+    "confidence": 75,
+    "trigger": "Valid only on a breakdown below 514.50 with volume confirmation",
+    "setup_hash": "05f26d92bccf4327f83de59857c05b787770f21c",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.3,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI sits at 41.67 and price has trended lower from 517.55 to 515.35. However, the 13:30 candle printed a massive volume spike (509,049 shares) with a long lower wick testing 514.50 before rebounding to close at 515.80, signaling strong absorption. Entering short at 515.35 sits directly above that demand floor without breakdown confirmation.",
+      "sentiment": "No headline news information is available. Tape reveals heavy participation (vol_ratio 3.82), but the concentration of volume at 13:30 produced an intraday rejection from 514.50 rather than clean downward follow-through.",
+      "macro": "NIFTY is bearish at 25859.85 supporting short bias, but sector BANK is neutral, limiting momentum. With 111 minutes remaining, intraday follow-through cannot rely on broader banking tailwinds.",
+      "risk": "Target distance of 3.75 ATR (5.44 pts to 509.91) is ambitious to achieve in the remaining 111 minutes against a neutral sector backdrop. Stop distance of 1.5 ATR (517.52) offers a 2.51 R:R, but odds of reaching target are reduced by immediate support at 514.50. Results risk is empty."
+    },
+    "rationale": "While NIFTY is bearish, KOTAKBANK's 13:30 high-volume bar printed clear buying absorption down to 514.50. Chasing a short at 515.35 without breaking 514.50 to cover 3.75 ATR in 111 minutes is low-probability; SKIP.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
