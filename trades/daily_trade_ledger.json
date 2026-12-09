@@ -3115,7 +3115,7 @@
     "ticker": "ITC",
     "action": "SELL",
     "qty": 64,
-    "remaining_qty": 64,
+    "remaining_qty": 0,
     "requested_qty": 64,
     "locked_margin_per_share": 60.27,
     "partial_booked": false,
@@ -3126,21 +3126,26 @@
     "open": 301.85,
     "high": 301.85,
     "low": 301.25,
-    "close": 301.3,
+    "close": 301.2,
     "time": "12:43:35",
-    "status": "OPEN ⏳",
-    "exit_price": null,
-    "net_pnl": 0.0,
+    "status": "LOSS 🔴",
+    "exit_price": 301.35,
+    "net_pnl": -54.0,
     "rationale": "BULL: Entry just below VWAP with price testing lower lows, heavy volume absorption at 12:35 supports downside and target 298.48 is within 1.5×expected travel (3.07 pts vs 5.99 pts) and stop 302.78 gives ~1.5 ATR risk. / BEAR: Target requires a 3.07 pt move (~3.75 ATR) toward session low and stop sits near recent highs, risking early stop; RSI 38.75 may signal bounce. / VERDICT: APPROVE",
     "events": [
       {
         "time": "2026-12-09T12:43:35+05:30",
         "type": "ENTRY",
         "text": "PAPER SELL 64 @ ₹301.35"
+      },
+      {
+        "time": "2026-12-09T15:10:14+05:30",
+        "type": "EXIT",
+        "text": "15:10 square-off: 64 @ ₹301.35, net ₹-54.00"
       }
     ],
     "mode": "PAPER",
-    "last_price": 301.3,
+    "last_price": 301.35,
     "atr": 0.8177,
     "target_booked": false,
     "breakeven_set": false,
@@ -3152,10 +3157,21 @@
     "stop_atr_mult": 1.5,
     "rvol": 0.71,
     "rule_version": "v14",
-    "entry_brokerage_remaining": 20.0,
-    "charges": {},
-    "pnl_by_date": {},
+    "entry_brokerage_remaining": 0.0,
+    "charges": {
+      "brokerage": 40.0,
+      "exchange": 1.15,
+      "sebi": 0.04,
+      "stt": 4.82,
+      "stamp": 0.58,
+      "gst": 7.41,
+      "total": 54.0
+    },
+    "pnl_by_date": {
+      "2026-12-09": -54.0
+    },
     "orders": {},
-    "breakeven_price": 300.14
+    "breakeven_price": 300.14,
+    "exit_time": "2026-12-09T15:10:14+05:30"
   }
 ]
