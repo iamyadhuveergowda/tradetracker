@@ -3145,7 +3145,7 @@
     "target_booked": false,
     "breakeven_set": false,
     "mfe_r": 0.366,
-    "mae_r": -0.041,
+    "mae_r": -0.122,
     "size_tag": "short_halfsize_ab",
     "size_reason": "short_halfsize",
     "vol_ratio": 4.16,
