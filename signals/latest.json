@@ -1,20 +1,20 @@
 {
-  "signal_id": "20261210-112538-NTPC",
-  "generated_at": "2026-12-10T11:25:38.175485+05:30",
-  "nifty_ltp": 25854.25,
+  "signal_id": "20261210-112744-NTPC",
+  "generated_at": "2026-12-10T11:27:44.208736+05:30",
+  "nifty_ltp": 25856.0,
   "candidates": [
     {
       "ticker": "NTPC",
       "signal": "SELL",
-      "ltp": 317.5,
-      "stop": 319.1,
-      "target": 313.51,
+      "ltp": 317.7,
+      "stop": 319.3,
+      "target": 313.71,
       "qty": 122,
       "indicators": {
         "rsi": 40.4,
         "atr": 1.0643,
         "atr_5m": 0.5805,
-        "vwap": 318.33,
+        "vwap": 318.3,
         "vol_ratio": 1.81
       },
       "scout_reason": "NIFTY BEARISH, sector ENERGY NEUTRAL",
@@ -174,29 +174,29 @@
         [
           "11:25",
           317.4,
-          317.5,
+          317.9,
           317.4,
-          317.5,
-          14477
+          317.55,
+          153127
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-10T11:25:42.684934+05:30"
+      "outcome_at": "2026-12-10T11:27:48.249078+05:30"
     },
     {
       "ticker": "JSWSTEEL",
       "signal": "SELL",
-      "ltp": 1336.0,
-      "stop": 1343.99,
-      "target": 1316.03,
+      "ltp": 1334.9,
+      "stop": 1342.89,
+      "target": 1314.93,
       "qty": 29,
       "indicators": {
         "rsi": 44.0,
         "atr": 5.3245,
         "atr_5m": 2.8117,
-        "vwap": 1336.21,
+        "vwap": 1336.18,
         "vol_ratio": 1.73
       },
       "scout_reason": "NIFTY BEARISH, sector METAL BEARISH",
@@ -357,15 +357,15 @@
           "11:25",
           1336.0,
           1336.0,
-          1335.3,
-          1336.0,
-          433
+          1333.8,
+          1334.2,
+          6492
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-10T11:25:42.684996+05:30"
+      "outcome_at": "2026-12-10T11:27:48.249097+05:30"
     }
   ]
 }
