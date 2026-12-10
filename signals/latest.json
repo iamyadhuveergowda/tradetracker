@@ -1,14 +1,14 @@
 {
-  "signal_id": "20261210-125412-GRASIM",
-  "generated_at": "2026-12-10T12:54:12.280463+05:30",
-  "nifty_ltp": 25849.4,
+  "signal_id": "20261210-125606-GRASIM",
+  "generated_at": "2026-12-10T12:56:06.758716+05:30",
+  "nifty_ltp": 25842.6,
   "candidates": [
     {
       "ticker": "GRASIM",
       "signal": "BUY",
-      "ltp": 3183.3,
-      "stop": 3163.32,
-      "target": 3233.26,
+      "ltp": 3181.0,
+      "stop": 3161.02,
+      "target": 3230.96,
       "qty": 6,
       "indicators": {
         "rsi": 54.15,
@@ -17,7 +17,7 @@
         "vwap": 3192.61,
         "vol_ratio": 2.82
       },
-      "scout_reason": "NIFTY 50 -0.44% trending; BUY size cut 50%",
+      "scout_reason": "NIFTY 50 -0.47% trending; BUY size cut 50%",
       "candles_5m": [
         [
           "11:15",
@@ -183,7 +183,7 @@
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-10T12:54:13.238859+05:30"
+      "outcome_at": "2026-12-10T12:56:07.883993+05:30"
     }
   ]
 }
