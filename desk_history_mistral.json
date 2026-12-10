@@ -10746,5 +10746,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261210-133713-DRREDDY",
+    "signal_time": "2026-12-10T13:37:13+05:30",
+    "judged_at": "2026-12-10T13:37:33+05:30",
+    "age_min": 0.3,
+    "ticker": "DRREDDY",
+    "action": "SELL",
+    "entry": 1419.0,
+    "stop": 1426.5,
+    "target": 1400.24,
+    "qty": 13,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break below 1416.50 with volume > 30k and RSI < 30",
+    "setup_hash": "fbdd0015cba7d60b516142fbe5c29dc11c9ed904",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.62,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 36.78 is not oversold (typically <30 for intraday shorts). Candle structure shows a failed breakout at 1416.50 (13:10 candle low) with no follow-through. ATR buffer (5.0029) suggests a stop at 1426.5 is too wide for a short; risk-reward (2.5) is mathematically attractive but structure is weak. No clear momentum reversal in the last 12 candles—tape is choppy with no decisive downside follow-through.",
+      "sentiment": "No headline information available. Volume spike at 13:30 (47655) suggests late-session indecision, not conviction. Sector-wide prints (NIFTY -0.61%) are broad but lack directional clarity for a short. Volatility ratio (1.78) is neutral; no panic-selling tape.",
+      "macro": "Late-session short (113 minutes to close) requires exceptional structure. NIFTY is already down -0.61%, reducing urgency for a short. Macro alignment is weak—no clear late-session exhaustion or reversal signal.",
+      "risk": "Target (1400.24) is 3.75 ATR away, but feasibility is TIGHT (113 minutes left). Stop distance (1.5 ATR) is too loose for a short in this liquidity regime. No results risk, but pre-open or earnings-related volatility could disrupt the trade. Reward:risk (2.5) is mathematically sound, but execution risk outweighs it."
+    },
+    "rationale": "SKIP DRREDDY short due to lack of momentum, weak candle structure post-failed breakout, and late-session timing. Valid only if RSI drops below 30 with volume confirmation and a break below 1416.50—even then, feasibility remains TIGHT with 113 minutes left. Structure does not justify the risk.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
