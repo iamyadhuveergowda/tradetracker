@@ -10626,5 +10626,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261210-125007-CIPLA",
+    "signal_time": "2026-12-10T12:50:07+05:30",
+    "judged_at": "2026-12-10T12:50:26+05:30",
+    "age_min": 0.3,
+    "ticker": "CIPLA",
+    "action": "BUY",
+    "entry": 1498.2,
+    "stop": 1491.21,
+    "target": 1515.68,
+    "qty": 12,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break above 1500.90 with follow-through volume > 20k",
+    "setup_hash": "752d2e3dd1cd617254bfa7dab27cd18d4ef47b28",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.49,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 57.15 is neutral, not overbought. The 12:45 candle shows a strong bullish engulfing pattern (1497.0 → 1500.2), but the 12:50 candle is a doji at entry (1498.2 → 1497.9), indicating indecision. ATR buffer (1.5x) is tight for a late-session entry, and the stop (1491.21) is 1.5 ATR below entry, which is reasonable but leaves little room for error. Target (1515.68) is 3.75 ATR away, a 2.5:1 reward:risk ratio, but the time remaining (160 minutes) is insufficient for a clean move to target without late-session noise.",
+      "sentiment": "No headline information available. Volume spike at 12:45 (63,612) suggests sector-wide interest, but the 12:50 candle volume (139) is abnormally low, signaling weak follow-through. The NIFTY is trending lower (-0.48%), and CIPLA’s late-session rally lacks broader index participation.",
+      "macro": "The trade direction (BUY) is counter to the NIFTY’s late-session trend (-0.48%). Late-session entries in a weakening index require exceptional structure, which is absent here. The 12:45 bullish candle is an outlier in a broader downtrend, increasing macro misalignment risk.",
+      "risk": "Stop distance (1.5 ATR) is tight, and the target (1515.68) is 3.75 ATR away, which is ambitious in 160 minutes. No results risk, but the lack of follow-through volume and late-session indecision (doji) elevate risk. Feasibility is TIGHT due to time constraints and weak tape participation."
+    },
+    "rationale": "CIPLA’s late-session rally lacks conviction: the doji at entry (12:50), weak follow-through volume (139), and macro misalignment with the NIFTY’s downtrend (-0.48%) make this a high-risk setup. The 2.5:1 reward:risk is attractive, but the time remaining (160 minutes) and technical indecision outweigh the opportunity. Requires a break above 1500.90 with volume > 20k to reconsider.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
