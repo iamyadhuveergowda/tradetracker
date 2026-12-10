@@ -4457,5 +4457,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261210-134825-TATACONSUM",
+    "signal_time": "2026-12-10T13:48:25+05:30",
+    "judged_at": "2026-12-10T13:48:50+05:30",
+    "age_min": 0.4,
+    "ticker": "TATACONSUM",
+    "action": "SELL",
+    "entry": 1130.0,
+    "stop": 1135.39,
+    "target": 1116.53,
+    "qty": 17,
+    "verdict": "SKIP",
+    "confidence": 78,
+    "trigger": "Valid only on a break below 1126.00 with heavy selling volume",
+    "setup_hash": "68ae199fc35fd148fc74341117a70327c66f54fd",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.65,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI sits at 42.2, but the 5-minute structure shows a strong bullish impulse bar at 13:20 surging from 1129.2 to 1132.5 on 58,363 volume. The drift back down to 1130.1 is on declining volume, indicating consolidation rather than fresh breakdown momentum. Selling at 1130.0 is chasing into the base of that high-volume impulse.",
+      "sentiment": "No headline news information is available. Tape evidence shows the largest volume spike in the last hour was heavily buying-skewed at 13:20, showing demand absorption rather than institutional distribution.",
+      "macro": "NIFTY is down -0.65% and flagged as oversold for shorting. Entering a fresh short with 102 minutes remaining into an already extended index drop carries adverse squeeze risk.",
+      "risk": "Target distance of 3.75 ATR (1116.53) requires a 13.47-point drop in just 102 minutes, which is unrealistic given the intra-hour buying support at 1129.2-1132.5. Reward-to-risk of 2.5 is theoretical and unlikely to materialize today."
+    },
+    "rationale": "TATACONSUM experienced a sharp volume-backed pop at 13:20 (58k volume up to 1132.5), and the subsequent pullback to 1130.0 lacks aggressive selling follow-through. With 102 minutes remaining and NIFTY already down 0.65%, chasing a 3.75 ATR downside target of 1116.53 is poor risk-reward. Verdict is SKIP.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
