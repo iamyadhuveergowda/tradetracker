@@ -4097,5 +4097,35 @@
     "outcome": "CLOSE",
     "outcome_r": 0.53,
     "outcome_at": "2026-12-10T06:25:36+05:30"
+  },
+  {
+    "signal_id": "20261210-111241-LT",
+    "signal_time": "2026-12-10T11:12:41+05:30",
+    "judged_at": "2026-12-10T11:13:15+05:30",
+    "age_min": 0.6,
+    "ticker": "LT",
+    "action": "SELL",
+    "entry": 4120.0,
+    "stop": 4138.48,
+    "target": 4073.81,
+    "qty": 9,
+    "verdict": "SKIP",
+    "confidence": 75,
+    "trigger": "Valid only on a breakdown below 4116.00",
+    "setup_hash": "e88d617c712a042e97b4f19e9b8c60afd3f4336e",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.38,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "Price rallied from 4116.00 at 10:40 to 4132.00 at 11:00, then fell back to 4120.10. An entry at 4120.00 sells directly above the recent swing low support at 4116.00. RSI at 43.89 is neutral, lacking decisive breakdown momentum.",
+      "sentiment": "No headline news feed is available. Tape reveals selling surge at 11:05 (17,318 volume) followed by volume drying up sharply to 4,107 on the 11:10 bar near 4120.00, reflecting lack of immediate selling follow-through. Infrastructure sector is neutral.",
+      "macro": "Direction aligns with the bearish NIFTY index backdrop with 258 minutes remaining in the session, giving adequate time, but midday chop is approaching.",
+      "risk": "Stop is reasonable at 4138.48 (1.50 ATR, above the 4132.00 high), but the target of 4073.81 demands a 3.75 ATR extension, which is overly ambitious without clearing 4116.00 support first. Results risk is empty."
+    },
+    "rationale": "Selling LT at 4120.00 offers poor location right into the 4116.00 morning low with volume diminishing on the latest 5-minute print. Expecting a 3.75 ATR drop without a confirmed breakdown warrants a SKIP.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
