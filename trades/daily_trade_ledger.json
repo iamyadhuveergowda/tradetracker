@@ -3180,7 +3180,7 @@
     "ticker": "BAJAJ-AUTO",
     "action": "BUY",
     "qty": 1,
-    "remaining_qty": 1,
+    "remaining_qty": 0,
     "requested_qty": 1,
     "locked_margin_per_share": 2067.0,
     "partial_booked": false,
@@ -3191,36 +3191,52 @@
     "open": 10339.0,
     "high": 10349.0,
     "low": 10330.0,
-    "close": 10295.0,
+    "close": 10276.0,
     "time": "13:08:19",
-    "status": "OPEN ⏳",
-    "exit_price": null,
-    "net_pnl": 0.0,
+    "status": "LOSS 🔴",
+    "exit_price": 10274.9,
+    "net_pnl": -110.93,
     "rationale": "BULL: entry aligns just above VWAP with a tight stop, ATR‑based target (125.19) fits within expected travel (135.43) and RSI shows moderate strength; recent 5‑min candles show steady buying pressure. BEAR: target sits above the session high (10365) requiring a break of ~31 points, possible resistance and limited time left. VERDICT: APPROVE",
     "events": [
       {
         "time": "2026-12-10T13:08:19+05:30",
         "type": "ENTRY",
         "text": "PAPER BUY 1 @ ₹10335.00"
+      },
+      {
+        "time": "2026-12-10T14:15:36+05:30",
+        "type": "EXIT",
+        "text": "Stop hit: 1 @ ₹10274.90, net ₹-110.93"
       }
     ],
     "mode": "PAPER",
-    "last_price": 10295.0,
+    "last_price": 10274.9,
     "atr": 33.3853,
     "target_booked": false,
     "breakeven_set": false,
     "mfe_r": 0.3,
-    "mae_r": -0.859,
+    "mae_r": -1.178,
     "size_tag": "standard",
     "size_reason": "late_window",
     "vol_ratio": 2.2,
     "stop_atr_mult": 1.5,
     "rvol": 0.65,
     "rule_version": "v14",
-    "entry_brokerage_remaining": 20.0,
-    "charges": {},
-    "pnl_by_date": {},
+    "entry_brokerage_remaining": 0.0,
+    "charges": {
+      "brokerage": 40.0,
+      "exchange": 0.61,
+      "sebi": 0.02,
+      "stt": 2.57,
+      "stamp": 0.31,
+      "gst": 7.31,
+      "total": 50.83
+    },
+    "pnl_by_date": {
+      "2026-12-10": -110.93
+    },
     "orders": {},
-    "breakeven_price": 10385.85
+    "breakeven_price": 10385.85,
+    "exit_time": "2026-12-10T14:15:36+05:30"
   }
 ]
