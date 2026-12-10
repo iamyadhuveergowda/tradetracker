@@ -1,20 +1,20 @@
 {
-  "signal_id": "20261210-121222-RELIANCE",
-  "generated_at": "2026-12-10T12:12:22.129377+05:30",
-  "nifty_ltp": 25875.05,
+  "signal_id": "20261210-121428-RELIANCE",
+  "generated_at": "2026-12-10T12:14:28.562968+05:30",
+  "nifty_ltp": 25875.8,
   "candidates": [
     {
       "ticker": "RELIANCE",
       "signal": "SELL",
-      "ltp": 1305.7,
-      "stop": 1311.76,
-      "target": 1290.54,
+      "ltp": 1305.4,
+      "stop": 1311.46,
+      "target": 1290.24,
       "qty": 29,
       "indicators": {
         "rsi": 47.84,
         "atr": 4.0416,
         "atr_5m": 2.1312,
-        "vwap": 1309.58,
+        "vwap": 1309.52,
         "vol_ratio": 2.43
       },
       "scout_reason": "NIFTY BEARISH, sector ENERGY NEUTRAL",
@@ -175,28 +175,28 @@
           "12:10",
           1306.6,
           1306.6,
-          1305.6,
-          1305.7,
-          37724
+          1304.8,
+          1305.4,
+          124316
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-10T12:12:26.461077+05:30"
+      "outcome_at": "2026-12-10T12:14:37.175416+05:30"
     },
     {
       "ticker": "SBIN",
       "signal": "BUY",
-      "ltp": 1140.2,
-      "stop": 1134.32,
-      "target": 1154.89,
+      "ltp": 1140.5,
+      "stop": 1134.62,
+      "target": 1155.19,
       "qty": 16,
       "indicators": {
         "rsi": 62.67,
         "atr": 3.9168,
         "atr_5m": 2.1889,
-        "vwap": 1139.74,
+        "vwap": 1139.75,
         "vol_ratio": 2.22
       },
       "scout_reason": "NIFTY 50 -0.34% trending; BUY size cut 50%",
@@ -358,14 +358,14 @@
           1141.9,
           1141.9,
           1140.0,
-          1140.2,
-          31822
+          1141.0,
+          53118
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
-      "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-10T12:12:26.461096+05:30"
+      "outcome_reason": "INTO_WALL: entry 1140.5 within 0.5*ATR (1.96) of recent swing high 1142.1",
+      "outcome_at": "2026-12-10T12:14:37.175441+05:30"
     }
   ]
 }
