@@ -10446,5 +10446,35 @@
     "outcome": "CLOSE",
     "outcome_r": 0.53,
     "outcome_at": "2026-12-10T06:37:43+05:30"
+  },
+  {
+    "signal_id": "20261210-111241-LT",
+    "signal_time": "2026-12-10T11:12:41+05:30",
+    "judged_at": "2026-12-10T11:13:15+05:30",
+    "age_min": 0.6,
+    "ticker": "LT",
+    "action": "SELL",
+    "entry": 4120.0,
+    "stop": 4138.48,
+    "target": 4073.81,
+    "qty": 9,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "e88d617c712a042e97b4f19e9b8c60afd3f4336e",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.38,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 43.89 suggests neither overbought nor oversold conditions. The last 5-minute candle (11:10) closed at 4120.1, near the low of the range (4120.0), indicating weak follow-through. The 10:45 candle shows a sharp spike to 4130.8 (highest in the last 12 candles), but the subsequent candles failed to sustain momentum, with volume drying up (11:10 volume: 4107, lowest in the last 12 candles). ATR buffer (12.3181) is not violated by the stop (4138.48), but the target (4073.81) is 3.75 ATR away, which is aggressive for the remaining 258 minutes (4.3 hours). Candle structure lacks clarity for a short entry: no definitive breakdown or rejection pattern.",
+      "sentiment": "No headline information available. Volume behavior shows a spike in the 10:45 candle (14555) followed by a sharp decline in the 11:10 candle (4107), suggesting weak participation. Sector-wide prints for INFRASTRUCTURE are not visible in the data, but the lack of follow-through in LT’s tape raises skepticism about broader sector sentiment.",
+      "macro": "NIFTY is bearish as per the scout reason, but the time of day (11:12 IST, 258 minutes to close) is not ideal for late-session shorts. Late-session entries require exceptional structure, which is absent here. The index tape alignment is neutral at best for this trade.",
+      "risk": "Reward:risk is 2.5, which is mathematically favorable, but the target distance (3.75 ATR) is tight for the remaining time (258 minutes). Stop distance (1.5 ATR) is reasonable, but the lack of clear momentum and weak volume follow-through increases the risk of a false breakdown. No results risk identified for LT."
+    },
+    "rationale": "LT’s short setup lacks conviction due to weak candle structure, poor volume follow-through, and late-session timing despite NIFTY’s bearish bias. The target is aggressive for the remaining time, and the absence of a clear breakdown pattern makes this a high-risk, low-reward proposition. Default to SKIP.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
