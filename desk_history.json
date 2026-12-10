@@ -4367,5 +4367,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261210-133713-DRREDDY",
+    "signal_time": "2026-12-10T13:37:13+05:30",
+    "judged_at": "2026-12-10T13:37:34+05:30",
+    "age_min": 0.4,
+    "ticker": "DRREDDY",
+    "action": "SELL",
+    "entry": 1419.0,
+    "stop": 1426.5,
+    "target": 1400.24,
+    "qty": 13,
+    "verdict": "SKIP",
+    "confidence": 75,
+    "trigger": "Valid only on a break below 1413.50",
+    "setup_hash": "fbdd0015cba7d60b516142fbe5c29dc11c9ed904",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.62,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "The stock hit a session low of 1413.50 at 13:10 before bouncing to 1421.90 at 13:30. At 1419.0, it sits mid-range of this bounce rather than initiating a clean breakdown. RSI is low at 36.78, indicating short-term exhaustion rather than fresh trend continuation.",
+      "sentiment": "No headline news is available. On the tape, selling volume surged at 13:30 (47,655 shares) rejecting 1421.90, but follow-through stalled immediately at 13:35 with only 3,028 shares printed.",
+      "macro": "NIFTY is trading weak at 25805.75 (-0.61%), aligning with short bias, though the broader market is stretched intraday which warrants caution on late downside expansion.",
+      "risk": "Target distance of 3.75 ATR (18.76 points to 1400.24) is demanding with 113 minutes remaining in the session. Stop at 1426.50 (1.5 ATR) provides fair buffer, but requiring an expansion beyond the session low by nearly 13 points in under 2 hours offers poor probability."
+    },
+    "rationale": "DRREDDY bounced from 1413.50 to 1421.90 and is now consolidating at 1419.0. Demanding a 3.75 ATR move to 1400.24 with only 113 minutes remaining makes this short unattractive without a confirmed break below the 1413.50 base.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
