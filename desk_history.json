@@ -4247,5 +4247,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261210-122357-GRASIM",
+    "signal_time": "2026-12-10T12:23:57+05:30",
+    "judged_at": "2026-12-10T12:26:17+05:30",
+    "age_min": 2.3,
+    "ticker": "GRASIM",
+    "action": "BUY",
+    "entry": 3180.8,
+    "stop": 3160.04,
+    "target": 3232.7,
+    "qty": 6,
+    "verdict": "SKIP",
+    "confidence": 75,
+    "trigger": "Valid only on a break above 3189.00",
+    "setup_hash": "e899c7407e02d931df0a6c2b773f5d0ab442018c",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.38,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "Price rallied to a peak of 3188.9 at 12:00 before immediately pulling back to 3176.1 and stalling between 3175 and 3181. Current close at 3179.9 sits below the proposed 3180.8 entry. RSI at 55.44 is neutral, and entering here without reclaiming the 3188.9 high is buying directly into overhead resistance.",
+      "sentiment": "Tape-based sentiment only; no headline news feed is available. Volume expanded to 14,791 on the 12:15 consolidation candle after a sharp drop on the 12:05 bar, indicating heavy supply absorbing upward attempts rather than clear institutional follow-through.",
+      "macro": "NIFTY spot is weak at 25866.4 (-0.37% trending lower). Executing a long trade in the midday lull (12:23 IST) against broad market weakness requires exceptional relative strength, which has stalled over the last 20 minutes.",
+      "risk": "Target distance is 3.75 ATR (51.90 points to 3232.7), which is an aggressive ask within the 187 minutes remaining given the weak index tape and intraday stall. Stop distance is 1.5 ATR (3160.04). No results risk noted."
+    },
+    "rationale": "GRASIM stalled and rejected from 3188.9, printing choppy consolidation around 3178-3180 against a declining NIFTY (-0.37%). Requiring a 3.75 ATR expansion to target in 187 minutes without fresh upside momentum makes this BUY unfavorable. SKIP.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
