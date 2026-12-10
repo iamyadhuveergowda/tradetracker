@@ -10656,5 +10656,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261210-130323-KOTAKBANK",
+    "signal_time": "2026-12-10T13:03:23+05:30",
+    "judged_at": "2026-12-10T13:03:43+05:30",
+    "age_min": 0.3,
+    "ticker": "KOTAKBANK",
+    "action": "SELL",
+    "entry": 512.05,
+    "stop": 514.35,
+    "target": 506.31,
+    "qty": 75,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "c65fe020efd0ffe0c8d93b623f580f0726914c98",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.47,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI (44.45) is neutral, not extreme, and the stock is trading within a tight range (511.3–514.35) with no clear breakout or breakdown. The last 5m candle (13:00) closed lower (511.9) but lacks conviction (low volume: 58,077). The 12:45–13:00 candles show indecision with no follow-through momentum. ATR buffer (1.53) is tight, and the stop (514.35) is only 1.5 ATR away, making it vulnerable to a quick reversal. The target (506.31) is 3.75 ATR away, but the time-to-close (147 mins) is insufficient for a meaningful move given the lack of momentum.",
+      "sentiment": "No headline information available. Volume behavior shows a spike at 12:35 (397,718) but no sustained follow-through. Sector-wide BANK prints are neutral, and the tape lacks directional clarity. The sell action is not supported by volume or price action.",
+      "macro": "NIFTY is bearish, but the time of day (13:03, 147 mins to close) is late for a short setup. Late-session entries require exceptional structure, which is absent here. The index tape is not showing a clear downtrend or exhaustion in buyers, making this a risky time to initiate a short.",
+      "risk": "Reward:risk is 2.5, which is mathematically appealing, but the stop distance (1.5 ATR) is too tight for the current lack of momentum. The target (506.31) is feasible in ATR terms (3.75 ATR), but the time remaining (147 mins) is insufficient for a reliable move. No results risk is present, but the lack of conviction in the tape makes this a high-risk setup. Feasibility is TIGHT due to time constraints and weak structure."
+    },
+    "rationale": "SKIP: The KOTAKBANK short lacks conviction in technicals (no clear breakdown, weak volume follow-through), sentiment (neutral sector, no directional tape), and macro (late-session timing). The reward:risk is mathematically favorable, but the stop is too close, and the target is unlikely to be reached in the remaining 147 minutes without a stronger catalyst. Structure is insufficient for a GO.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
