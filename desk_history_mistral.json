@@ -10596,5 +10596,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261210-122203-GRASIM",
+    "signal_time": "2026-12-10T12:22:03+05:30",
+    "judged_at": "2026-12-10T12:22:30+05:30",
+    "age_min": 0.4,
+    "ticker": "GRASIM",
+    "action": "BUY",
+    "entry": 3178.7,
+    "stop": 3157.94,
+    "target": 3230.6,
+    "qty": 6,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break above 3188.90 with follow-through volume > 10k",
+    "setup_hash": "2705954af9975926acea013d07ed59b0a3d12864",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.41,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI (55.44) is neutral, not overbought. The last 5m candle (12:20) is a small-bodied doji with low volume (5949), lacking conviction. The 12:05 candle shows a sharp drop to 3176.1, indicating intraday weakness. ATR buffer (13.8392) suggests a stop at 3157.94 is too tight for a late-session entry; the target (3230.6) is 3.75 ATR away, which is aggressive for 188 minutes left. No clear momentum or breakout structure—just a choppy tape with no follow-through.",
+      "sentiment": "No headline information available. Volume behavior shows a spike at 11:50 (13392) but no sustained follow-through. The 12:05-12:20 range is tight (3176.1-3181.6) with no sector-wide prints visible to confirm broader participation. The vol_ratio (2.75) is elevated but not exceptional.",
+      "macro": "NIFTY is trending lower (-0.41% from open), and the time (12:22) is late in the session for a long entry. Late-session entries require exceptional structure, which is absent here. The trade direction (BUY) is counter to the index tape.",
+      "risk": "Results_risk is empty, so no earnings volatility to consider. However, the stop distance (1.5 ATR) is too close for a late-session trade, and the target (3.75 ATR) is tight given 188 minutes left. Reward:risk (2.5) is mathematically decent but structurally unsound due to lack of momentum and time constraints. Feasibility is empty, but the target_distance_atr (3.75) and time left make this a high-risk setup."
+    },
+    "rationale": "GRASIM lacks a clean technical setup, has no sector-wide sentiment confirmation, and is counter to the NIFTY tape in late session. The stop is too tight, and the target is aggressive for the time remaining. SKIP unless a break above 3188.90 with follow-through volume > 10k materializes, which would warrant a reassessment.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
