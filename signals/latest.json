@@ -1,20 +1,20 @@
 {
-  "signal_id": "20261210-111241-LT",
-  "generated_at": "2026-12-10T11:12:41.580876+05:30",
-  "nifty_ltp": 25858.85,
+  "signal_id": "20261210-111455-LT",
+  "generated_at": "2026-12-10T11:14:55.142135+05:30",
+  "nifty_ltp": 25876.4,
   "candidates": [
     {
       "ticker": "LT",
       "signal": "SELL",
-      "ltp": 4120.0,
-      "stop": 4138.48,
-      "target": 4073.81,
+      "ltp": 4121.6,
+      "stop": 4140.08,
+      "target": 4075.41,
       "qty": 9,
       "indicators": {
         "rsi": 43.89,
         "atr": 12.3181,
         "atr_5m": 6.6772,
-        "vwap": 4132.53,
+        "vwap": 4132.47,
         "vol_ratio": 1.51
       },
       "scout_reason": "NIFTY BEARISH, sector INFRASTRUCTURE NEUTRAL",
@@ -176,14 +176,14 @@
           4123.3,
           4124.6,
           4120.0,
-          4120.1,
-          4107
+          4121.2,
+          6103
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-10T11:12:42.527061+05:30"
+      "outcome_at": "2026-12-10T11:14:56.214280+05:30"
     }
   ]
 }
