@@ -3656,9 +3656,9 @@
       "risk": "SELL filtered: NIFTY 50 day -0.13% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day -0.13% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": -0.19,
+    "outcome_at": "2026-12-10T06:25:36+05:30"
   },
   {
     "signal_id": "20261209-111929-POWERGRID",
@@ -3686,9 +3686,9 @@
       "risk": "Target distance of 3.75 ATR (271.53) is excessively ambitious for POWERGRID on a neutral tape, requiring an unrealistic ~4.00 pt expansion from 267.50. While the stop at 265.89 is well-placed below the 265.95 swing low, the reward cannot be realistically extracted intraday without stronger momentum. Results risk is empty."
     },
     "rationale": "While the volume spike off 266.00 is notable, buying into overhead resistance at 268.00 with a 3.75 ATR target on a neutral utility stock carries poor realization probability. Pass on chasing this move.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-10T06:25:36+05:30"
   },
   {
     "signal_id": "20261209-112536-TATACONSUM",
@@ -3718,9 +3718,9 @@
       "risk": "SELL filtered: NIFTY 50 day +0.01% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day +0.01% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-10T06:25:36+05:30"
   },
   {
     "signal_id": "20261209-113025-AXISBANK",
@@ -3750,9 +3750,9 @@
       "risk": "SELL filtered: NIFTY 50 day -0.06% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day -0.06% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.0,
+    "outcome_at": "2026-12-10T06:25:36+05:30"
   },
   {
     "signal_id": "20261209-121124-ULTRACEMCO",
@@ -3782,9 +3782,9 @@
       "risk": "SELL filtered: NIFTY 50 day -0.02% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day -0.02% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-10T06:25:36+05:30"
   },
   {
     "signal_id": "20261209-122341-SHRIRAMFIN",
@@ -3814,9 +3814,9 @@
       "risk": "SELL filtered: NIFTY 50 day -0.02% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day -0.02% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.85,
+    "outcome_at": "2026-12-10T06:25:36+05:30"
   },
   {
     "signal_id": "20261209-124329-ITC",
@@ -3846,9 +3846,9 @@
       "risk": "SELL filtered: NIFTY 50 day +0.11% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day +0.11% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.85,
+    "outcome_at": "2026-12-10T06:25:36+05:30"
   },
   {
     "signal_id": "20261209-124600-ADANIENT",
@@ -3878,9 +3878,9 @@
       "risk": "SELL filtered: NIFTY 50 day +0.06% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day +0.06% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 1.34,
+    "outcome_at": "2026-12-10T06:25:36+05:30"
   },
   {
     "signal_id": "20261209-131622-DRREDDY",
@@ -3908,9 +3908,9 @@
       "risk": "Stop distance of 1.5 ATR (1438.01) is reasonable, but the target at 1462.47 demands a 3.75 ATR expansion (17.47 points). Traversing nearly 4 ATRs in 134 minutes without sector momentum is statistically improbable."
     },
     "rationale": "SKIP DRREDDY. The setup chases an isolated 13:10 spike straight into overhead resistance at 1447.80 with immediate volume exhaustion at 13:15. Requiring a 3.75 ATR run in 134 minutes amid neutral macro conditions carries an unfavorable execution probability.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.29,
+    "outcome_at": "2026-12-10T06:25:36+05:30"
   },
   {
     "signal_id": "20261209-131622-DRREDDY",
@@ -3940,9 +3940,9 @@
       "risk": "SELL filtered: NIFTY 50 day -0.18% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day -0.18% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-10T06:25:36+05:30"
   },
   {
     "signal_id": "20261209-132327-HINDUNILVR",
@@ -3972,9 +3972,9 @@
       "risk": "SELL filtered: NIFTY 50 day -0.17% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day -0.17% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": -0.47,
+    "outcome_at": "2026-12-10T06:25:36+05:30"
   },
   {
     "signal_id": "20261209-133056-NESTLEIND",
@@ -4004,9 +4004,9 @@
       "risk": "SELL filtered: NIFTY 50 day -0.22% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day -0.22% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.74,
+    "outcome_at": "2026-12-10T06:25:36+05:30"
   },
   {
     "signal_id": "20261209-133956-KOTAKBANK",
@@ -4034,9 +4034,9 @@
       "risk": "Target distance of 3.75 ATR (5.44 pts to 509.91) is ambitious to achieve in the remaining 111 minutes against a neutral sector backdrop. Stop distance of 1.5 ATR (517.52) offers a 2.51 R:R, but odds of reaching target are reduced by immediate support at 514.50. Results risk is empty."
     },
     "rationale": "While NIFTY is bearish, KOTAKBANK's 13:30 high-volume bar printed clear buying absorption down to 514.50. Chasing a short at 515.35 without breaking 514.50 to cover 3.75 ATR in 111 minutes is low-probability; SKIP.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-10T06:25:36+05:30"
   },
   {
     "signal_id": "20261209-141210-GRASIM",
@@ -4064,9 +4064,9 @@
       "risk": "Target of 3157.08 sits 3.75 ATR (37.48 points) away, while stop is 3104.61 (1.5 ATR). Expecting nearly 4 ATRs of expansion in 78 minutes from a compressed base is highly improbable intraday."
     },
     "rationale": "SKIP. GRASIM is trapped in a 5-point range with no expansion momentum, making the 3.75 ATR target unreachable in the 78 minutes remaining.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.36,
+    "outcome_at": "2026-12-10T06:25:36+05:30"
   },
   {
     "signal_id": "20261209-141210-GRASIM",
@@ -4094,8 +4094,8 @@
       "risk": "Target of 985.12 requires 18.92 points (3.75 ATR) of upside through established resistance at 970.00. The risk/reward of 2.5 is theoretical given immediate rejection at key levels."
     },
     "rationale": "SKIP. TECHM suffered a sharp bearish rejection off 970.00 on the 14:10 bar, closing at 965.35 below the entry price, invalidating immediate long momentum.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.53,
+    "outcome_at": "2026-12-10T06:25:36+05:30"
   }
 ]
