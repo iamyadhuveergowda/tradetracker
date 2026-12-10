@@ -10956,5 +10956,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261210-140037-TATASTEEL",
+    "signal_time": "2026-12-10T14:00:37+05:30",
+    "judged_at": "2026-12-10T14:01:00+05:30",
+    "age_min": 0.4,
+    "ticker": "TATASTEEL",
+    "action": "SELL",
+    "entry": 161.78,
+    "stop": 162.45,
+    "target": 160.11,
+    "qty": 119,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break below 161.76 with follow-through volume > 500K",
+    "setup_hash": "89af3d85bb7c32a134e7399e831c1c1c3c0e182a",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.76,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 44.0 suggests mild oversold but not extreme. Candle at 14:00 is a small-bodied doji with low volume (67,488), lacking conviction. ATR buffer (0.4455) is tight; stop at 162.45 is 1.5 ATR away, but the target (160.11) is 3.75 ATR away—unrealistic in 90 minutes. Last 5m candle shows rejection at 161.80, hinting at intraday resistance. No clear breakout or breakdown structure.",
+      "sentiment": "No headline information available. Volume spike at 13:55 (647,487) suggests profit-taking or short-covering, but no follow-through into the 14:00 candle. Sector-wide prints not visible in data; tape appears neutral with no clear directional bias.",
+      "macro": "NIFTY is -0.76% from open, but late-session entries (90 mins to close) require exceptional structure. SELL aligns with index direction, but the lack of momentum and weak candle structure make this a high-risk late-session play.",
+      "risk": "Reward:risk of 2.49 is mathematically appealing, but target distance (3.75 ATR) is infeasible in 90 minutes. Stop distance (1.5 ATR) is reasonable, but the absence of a clear breakdown signal (e.g., close below 161.76 with volume) makes this a speculative trade. No results risk, but intraday volatility is elevated due to late-session timing."
+    },
+    "rationale": "TATASTEEL lacks a clean setup for a SELL at 14:00 IST. The doji candle, weak volume, and absence of follow-through make this a low-probability trade despite the index's bearish bias. Requires a break below 161.76 with volume > 500K to consider, which is not present. Default to SKIP due to poor structure and tight timeframe.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
