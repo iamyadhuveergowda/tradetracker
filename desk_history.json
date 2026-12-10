@@ -4277,5 +4277,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261210-125007-CIPLA",
+    "signal_time": "2026-12-10T12:50:07+05:30",
+    "judged_at": "2026-12-10T12:50:32+05:30",
+    "age_min": 0.4,
+    "ticker": "CIPLA",
+    "action": "BUY",
+    "entry": 1498.2,
+    "stop": 1491.21,
+    "target": 1515.68,
+    "qty": 12,
+    "verdict": "SKIP",
+    "confidence": 75,
+    "trigger": "Valid only on a confirmed 5-minute close above 1501.00",
+    "setup_hash": "752d2e3dd1cd617254bfa7dab27cd18d4ef47b28",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.49,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "CIPLA attempted to breach the psychological 1500 barrier twice (12:35 high 1500.9, 12:45 high 1500.2) and faced sharp rejections, closing at 1498.0. RSI is 57.15 and current price 1498.2 sits directly beneath stiff resistance rather than breaking out cleanly.",
+      "sentiment": "No news feed is available; sentiment is judged strictly from the tape. The massive volume spike at 12:45 (63,612 contracts) failed to hold gains above 1500, indicating heavy overhead supply and profit-taking rather than clean institutional absorption.",
+      "macro": "NIFTY spot is at 25838.35 down -0.48% and trending lower. Buying a long candidate counter-trend into a declining index at 12:50 with 160 minutes remaining presents an unnecessary macro headwind.",
+      "risk": "While R:R is 2.5 with a 1.5 ATR stop (1491.21), the target distance of 3.75 ATR (1515.68) requires an outsized expansion of over 17 points in 160 minutes against market direction. Results risk is clear, but target reachability is low."
+    },
+    "rationale": "SKIP CIPLA at 1498.2. Strong overhead resistance around 1500 has rejected two volume-backed pushes, the broad market is trending down (-0.48%), and demanding a 3.75 ATR advance to 1515.68 in 160 minutes is poor risk-reward.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
