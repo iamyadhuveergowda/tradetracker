@@ -1,20 +1,20 @@
 {
-  "signal_id": "20261210-133713-DRREDDY",
-  "generated_at": "2026-12-10T13:37:13.165247+05:30",
-  "nifty_ltp": 25805.75,
+  "signal_id": "20261210-133915-DRREDDY",
+  "generated_at": "2026-12-10T13:39:15.607911+05:30",
+  "nifty_ltp": 25805.65,
   "candidates": [
     {
       "ticker": "DRREDDY",
       "signal": "SELL",
-      "ltp": 1419.0,
-      "stop": 1426.5,
-      "target": 1400.24,
+      "ltp": 1419.2,
+      "stop": 1426.7,
+      "target": 1400.44,
       "qty": 13,
       "indicators": {
         "rsi": 36.78,
         "atr": 5.0029,
         "atr_5m": 2.6273,
-        "vwap": 1428.63,
+        "vwap": 1428.59,
         "vol_ratio": 1.78
       },
       "scout_reason": "NIFTY 50 -0.61% oversold for SELL; size cut 50%",
@@ -174,16 +174,16 @@
         [
           "13:35",
           1419.0,
-          1419.5,
+          1419.6,
           1418.6,
-          1419.0,
-          3028
+          1419.2,
+          7959
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
-      "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-10T13:37:16.623143+05:30"
+      "outcome_reason": "DEBATE: BULL: Stock is testing session lows (1413.5) with RSI at 36.78, suggesting oversold conditions. The sell setup at 1419.2 is near the day's low, and the stop-loss (1426.7) is placed above a rec",
+      "outcome_at": "2026-12-10T13:39:27.210480+05:30"
     }
   ]
 }
