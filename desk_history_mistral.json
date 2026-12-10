@@ -10836,5 +10836,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261210-134825-TATACONSUM",
+    "signal_time": "2026-12-10T13:48:25+05:30",
+    "judged_at": "2026-12-10T13:48:44+05:30",
+    "age_min": 0.3,
+    "ticker": "TATACONSUM",
+    "action": "SELL",
+    "entry": 1130.0,
+    "stop": 1135.39,
+    "target": 1116.53,
+    "qty": 17,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break below 1129.90 with follow-through volume > 2x avg (16389)",
+    "setup_hash": "68ae199fc35fd148fc74341117a70327c66f54fd",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.65,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 42.2 is neutral, not oversold. The last 12 candles show a choppy tape with no clear momentum: the 13:20 bar (1129.9-1132.5) was a strong bullish spike but failed to close above 1132.1, followed by a series of lower highs and lower lows. The 13:45 candle closed at 1130.1 with minimal volume (2343), suggesting weak follow-through. ATR buffer (3.59) is tight, and the stop (1135.39) is placed above the recent highs, which is illogical for a SELL. The target (1116.53) is 3.75 ATR away, but the structure lacks conviction for a late-session short.",
+      "sentiment": "No headline information available. Volume behavior is mixed: the 13:20 bar saw a 58363 spike, but subsequent bars lacked volume follow-through. Sector-wide prints are not visible in the data, but the tape suggests a lack of conviction in the downside. The oversold NIFTY (-0.65%) is a weak macro backdrop for a short.",
+      "macro": "NIFTY is -0.65% at 25795.4, but late-session entries (102 minutes left) require exceptional structure. The SELL action is counterintuitive given the index's oversold condition and the time of day. Late shorts in an oversold index typically require a clear breakdown with high volume, which is absent here.",
+      "risk": "Reward:risk is 2.5, but the stop placement (1135.39) is above the recent highs, which is illogical. The target (1116.53) is 3.75 ATR away, but the lack of momentum and weak volume make it unfeasible. No results risk is present, but the late-session timing and weak structure elevate risk. Feasibility is not explicitly marked as INFEASIBLE, but the target is unlikely to be reached in 102 minutes without a clear catalyst."
+    },
+    "rationale": "SKIP TATACONSUM SELL due to weak late-session structure, illogical stop placement, and lack of volume follow-through. The oversold NIFTY backdrop and choppy tape make this a low-conviction short. Requires a break below 1129.90 with volume > 2x avg (16389) to reconsider.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
