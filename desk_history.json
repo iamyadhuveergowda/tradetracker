@@ -4124,9 +4124,9 @@
       "risk": "Stop is reasonable at 4138.48 (1.50 ATR, above the 4132.00 high), but the target of 4073.81 demands a 3.75 ATR extension, which is overly ambitious without clearing 4116.00 support first. Results risk is empty."
     },
     "rationale": "Selling LT at 4120.00 offers poor location right into the 4116.00 morning low with volume diminishing on the latest 5-minute print. Expecting a 3.75 ATR drop without a confirmed breakdown warrants a SKIP.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-11T09:03:00+05:30"
   },
   {
     "signal_id": "20261210-112538-NTPC",
@@ -4154,9 +4154,9 @@
       "risk": "Stop distance of 1.5 ATR (319.10) sits just above the range high, but targeting 313.51 requires a 3.75 ATR extension (3.99 pts), which is overly ambitious without an established range expansion. Results risk is empty; feasibility is unflagged."
     },
     "rationale": "NTPC is stuck in an intraday range with the 317.00 floor repeatedly defended. Selling at 317.50 without a confirmed breakdown carries poor location and high chop risk despite bearish index alignment.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 2.03,
+    "outcome_at": "2026-12-11T09:03:00+05:30"
   },
   {
     "signal_id": "20261210-112538-NTPC",
@@ -4184,9 +4184,9 @@
       "risk": "Reward:risk is favorable at 2.50 with a 1.5 ATR stop (1343.99), but shorting 2 points above solid floor support at 1334.00 leaves the trade vulnerable to a bounce before reaching the 3.75 ATR target (1316.03). Results risk is empty; feasibility is unflagged."
     },
     "rationale": "While sector and index macro conditions align favorably for a short, entry at 1336.00 sells directly into the established 1334.00 support base. Prudence dictates waiting for a decisive breach below 1334.00.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "TARGET",
+    "outcome_r": 2.5,
+    "outcome_at": "2026-12-11T09:03:00+05:30"
   },
   {
     "signal_id": "20261210-121428-RELIANCE",
@@ -4214,9 +4214,9 @@
       "risk": "Target of 1290.24 demands a 3.75 ATR (15.16 pt) downward move across midday consolidation. With immediate support at 1303.20 unbroken, risk of a bounce back into the 1305-1308 band is elevated."
     },
     "rationale": "While RELIANCE rejected the 1309.60 wick on volume, entering short at 1305.40 sits directly above the intraday support floor at 1303.20. Skip until a clear breakdown occurs.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "TARGET",
+    "outcome_r": 2.5,
+    "outcome_at": "2026-12-11T09:03:00+05:30"
   },
   {
     "signal_id": "20261210-121428-RELIANCE",
@@ -4244,9 +4244,9 @@
       "risk": "Target of 1155.19 requires a massive 3.75 ATR extension (14.69 pts) against prevailing market direction, making target realization low probability."
     },
     "rationale": "SBIN is fighting a downward-trending NIFTY tape. An intraday target of 3.75 ATR counter-trend with fading volume follow-through warrants a disciplined skip.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-11T09:03:00+05:30"
   },
   {
     "signal_id": "20261210-122357-GRASIM",
@@ -4274,9 +4274,9 @@
       "risk": "Target distance is 3.75 ATR (51.90 points to 3232.7), which is an aggressive ask within the 187 minutes remaining given the weak index tape and intraday stall. Stop distance is 1.5 ATR (3160.04). No results risk noted."
     },
     "rationale": "GRASIM stalled and rejected from 3188.9, printing choppy consolidation around 3178-3180 against a declining NIFTY (-0.37%). Requiring a 3.75 ATR expansion to target in 187 minutes without fresh upside momentum makes this BUY unfavorable. SKIP.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": -0.28,
+    "outcome_at": "2026-12-11T09:03:00+05:30"
   },
   {
     "signal_id": "20261210-125007-CIPLA",
@@ -4304,9 +4304,9 @@
       "risk": "While R:R is 2.5 with a 1.5 ATR stop (1491.21), the target distance of 3.75 ATR (1515.68) requires an outsized expansion of over 17 points in 160 minutes against market direction. Results risk is clear, but target reachability is low."
     },
     "rationale": "SKIP CIPLA at 1498.2. Strong overhead resistance around 1500 has rejected two volume-backed pushes, the broad market is trending down (-0.48%), and demanding a 3.75 ATR advance to 1515.68 in 160 minutes is poor risk-reward.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-11T09:03:00+05:30"
   },
   {
     "signal_id": "20261210-130808-APOLLOHOSP",
@@ -4334,9 +4334,9 @@
       "risk": "Target of 9242.15 requires a 93.35-point move (4.12 ATR), which is overly ambitious to achieve in the remaining 142 minutes from a flat consolidation pattern."
     },
     "rationale": "SKIP. Although aligned with broader market weakness, APOLLOHOSP is consolidating in a 30-point band, and covering 4.12 ATR in 142 minutes without a confirmed breakdown below 9325.00 is highly improbable.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 1.35,
+    "outcome_at": "2026-12-11T09:03:00+05:30"
   },
   {
     "signal_id": "20261210-130808-APOLLOHOSP",
@@ -4364,9 +4364,9 @@
       "risk": "Target of 10459.19 sits 3.75 ATR away. Demanding a nearly 4-ATR expansion against market tailwinds in 142 minutes carries poor execution probability."
     },
     "rationale": "SKIP. BAJAJ-AUTO demonstrates local stability, but attempting a counter-trend long against a declining NIFTY with an overhead resistance at 10350 and a 3.75 ATR target distance offers poor risk-reward in the time remaining.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-11T09:03:00+05:30"
   },
   {
     "signal_id": "20261210-133713-DRREDDY",
@@ -4394,9 +4394,9 @@
       "risk": "Target distance of 3.75 ATR (18.76 points to 1400.24) is demanding with 113 minutes remaining in the session. Stop at 1426.50 (1.5 ATR) provides fair buffer, but requiring an expansion beyond the session low by nearly 13 points in under 2 hours offers poor probability."
     },
     "rationale": "DRREDDY bounced from 1413.50 to 1421.90 and is now consolidating at 1419.0. Demanding a 3.75 ATR move to 1400.24 with only 113 minutes remaining makes this short unattractive without a confirmed break below the 1413.50 base.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.63,
+    "outcome_at": "2026-12-11T09:03:00+05:30"
   },
   {
     "signal_id": "20261210-134131-LT",
@@ -4424,9 +4424,9 @@
       "risk": "Target of 4082.96 requires a 41.24 pt drop (4.12 ATR), which is excessively demanding for the 109 minutes remaining. Although stop distance of 1.65 ATR (4140.7) and 2.5 R:R look acceptable on paper, the target distance makes intraday completion highly improbable."
     },
     "rationale": "While LT broke lower on elevated volume (vol_ratio 2.27), requiring 4.12 ATR of downside in 109 remaining minutes into an already oversold NIFTY (-0.63%) is an unfavorable late-session risk. Passing on the setup.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": -0.02,
+    "outcome_at": "2026-12-11T09:03:00+05:30"
   },
   {
     "signal_id": "20261210-134131-LT",
@@ -4454,9 +4454,9 @@
       "risk": "Target of 1275.12 sits 3.91 ATR away (12.88 pts). Given the stock has moved barely 4 points over the past hour, achieving nearly 4 ATR of downside in 109 minutes is unrealistic."
     },
     "rationale": "NESTLEIND is flatlining inside a narrow 4-point range with no downward impulse. Needing 3.91 ATR of movement in 109 minutes on a low-volatility defensive name against an oversold market is a clear SKIP.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": -0.58,
+    "outcome_at": "2026-12-11T09:03:00+05:30"
   },
   {
     "signal_id": "20261210-134825-TATACONSUM",
@@ -4484,8 +4484,8 @@
       "risk": "Target distance of 3.75 ATR (1116.53) requires a 13.47-point drop in just 102 minutes, which is unrealistic given the intra-hour buying support at 1129.2-1132.5. Reward-to-risk of 2.5 is theoretical and unlikely to materialize today."
     },
     "rationale": "TATACONSUM experienced a sharp volume-backed pop at 13:20 (58k volume up to 1132.5), and the subsequent pullback to 1130.0 lacks aggressive selling follow-through. With 102 minutes remaining and NIFTY already down 0.65%, chasing a 3.75 ATR downside target of 1116.53 is poor risk-reward. Verdict is SKIP.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": -0.37,
+    "outcome_at": "2026-12-11T09:03:00+05:30"
   }
 ]
