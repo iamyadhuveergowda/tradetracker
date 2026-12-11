@@ -4925,5 +4925,37 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261211-134735-INFY",
+    "signal_time": "2026-12-11T13:47:35+05:30",
+    "judged_at": "2026-12-11T13:47:54+05:30",
+    "age_min": 0.3,
+    "ticker": "INFY",
+    "action": "SELL",
+    "entry": 1209.8,
+    "stop": 1216.4,
+    "target": 1193.29,
+    "qty": 16,
+    "verdict": "SKIP",
+    "confidence": null,
+    "filter": "SELL_FILTER_REGIME",
+    "raw_verdict": null,
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.64,
+    "setup_hash": "c6d6452c5b660fca6b8b5f5956f6f41921e40c31",
+    "trigger": "",
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "",
+      "sentiment": "",
+      "macro": "",
+      "risk": "SELL filtered: NIFTY 50 day +0.64% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
+    },
+    "rationale": "SELL filtered: NIFTY 50 day +0.64% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
