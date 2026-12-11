@@ -11298,5 +11298,37 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261211-132623-DIVISLAB",
+    "signal_time": "2026-12-11T13:26:23+05:30",
+    "judged_at": "2026-12-11T13:26:41+05:30",
+    "age_min": 0.3,
+    "ticker": "DIVISLAB",
+    "action": "SELL",
+    "entry": 12629.0,
+    "stop": 12687.02,
+    "target": 12483.94,
+    "qty": 1,
+    "verdict": "SKIP",
+    "confidence": null,
+    "filter": "SELL_FILTER_REGIME",
+    "raw_verdict": null,
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.64,
+    "setup_hash": "a55cf919904b643bb9c41bf8feba3f1cdc512905",
+    "trigger": "",
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "",
+      "sentiment": "",
+      "macro": "",
+      "risk": "SELL filtered: NIFTY 50 day +0.64% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
+    },
+    "rationale": "SELL filtered: NIFTY 50 day +0.64% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
