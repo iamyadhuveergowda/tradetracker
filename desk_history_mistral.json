@@ -11518,5 +11518,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261211-141056-HEROMOTOCO",
+    "signal_time": "2026-12-11T14:10:56+05:30",
+    "judged_at": "2026-12-11T14:11:14+05:30",
+    "age_min": 0.3,
+    "ticker": "HEROMOTOCO",
+    "action": "BUY",
+    "entry": 5457.5,
+    "stop": 5427.43,
+    "target": 5532.68,
+    "qty": 3,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break above 5460.0 with follow-through volume > 10k",
+    "setup_hash": "36d9c0f76ebd78ff135aa2607722301b819e43d4",
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.8,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 53.25 is neutral; ATR buffer (20.0491) suggests a 1.5x stop (5427.43) is tight. The 14:10 candle shows a strong close (5458.5) but lacks follow-through momentum—high of 5460.0 was not sustained in prior bars. Volume spike at 14:10 (1440) is insufficient for a late-session entry. Candle structure is choppy with no clear breakout.",
+      "sentiment": "No headline information available. Volume ratio (1.84) is elevated but not exceptional; tape shows no sector-wide follow-through. Late-session hesitation is visible in the 13:45–14:05 range.",
+      "macro": "NIFTY is +0.82% but overextended for a BUY signal at this late stage (80 minutes left). Late-session entries require exceptional structure, which is absent here. Index tape is likely consolidating ahead of close.",
+      "risk": "Reward:risk of 2.5 is mathematically appealing, but stop distance (1.5 ATR) is too tight for a late-session trade. Feasibility is not flagged, but target (5532.68) is 3.75 ATR away—unlikely to be reached in 80 minutes without a catalyst. No results risk, but volatility is elevated in the last hour."
+    },
+    "rationale": "HEROMOTOCO lacks the momentum, follow-through, and macro alignment for a late-session BUY. The 14:10 candle is a bullish engulfing but isolated; volume and tape context are weak. SKIP unless a break above 5460.0 with sustained volume materializes, which is unlikely given the current structure.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
