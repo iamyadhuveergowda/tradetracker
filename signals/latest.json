@@ -1,14 +1,14 @@
 {
-  "signal_id": "20261211-143304-TATAMOTORS",
-  "generated_at": "2026-12-11T14:33:04.428688+05:30",
-  "nifty_ltp": 25898.15,
+  "signal_id": "20261211-143505-TATAMOTORS",
+  "generated_at": "2026-12-11T14:35:05.145190+05:30",
+  "nifty_ltp": 25886.65,
   "candidates": [
     {
       "ticker": "TATAMOTORS",
       "signal": "BUY",
-      "ltp": 266.55,
-      "stop": 265.28,
-      "target": 269.74,
+      "ltp": 266.4,
+      "stop": 265.13,
+      "target": 269.59,
       "qty": 72,
       "indicators": {
         "rsi": 60.97,
@@ -17,7 +17,7 @@
         "vwap": 265.03,
         "vol_ratio": 2.88
       },
-      "scout_reason": "NIFTY 50 +0.69% overextended for BUY; size cut 50%",
+      "scout_reason": "NIFTY 50 +0.65% overextended for BUY; size cut 50%",
       "candles_5m": [
         [
           "12:55",
@@ -175,15 +175,15 @@
           "14:30",
           266.9,
           267.0,
-          266.5,
-          266.65,
-          89517
+          266.35,
+          266.4,
+          118670
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-11T14:33:05.547045+05:30"
+      "outcome_at": "2026-12-11T14:35:06.403903+05:30"
     }
   ]
 }
