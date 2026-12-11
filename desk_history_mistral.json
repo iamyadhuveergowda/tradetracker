@@ -11548,5 +11548,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261211-141535-TATAMOTORS",
+    "signal_time": "2026-12-11T14:15:35+05:30",
+    "judged_at": "2026-12-11T14:15:55+05:30",
+    "age_min": 0.3,
+    "ticker": "TATAMOTORS",
+    "action": "BUY",
+    "entry": 266.0,
+    "stop": 264.7,
+    "target": 269.25,
+    "qty": 72,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "dd61e3b781eecaa27a062f76e25e8273fd3b610f",
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.86,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 52.98 indicates neutral momentum; no clear overbought/oversold signal. Candle structure shows choppy action with no decisive breakout or breakdown. The last 5m candle (14:10) closed at 266.2, just below the entry price of 266.0, suggesting a lack of follow-through. ATR buffer (1.6237) is not being respected as a support/resistance level in the recent candles. Volume spike at 14:05 (273961) was not sustained, indicating weak follow-through.",
+      "sentiment": "No headline information available. Volume ratio (1.72) suggests moderate participation, but the lack of sustained volume on the breakout attempt (14:05) raises skepticism. Sector-wide prints are not visible in the data, so no broader context can be inferred.",
+      "macro": "NIFTY is at 25940.2, up +0.86% from session open, which is overextended for a late-session BUY entry. Late-session entries require exceptional structure, and this setup lacks it. The index is likely to consolidate or pull back toward the close, reducing the feasibility of a directional trade.",
+      "risk": "Reward:risk is 2.5, which is mathematically attractive, but the stop distance (0.8 ATR) is too tight for the remaining time (75 minutes). Target distance (2.0 ATR) is feasible in time, but the lack of momentum and weak follow-through increases the risk of a false breakout. No results risk identified, but the late-session timing and weak structure make this a high-risk setup."
+    },
+    "rationale": "TATAMOTORS lacks a clean technical setup with weak follow-through and choppy action. The late-session entry in an overextended NIFTY (+0.86%) is high-risk without exceptional structure. Volume spike at 14:05 was not sustained, and the RSI (52.98) does not support a directional bias. SKIP due to poor risk-reward alignment in the remaining 75 minutes.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
