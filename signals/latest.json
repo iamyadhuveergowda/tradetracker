@@ -1,23 +1,23 @@
 {
-  "signal_id": "20261211-141056-HEROMOTOCO",
-  "generated_at": "2026-12-11T14:10:56.741921+05:30",
-  "nifty_ltp": 25930.5,
+  "signal_id": "20261211-141342-HEROMOTOCO",
+  "generated_at": "2026-12-11T14:13:42.662524+05:30",
+  "nifty_ltp": 25941.95,
   "candidates": [
     {
       "ticker": "HEROMOTOCO",
       "signal": "BUY",
-      "ltp": 5457.5,
-      "stop": 5427.43,
-      "target": 5532.68,
+      "ltp": 5461.5,
+      "stop": 5431.43,
+      "target": 5536.68,
       "qty": 3,
       "indicators": {
         "rsi": 53.25,
         "atr": 20.0491,
         "atr_5m": 9.003,
-        "vwap": 5433.54,
+        "vwap": 5433.79,
         "vol_ratio": 1.84
       },
-      "scout_reason": "NIFTY 50 +0.82% overextended for BUY; size cut 50%",
+      "scout_reason": "NIFTY 50 +0.87% overextended for BUY; size cut 50%",
       "candles_5m": [
         [
           "12:35",
@@ -174,16 +174,16 @@
         [
           "14:10",
           5448.5,
-          5460.0,
+          5465.0,
           5448.5,
-          5458.5,
-          1440
+          5463.5,
+          4469
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-11T14:10:57.803182+05:30"
+      "outcome_at": "2026-12-11T14:13:43.614196+05:30"
     }
   ]
 }
