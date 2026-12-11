@@ -1,14 +1,14 @@
 {
-  "signal_id": "20261211-121749-ONGC",
-  "generated_at": "2026-12-11T12:17:49.591171+05:30",
-  "nifty_ltp": 25699.0,
+  "signal_id": "20261211-121953-ONGC",
+  "generated_at": "2026-12-11T12:19:53.933597+05:30",
+  "nifty_ltp": 25735.1,
   "candidates": [
     {
       "ticker": "ONGC",
       "signal": "SELL",
-      "ltp": 220.02,
-      "stop": 220.95,
-      "target": 217.68,
+      "ltp": 220.12,
+      "stop": 221.05,
+      "target": 217.78,
       "qty": 175,
       "indicators": {
         "rsi": 40.42,
@@ -174,23 +174,23 @@
         [
           "12:15",
           220.09,
-          220.1,
-          220.01,
-          220.02,
-          33114
+          220.14,
+          219.92,
+          220.12,
+          61577
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-11T12:17:52.488168+05:30"
+      "outcome_at": "2026-12-11T12:19:56.792362+05:30"
     },
     {
       "ticker": "BEL",
       "signal": "BUY",
-      "ltp": 420.05,
-      "stop": 417.88,
-      "target": 425.49,
+      "ltp": 420.35,
+      "stop": 418.18,
+      "target": 425.79,
       "qty": 92,
       "indicators": {
         "rsi": 55.19,
@@ -356,16 +356,16 @@
         [
           "12:15",
           420.1,
-          420.2,
+          420.35,
           420.0,
-          420.1,
-          49614
+          420.3,
+          68317
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-11T12:17:52.488187+05:30"
+      "outcome_at": "2026-12-11T12:19:56.792382+05:30"
     }
   ]
 }
