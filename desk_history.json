@@ -4989,5 +4989,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261211-135548-ADANIPORTS",
+    "signal_time": "2026-12-11T13:55:48+05:30",
+    "judged_at": "2026-12-11T13:56:18+05:30",
+    "age_min": 0.5,
+    "ticker": "BEL",
+    "action": "BUY",
+    "entry": 420.95,
+    "stop": 418.96,
+    "target": 425.93,
+    "qty": 91,
+    "verdict": "SKIP",
+    "confidence": 75,
+    "trigger": "Valid only on a sustained 5m close above 421.60 with volume confirmation",
+    "setup_hash": "819689fd9e413812cd54e74b12048235ac2fcfe6",
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.58,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI is moderate at 58.61 and the 13:50 candle broke out of the 420.00-420.80 range hitting 421.60 on 195,162 volume. However, the candle left an upper wick closing at 421.00, and the 13:55 bar shows no immediate follow-through, making an entry at 420.95 prone to chasing into local overhead resistance.",
+      "sentiment": "No headline news feed is available. Tape sentiment indicates sudden localized buying on the 13:50 volume surge (vol_ratio 2.48), but the sector context is neutral and broader participation has yet to confirm continuation.",
+      "macro": "The long trade aligns with a bullish NIFTY at 25868.15, but with only 95 minutes remaining in the session, late-day trades require clean directional velocity rather than entering into range-bound chop.",
+      "risk": "Stop distance of 1.50 ATR (stop at 418.96, 1.99 pts risk) is reasonable, but target distance of 3.75 ATR (425.93, 4.98 pts away) demands an aggressive expansion that is highly improbable in the remaining 95 minutes given the recent 1.60-point hourly range. No earnings results risk reported."
+    },
+    "rationale": "While NIFTY is bullish and BEL showed a volume spike on the 13:50 candle, expecting a 3.75 ATR expansion to 425.93 in 95 minutes after a rejection at 421.60 is unrealistic. Defaulting to SKIP.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
