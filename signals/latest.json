@@ -1,23 +1,23 @@
 {
-  "signal_id": "20261211-132623-DIVISLAB",
-  "generated_at": "2026-12-11T13:26:23.283690+05:30",
-  "nifty_ltp": 25884.8,
+  "signal_id": "20261211-132910-DIVISLAB",
+  "generated_at": "2026-12-11T13:29:10.683158+05:30",
+  "nifty_ltp": 25878.45,
   "candidates": [
     {
       "ticker": "DIVISLAB",
       "signal": "SELL",
-      "ltp": 12629.0,
-      "stop": 12687.02,
-      "target": 12483.94,
+      "ltp": 12636.0,
+      "stop": 12694.02,
+      "target": 12490.94,
       "qty": 1,
       "indicators": {
         "rsi": 36.37,
         "atr": 38.6814,
         "atr_5m": 20.3575,
-        "vwap": 12705.28,
+        "vwap": 12704.9,
         "vol_ratio": 2.52
       },
-      "scout_reason": "NIFTY 50 +0.64% trending; SELL size cut 50%",
+      "scout_reason": "NIFTY 50 +0.62% trending; SELL size cut 50%",
       "candles_5m": [
         [
           "11:50",
@@ -174,16 +174,16 @@
         [
           "13:25",
           12615.0,
-          12629.0,
+          12637.0,
           12615.0,
-          12622.0,
-          485
+          12636.0,
+          2179
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-11T13:26:24.351400+05:30"
+      "outcome_at": "2026-12-11T13:29:11.854336+05:30"
     }
   ]
 }
