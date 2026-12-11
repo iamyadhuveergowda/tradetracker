@@ -4581,5 +4581,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261211-112854-DRREDDY",
+    "signal_time": "2026-12-11T11:28:54+05:30",
+    "judged_at": "2026-12-11T11:29:17+05:30",
+    "age_min": 0.4,
+    "ticker": "DRREDDY",
+    "action": "SELL",
+    "entry": 1407.5,
+    "stop": 1414.72,
+    "target": 1389.45,
+    "qty": 27,
+    "verdict": "SKIP",
+    "confidence": 75,
+    "trigger": "Valid only on a break below 1404.80",
+    "setup_hash": "406fd43248914d1db32ac5c7c322be111219af15",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.26,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI sits at 42.25 with price hovering near 1407.7. The 11:20 bar printed a massive volume spike of 153,495 with an extended lower wick down to 1404.8 before closing back at 1408.2. Selling at 1407.5 is entering directly into demand absorption rather than a confirmed breakdown; shorting without a clear break of the 1404.80 low is poor location.",
+      "sentiment": "No headline information is available. From tape action alone, the extreme volume surge at 11:20 (vol_ratio 22.31) created a hammer-like wick off 1404.8, indicating strong passive buying or liquidity absorption rather than aggressive follow-through selling.",
+      "macro": "With 242 minutes remaining to close and NIFTY displaying bearish pressure, a short directionally aligns with index weakness, but sector PHARMA is neutral and often acts defensively against broader market declines.",
+      "risk": "Stop at 1414.72 represents 1.50 ATR (7.22 pts), while target 1389.45 demands 3.75 ATR (18.05 pts) for a 2.5 R:R. While time remaining (242 mins) is adequate and feasibility is unflagged, capturing 3.75 ATR in a neutral sector against clear intra-bar support at 1404.8 is a low-probability asymmetric bet. Results risk is empty."
+    },
+    "rationale": "SKIP DRREDDY SELL at 1407.5. The 11:20 candle saw massive volume absorption (153,495 shares) rejecting 1404.8. Entering short ahead of that support level constitutes chasing into institutional bids without confirmation.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
