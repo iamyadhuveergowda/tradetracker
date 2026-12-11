@@ -1,5 +1,5 @@
 {
-  "fetched_at_ist": "2026-12-11 15:41 IST",
+  "fetched_at_ist": "2026-12-11 15:44 IST",
   "indices": [
     {
       "name": "NIFTY 50",
@@ -17,7 +17,7 @@
       "name": "INDIA VIX",
       "price": 14.79,
       "label": "BULLISH",
-      "percent": 1.89
+      "percent": 1.84
     },
     {
       "name": "NIFTY IT",
