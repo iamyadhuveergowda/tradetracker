@@ -11080,5 +11080,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261211-112854-DRREDDY",
+    "signal_time": "2026-12-11T11:28:54+05:30",
+    "judged_at": "2026-12-11T11:29:16+05:30",
+    "age_min": 0.4,
+    "ticker": "DRREDDY",
+    "action": "SELL",
+    "entry": 1407.5,
+    "stop": 1414.72,
+    "target": 1389.45,
+    "qty": 27,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "406fd43248914d1db32ac5c7c322be111219af15",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.26,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 42.25 suggests neither overbought nor oversold conditions. The last 5-minute candle (11:25) closed at 1407.7, near the entry price of 1407.5, but the candle structure is weak with a high of 1409.6 and low of 1407.0, indicating indecision. The 11:20 candle shows a sharp drop to 1404.8 (volume spike of 153495), but the follow-through failed to sustain momentum. ATR buffer (4.8125) is tight for a SELL setup, and the stop (1414.72) is 1.5 ATR away, which is too close given the lack of clear bearish momentum. The target (1389.45) is 3.75 ATR away, but the time remaining (242 minutes) is insufficient to reach it without a strong, sustained move.",
+      "sentiment": "No headline information available. Volume behavior shows a spike in the 11:20 candle (153495), but the follow-through was weak, with the stock failing to close below 1407.5. Sector-wide prints (PHARMA) are neutral, but the lack of follow-through suggests caution.",
+      "macro": "NIFTY is bearish, but the time of day (11:28 IST, 242 minutes to close) is late for a SELL entry without exceptional structure. Late-session entries require strong conviction, which is lacking here.",
+      "risk": "Reward:risk is 2.5, which is mathematically favorable, but the stop distance (1.5 ATR) is too tight for a SELL in this context. The target is feasible in ATR terms (3.75 ATR), but the time remaining (242 minutes) is insufficient for a meaningful move without a clear catalyst. No results risk identified."
+    },
+    "rationale": "SKIP: Weak candle structure, lack of follow-through, and insufficient time to reach target despite favorable reward:risk. Late-session SELL requires stronger conviction and structure.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
