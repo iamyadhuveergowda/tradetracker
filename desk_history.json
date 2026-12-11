@@ -5049,5 +5049,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261211-141535-TATAMOTORS",
+    "signal_time": "2026-12-11T14:15:35+05:30",
+    "judged_at": "2026-12-11T14:15:55+05:30",
+    "age_min": 0.3,
+    "ticker": "TATAMOTORS",
+    "action": "BUY",
+    "entry": 266.0,
+    "stop": 264.7,
+    "target": 269.25,
+    "qty": 72,
+    "verdict": "SKIP",
+    "confidence": 75,
+    "trigger": "Valid only on a break above 266.60",
+    "setup_hash": "dd61e3b781eecaa27a062f76e25e8273fd3b610f",
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.86,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI sits neutral at 52.98. While price rebounded from 264.90, the 14:05 candle printed an upper wick rejection at 266.55 despite high volume (273,961 shares), showing overhead supply capping the move at entry level 266.00.",
+      "sentiment": "No headline information is available. Tape reveals noticeable dip-buying interest off 264.90 with volume ratio at 1.72, but the failure to hold the high of the 14:05 bar indicates immediate resistance from sellers.",
+      "macro": "With 75 minutes remaining in the session and NIFTY at 25940.2 (+0.86%), the index is already extended on the long side. Late-session entries require exceptional tailwinds, which are lacking here.",
+      "risk": "Target distance is 2.0 ATR (3.25 pts to 269.25), which is unrealistic to traverse in the 75 minutes remaining given the current momentum. Stop distance is 0.8 ATR (264.70). Results risk is empty, but the time horizon makes the 2.5 R:R largely theoretical."
+    },
+    "rationale": "SKIP. Attempting to capture a 2.0 ATR move to 269.25 with only 75 minutes left while NIFTY is overextended at 25940.2 presents an unfavorable probability profile. Overhead supply at 266.55 limits immediate upside.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
