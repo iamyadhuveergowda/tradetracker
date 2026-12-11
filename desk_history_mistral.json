@@ -10986,5 +10986,35 @@
     "outcome": "CLOSE",
     "outcome_r": -0.4,
     "outcome_at": "2026-12-11T09:23:37+05:30"
+  },
+  {
+    "signal_id": "20261211-111205-AXISBANK",
+    "signal_time": "2026-12-11T11:12:05+05:30",
+    "judged_at": "2026-12-11T11:12:24+05:30",
+    "age_min": 0.3,
+    "ticker": "AXISBANK",
+    "action": "BUY",
+    "entry": 1431.8,
+    "stop": 1424.56,
+    "target": 1449.89,
+    "qty": 13,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break above 1434.7 (10:15 high) with follow-through volume > 100k",
+    "setup_hash": "ca7ec24a8b7004ce8b2848695e95e413a80d0aac",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.25,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 57.96 is neutral; ATR buffer (4.825) suggests tight stop (1.5 ATR = 1424.56). Last 5m candle (11:10) closed at entry (1431.8) but lacks momentum (high 1432.3, low 1431.0). No clear breakout structure; 10:15-11:10 range-bound with no follow-through. Target (1449.89) is 3.75 ATR (~18.8 points) away—unrealistic in 258 minutes (avg. 0.073 points/minute).",
+      "sentiment": "No headline information available. Volume ratio (1.58) is elevated but not exceptional; sector-wide prints not visible in data. No clear tape-driven sentiment shift.",
+      "macro": "NIFTY is -0.26% (25653.75), trending lower. Late-session entry (258 mins left) requires exceptional structure; this lacks it. BUY action contradicts index tape.",
+      "risk": "Stop at 1424.56 (1.5 ATR) is tight; target (1449.89) is 3.75 ATR away (reward:risk 2.5). Feasibility: **TIGHT** (target_distance_atr 3.75 vs. 258 mins left). No results risk (empty)."
+    },
+    "rationale": "SKIP: No momentum, no breakout, and late-session entry contradicts NIFTY tape. Requires break above 1434.7 with volume > 100k to reconsider.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
