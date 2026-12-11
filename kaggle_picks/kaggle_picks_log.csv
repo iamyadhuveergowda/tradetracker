@@ -41,3 +41,5 @@ pick_date,market,ticker,yf_symbol,ref_price,stop,target,watch_level,score,reason
 2026-12-09,NIFTY,TECHM,TECHM.NS,962.25,912.74,1086.03,964.0,7,above 50d MA; 20d return +4.7%; RSI 63 strong; volume 1.2x avg; near 20d high; ATR 3.3% alive,33.01,63.2,0.0469,0.0335,PENDING,,,1
 2026-12-10,NIFTY,TCS,TCS.NS,2670.1,2535.2,3007.36,2743.0,7,above 50d MA; 20d return +8.8%; RSI 66 strong; volume 1.2x avg; near 20d high; ATR 3.3% alive,89.94,65.8,0.0879,0.033,PENDING,,,1
 2026-12-10,NIFTY,TECHM,TECHM.NS,947.8,898.91,1070.02,972.8,7,above 50d MA; 20d return +6.6%; RSI 64 strong; volume 1.2x avg; near 20d high; ATR 3.4% alive,32.59,63.9,0.0662,0.0343,PENDING,,,1
+2026-12-11,NIFTY,TECHM,TECHM.NS,962.25,912.74,1086.03,972.8,7,above 50d MA; 20d return +6.6%; RSI 64 strong; volume 1.2x avg; near 20d high; ATR 3.4% alive,33.01,63.9,0.0662,0.0343,,,,0
+2026-12-11,NIFTY,APOLLOHOSP,APOLLOHOSP.NS,9360.0,9070.98,10082.54,9415.0,6,above 50d MA; 20d return +9.5%; RSI 67 strong; near 20d high; ATR 2.1% alive,192.68,67.4,0.0948,0.0206,,,,0
