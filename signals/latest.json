@@ -1,23 +1,23 @@
 {
-  "signal_id": "20261211-111205-AXISBANK",
-  "generated_at": "2026-12-11T11:12:05.887840+05:30",
-  "nifty_ltp": 25653.75,
+  "signal_id": "20261211-111406-AXISBANK",
+  "generated_at": "2026-12-11T11:14:06.745759+05:30",
+  "nifty_ltp": 25643.3,
   "candidates": [
     {
       "ticker": "AXISBANK",
       "signal": "BUY",
-      "ltp": 1431.8,
-      "stop": 1424.56,
-      "target": 1449.89,
+      "ltp": 1431.5,
+      "stop": 1424.26,
+      "target": 1449.59,
       "qty": 13,
       "indicators": {
         "rsi": 57.96,
         "atr": 4.825,
         "atr_5m": 2.9016,
-        "vwap": 1429.8,
+        "vwap": 1429.87,
         "vol_ratio": 1.58
       },
-      "scout_reason": "NIFTY 50 -0.26% trending; BUY size cut 50%",
+      "scout_reason": "NIFTY 50 -0.30% trending; BUY size cut 50%",
       "candles_5m": [
         [
           "09:35",
@@ -174,16 +174,16 @@
         [
           "11:10",
           1431.6,
-          1432.3,
+          1432.4,
           1431.0,
-          1431.8,
-          7718
+          1432.0,
+          56853
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-11T11:12:08.954443+05:30"
+      "outcome_at": "2026-12-11T11:14:09.235060+05:30"
     }
   ]
 }
