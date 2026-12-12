@@ -1,5 +1,5 @@
 {
-  "fetched_at_ist": "2026-12-12 08:26 IST",
+  "fetched_at_ist": "2026-12-12 08:30 IST",
   "indices": [
     {
       "name": "NIFTY 50",
@@ -9,15 +9,15 @@
     },
     {
       "name": "NIFTY BANK",
-      "price": 64552.9,
-      "label": "BULLISH",
-      "percent": 1.07
+      "price": null,
+      "label": "NEUTRAL",
+      "percent": null
     },
     {
       "name": "INDIA VIX",
-      "price": 0.15,
-      "label": "BULLISH",
-      "percent": 2.2
+      "price": null,
+      "label": "NEUTRAL",
+      "percent": null
     },
     {
       "name": "NIFTY IT",
