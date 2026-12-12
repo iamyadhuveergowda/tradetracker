@@ -4514,9 +4514,9 @@
       "risk": "Stop distance is 1.5 ATR (7.24 pts to 1424.56) versus a target distance of 3.75 ATR (18.09 pts to 1449.89). While 258 minutes remain, capturing a 3.75 ATR expansion during an index downtrend with a range-bound tape is low-probability."
     },
     "rationale": "SKIP. AXISBANK is pinned below resistance at 1434-1435 with volume drying up to 7,718 shares, trading counter to a negative NIFTY (-0.26%). Target of 1449.89 is unrealistic without a confirmed breakout.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "TARGET",
+    "outcome_r": 2.5,
+    "outcome_at": "2026-12-12T08:54:42+05:30"
   },
   {
     "signal_id": "20261211-112125-HINDALCO",
@@ -4546,9 +4546,9 @@
       "risk": "SELL filtered: NIFTY 50 day -0.21% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day -0.21% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-12T08:54:42+05:30"
   },
   {
     "signal_id": "20261211-112609-HDFCLIFE",
@@ -4578,9 +4578,9 @@
       "risk": "SELL filtered: NIFTY 50 day -0.24% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day -0.24% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-12T08:54:42+05:30"
   },
   {
     "signal_id": "20261211-112854-DRREDDY",
@@ -4608,9 +4608,9 @@
       "risk": "Stop at 1414.72 represents 1.50 ATR (7.22 pts), while target 1389.45 demands 3.75 ATR (18.05 pts) for a 2.5 R:R. While time remaining (242 mins) is adequate and feasibility is unflagged, capturing 3.75 ATR in a neutral sector against clear intra-bar support at 1404.8 is a low-probability asymmetric bet. Results risk is empty."
     },
     "rationale": "SKIP DRREDDY SELL at 1407.5. The 11:20 candle saw massive volume absorption (153,495 shares) rejecting 1404.8. Entering short ahead of that support level constitutes chasing into institutional bids without confirmation.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "TARGET",
+    "outcome_r": 2.5,
+    "outcome_at": "2026-12-12T08:54:42+05:30"
   },
   {
     "signal_id": "20261211-113624-NESTLEIND",
@@ -4638,9 +4638,9 @@
       "risk": "Stop distance of 1.5 ATR (2.27 pts to 418.43) sits below the consolidation base, but the target distance of 3.75 ATR (5.67 pts to 426.37) is demanding for a neutral-market intraday regime, despite an on-paper 2.5 reward-to-risk."
     },
     "rationale": "SKIP. Entering at 420.70 chases a single-bar volume spike (325,005 at 11:30) that dried up to 15,001 at 11:35. Expecting a 3.75 ATR extension to 426.37 without index support is unjustified; wait for a confirmed break above 421.30.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": -0.31,
+    "outcome_at": "2026-12-12T08:54:42+05:30"
   },
   {
     "signal_id": "20261211-113624-NESTLEIND",
@@ -4670,9 +4670,9 @@
       "risk": "SELL filtered: NIFTY 50 day -0.23% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day -0.23% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-12T08:54:42+05:30"
   },
   {
     "signal_id": "20261211-113624-NESTLEIND",
@@ -4702,9 +4702,9 @@
       "risk": "SELL filtered: NIFTY 50 day -0.23% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day -0.23% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-12T08:54:42+05:30"
   },
   {
     "signal_id": "20261211-121549-ONGC",
@@ -4734,9 +4734,9 @@
       "risk": "SELL filtered: NIFTY 50 day -0.10% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day -0.10% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-12T08:54:42+05:30"
   },
   {
     "signal_id": "20261211-122714-MARUTI",
@@ -4764,9 +4764,9 @@
       "risk": "Target of 13965.77 sits 3.75 ATR (235.77 pts) away, which is excessively stretched to achieve within the remaining 183 minutes. Stop at 13635.69 (1.5 ATR) provides an optical 2.5 R:R, but realistic target fulfillment before close is improbable. No earnings risk flagged."
     },
     "rationale": "MARUTI displays solid intraday tape with volume-backed advances and a healthy RSI of 62.35, but requiring a 3.75 ATR move to hit 13965.77 in 183 minutes on a neutral index day is overly ambitious. SKIP in favor of better risk-adjusted setups.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.32,
+    "outcome_at": "2026-12-12T08:54:42+05:30"
   },
   {
     "signal_id": "20261211-122714-MARUTI",
@@ -4796,9 +4796,9 @@
       "risk": "SELL filtered: NIFTY 50 day +0.12% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day +0.12% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": -0.32,
+    "outcome_at": "2026-12-12T08:54:42+05:30"
   },
   {
     "signal_id": "20261211-132623-DIVISLAB",
@@ -4828,9 +4828,9 @@
       "risk": "SELL filtered: NIFTY 50 day +0.64% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day +0.64% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-12T08:54:42+05:30"
   },
   {
     "signal_id": "20261211-133350-HINDUNILVR",
@@ -4858,9 +4858,9 @@
       "risk": "Target of 10458.95 requires an ambitious 137.95-point move (3.75 ATR) across just 117 minutes remaining, which is highly improbable without an aggressive trend runaway. Stop distance is 1.5 ATR (55.18 points). Results risk is empty."
     },
     "rationale": "SKIP BAJAJ-AUTO. While the 13:25 volume absorption off 10301.00 shows support, requiring 3.75 ATR to reach 10458.95 with only 117 minutes remaining against an already overextended NIFTY tape makes the risk profile unfavorable.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "TARGET",
+    "outcome_r": 2.5,
+    "outcome_at": "2026-12-12T08:54:42+05:30"
   },
   {
     "signal_id": "20261211-133556-DRREDDY",
@@ -4890,9 +4890,9 @@
       "risk": "SELL filtered: NIFTY 50 day +0.68% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day +0.68% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "TARGET",
+    "outcome_r": 2.5,
+    "outcome_at": "2026-12-12T08:54:42+05:30"
   },
   {
     "signal_id": "20261211-134250-HINDUNILVR",
@@ -4922,9 +4922,9 @@
       "risk": "SELL filtered: NIFTY 50 day +0.68% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day +0.68% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.17,
+    "outcome_at": "2026-12-12T08:54:42+05:30"
   },
   {
     "signal_id": "20261211-134735-INFY",
@@ -4954,9 +4954,9 @@
       "risk": "SELL filtered: NIFTY 50 day +0.64% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day +0.64% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.27,
+    "outcome_at": "2026-12-12T08:54:42+05:30"
   },
   {
     "signal_id": "20261211-135302-ADANIENT",
@@ -4986,9 +4986,9 @@
       "risk": "SELL filtered: NIFTY 50 day +0.58% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day +0.58% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.18,
+    "outcome_at": "2026-12-12T08:54:42+05:30"
   },
   {
     "signal_id": "20261211-135548-ADANIPORTS",
@@ -5016,9 +5016,9 @@
       "risk": "Stop distance of 1.50 ATR (stop at 418.96, 1.99 pts risk) is reasonable, but target distance of 3.75 ATR (425.93, 4.98 pts away) demands an aggressive expansion that is highly improbable in the remaining 95 minutes given the recent 1.60-point hourly range. No earnings results risk reported."
     },
     "rationale": "While NIFTY is bullish and BEL showed a volume spike on the 13:50 candle, expecting a 3.75 ATR expansion to 425.93 in 95 minutes after a rejection at 421.60 is unrealistic. Defaulting to SKIP.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": -0.48,
+    "outcome_at": "2026-12-12T08:54:42+05:30"
   },
   {
     "signal_id": "20261211-141056-HEROMOTOCO",
@@ -5046,9 +5046,9 @@
       "risk": "Target distance is 3.75 ATR (75.18 pts) away at 5532.68 with only 80 minutes left to close. Expecting an auto heavyweight to cover nearly 4 ATRs in the final hour without catalyst volume is unrealistic, making the 2.5 R:R largely theoretical."
     },
     "rationale": "SKIP. Although the setup offers a 2.5 R:R, requiring a 3.75 ATR move in just 80 minutes amid an overextended NIFTY index and unconfirmed volume on the 14:10 bar makes the probability of reaching target before 15:30 unacceptable.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 1.31,
+    "outcome_at": "2026-12-12T08:54:42+05:30"
   },
   {
     "signal_id": "20261211-141535-TATAMOTORS",
@@ -5106,9 +5106,9 @@
       "risk": "Stop is 1.22 ATR (8296.68) and target is 3.05 ATR away at 8413.30 for a 2.5 reward-to-risk. Feasibility and results_risk fields are empty, but the lack of directional momentum makes targeting 8413.30 highly unappealing."
     },
     "rationale": "SKIP EICHERMOT. The stock is trapped in a narrow chop between 8320.00 and 8338.00 with neutral RSI of 52.04 and no follow-through on volume spikes. With 72 minutes remaining and NIFTY overextended, a 3.05 ATR move to target 8413.30 is unjustified.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-12T08:54:42+05:30"
   },
   {
     "signal_id": "20261211-141822-EICHERMOT",
@@ -5136,8 +5136,8 @@
       "risk": "Feasibility and results_risk fields are empty. Stop is tight at 583.46 (0.95 ATR), protected below the pre-breakout shelf (583.50), offering a sound 2.5 reward-to-risk toward target 591.66 (2.37 ATR)."
     },
     "rationale": "GO on HDFCLIFE. Decisive breakout above 585.00 backed by a 54,896-share volume spike at 14:10 and RSI at 63.15. The 50% size cut balances the late-session (72 minutes left) and overextended NIFTY macro backdrop, while the 0.95 ATR stop at 583.46 provides well-defined risk.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 1.67,
+    "outcome_at": "2026-12-12T08:54:42+05:30"
   }
 ]
