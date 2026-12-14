@@ -1,20 +1,20 @@
 {
-  "signal_id": "20261214-110609-ASIANPAINT",
-  "generated_at": "2026-12-14T11:06:09.423275+05:30",
-  "nifty_ltp": 25899.45,
+  "signal_id": "20261214-110805-ASIANPAINT",
+  "generated_at": "2026-12-14T11:08:05.446293+05:30",
+  "nifty_ltp": 25897.2,
   "candidates": [
     {
       "ticker": "ASIANPAINT",
       "signal": "BUY",
-      "ltp": 2635.4,
-      "stop": 2618.41,
-      "target": 2677.88,
+      "ltp": 2635.9,
+      "stop": 2618.91,
+      "target": 2678.38,
       "qty": 14,
       "indicators": {
         "rsi": 56.83,
         "atr": 11.329,
         "atr_5m": 6.0383,
-        "vwap": 2635.01,
+        "vwap": 2635.02,
         "vol_ratio": 2.09
       },
       "scout_reason": "NIFTY NEUTRAL, sector CONSUMER GOODS NEUTRAL",
@@ -175,15 +175,15 @@
           "11:05",
           2635.8,
           2637.5,
-          2635.3,
-          2636.4,
-          1543
+          2634.0,
+          2635.9,
+          7000
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-14T11:06:12.049529+05:30"
+      "outcome_at": "2026-12-14T11:08:07.878029+05:30"
     }
   ]
 }
