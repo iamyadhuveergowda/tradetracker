@@ -12042,5 +12042,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261214-141825-BPCL",
+    "signal_time": "2026-12-14T14:18:25+05:30",
+    "judged_at": "2026-12-14T14:18:50+05:30",
+    "age_min": 0.4,
+    "ticker": "BPCL",
+    "action": "SELL",
+    "entry": 298.5,
+    "stop": 299.69,
+    "target": 295.51,
+    "qty": 64,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break below 298.15 with follow-through volume > 50k",
+    "setup_hash": "45a213ba9e963369c85abcafd2fcaf26a28f4491",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.34,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 43.94 suggests neither overbought nor oversold. The last 5m candle (14:15) closed at 298.45, forming a lower low with high volume (20960), but the 14:10 candle's spike to 300.0 and subsequent rejection indicates weak follow-through. ATR buffer (1.0522) is tight; stop at 299.69 is only 1.13 ATR away, leaving minimal room for error. The 14:05 candle's volume spike (770491) suggests a potential short squeeze, but the lack of a clear breakdown below 298.15 invalidates the setup. Feasibility is TIGHT (target_distance_atr: 2.84) with 72 minutes left, but the structure lacks conviction.",
+      "sentiment": "No headline information available. Volume behavior shows sector-wide prints in ENERGY are erratic, with no clear directional follow-through. The 14:05 candle's volume spike is an outlier and may reflect forced liquidation rather than a trend.",
+      "macro": "NIFTY is bearish, but late-session entries require exceptional structure. The ENERGY sector is also bearish, but the lack of a clean breakdown below 298.15 (a key support level) makes alignment with the index tape questionable. The time remaining (72 minutes) is insufficient for a reversal play without a stronger catalyst.",
+      "risk": "Reward:risk of 2.51 is mathematically attractive, but the stop distance (1.13 ATR) is too close given the volatility spike in the 14:05 candle. The target (295.51) is reachable in time, but the absence of a clear breakdown and the results_risk field being empty (no earnings volatility) do not justify the risk. The 14:10 candle's rejection at 299.65 further weakens the case."
+    },
+    "rationale": "BPCL's short setup lacks a clean breakdown below 298.15 and suffers from erratic volume behavior. The RSI and ATR buffer do not support a high-conviction trade, and the late-session timing exacerbates the risk. Default to SKIP unless a decisive break below 298.15 with follow-through volume materializes.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
