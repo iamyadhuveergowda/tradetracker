@@ -1,7 +1,7 @@
 {
-  "signal_id": "20261214-134043-NESTLEIND",
-  "generated_at": "2026-12-14T13:40:43.786099+05:30",
-  "nifty_ltp": 25863.9,
+  "signal_id": "20261214-134243-NESTLEIND",
+  "generated_at": "2026-12-14T13:42:43.924318+05:30",
+  "nifty_ltp": 25858.2,
   "candidates": [
     {
       "ticker": "NESTLEIND",
@@ -14,7 +14,7 @@
         "rsi": 37.18,
         "atr": 3.8546,
         "atr_5m": 2.0127,
-        "vwap": 1284.97,
+        "vwap": 1284.95,
         "vol_ratio": 2.27
       },
       "scout_reason": "NIFTY NEUTRAL, sector FMCG BEARISH",
@@ -175,15 +175,15 @@
           "13:40",
           1280.5,
           1281.3,
-          1280.5,
-          1280.5,
-          537
+          1280.4,
+          1280.6,
+          1855
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-14T13:40:44.690971+05:30"
+      "outcome_at": "2026-12-14T13:42:44.774556+05:30"
     }
   ]
 }
