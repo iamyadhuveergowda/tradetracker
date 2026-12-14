@@ -1,20 +1,20 @@
 {
-  "signal_id": "20261214-123748-GRASIM",
-  "generated_at": "2026-12-14T12:37:48.579292+05:30",
-  "nifty_ltp": 25864.45,
+  "signal_id": "20261214-123949-GRASIM",
+  "generated_at": "2026-12-14T12:39:49.533145+05:30",
+  "nifty_ltp": 25883.55,
   "candidates": [
     {
       "ticker": "GRASIM",
       "signal": "SELL",
-      "ltp": 3124.1,
-      "stop": 3139.45,
-      "target": 3085.73,
+      "ltp": 3126.0,
+      "stop": 3141.35,
+      "target": 3087.63,
       "qty": 12,
       "indicators": {
         "rsi": 37.23,
         "atr": 10.233,
         "atr_5m": 5.6499,
-        "vwap": 3130.21,
+        "vwap": 3130.16,
         "vol_ratio": 2.22
       },
       "scout_reason": "NIFTY NEUTRAL, sector CEMENT NEUTRAL",
@@ -176,14 +176,14 @@
           3124.5,
           3126.5,
           3123.0,
-          3126.4,
-          1688
+          3126.0,
+          7757
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-14T12:37:49.489090+05:30"
+      "outcome_at": "2026-12-14T12:39:50.351459+05:30"
     }
   ]
 }
