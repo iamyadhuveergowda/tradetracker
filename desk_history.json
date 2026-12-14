@@ -5449,5 +5449,37 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261214-125201-HEROMOTOCO",
+    "signal_time": "2026-12-14T12:52:01+05:30",
+    "judged_at": "2026-12-14T12:52:20+05:30",
+    "age_min": 0.3,
+    "ticker": "HEROMOTOCO",
+    "action": "SELL",
+    "entry": 5227.5,
+    "stop": 5275.6,
+    "target": 5107.24,
+    "qty": 7,
+    "verdict": "SKIP",
+    "confidence": null,
+    "filter": "SELL_FILTER_REGIME",
+    "raw_verdict": null,
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.17,
+    "setup_hash": "563db4dd2903f57b66c69a7cb31e4443ea3d4fd1",
+    "trigger": "",
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "",
+      "sentiment": "",
+      "macro": "",
+      "risk": "SELL filtered: NIFTY 50 day -0.17% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
+    },
+    "rationale": "SELL filtered: NIFTY 50 day -0.17% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
