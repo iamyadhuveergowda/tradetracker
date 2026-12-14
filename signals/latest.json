@@ -1,32 +1,24 @@
 {
-  "signal_id": "20261214-110805-ASIANPAINT",
-  "generated_at": "2026-12-14T11:08:05.446293+05:30",
-  "nifty_ltp": 25897.2,
+  "signal_id": "20261214-111056-ASIANPAINT",
+  "generated_at": "2026-12-14T11:10:56.151969+05:30",
+  "nifty_ltp": 25897.85,
   "candidates": [
     {
       "ticker": "ASIANPAINT",
       "signal": "BUY",
-      "ltp": 2635.9,
-      "stop": 2618.91,
-      "target": 2678.38,
+      "ltp": 2637.1,
+      "stop": 2620.75,
+      "target": 2677.97,
       "qty": 14,
       "indicators": {
-        "rsi": 56.83,
-        "atr": 11.329,
-        "atr_5m": 6.0383,
-        "vwap": 2635.02,
-        "vol_ratio": 2.09
+        "rsi": 59.35,
+        "atr": 10.8983,
+        "atr_5m": 6.0927,
+        "vwap": 2635.3,
+        "vol_ratio": 3.01
       },
       "scout_reason": "NIFTY NEUTRAL, sector CONSUMER GOODS NEUTRAL",
       "candles_5m": [
-        [
-          "09:30",
-          2631.5,
-          2634.0,
-          2627.2,
-          2632.3,
-          20613
-        ],
         [
           "09:35",
           2633.1,
@@ -174,16 +166,24 @@
         [
           "11:05",
           2635.8,
-          2637.5,
+          2640.8,
           2634.0,
-          2635.9,
-          7000
+          2638.1,
+          33101
+        ],
+        [
+          "11:10",
+          2637.5,
+          2638.5,
+          2636.0,
+          2638.0,
+          1289
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-14T11:08:07.878029+05:30"
+      "outcome_at": "2026-12-14T11:10:58.877342+05:30"
     }
   ]
 }
