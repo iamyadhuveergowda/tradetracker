@@ -5513,5 +5513,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261214-132938-SUNPHARMA",
+    "signal_time": "2026-12-14T13:29:38+05:30",
+    "judged_at": "2026-12-14T13:29:56+05:30",
+    "age_min": 0.3,
+    "ticker": "SUNPHARMA",
+    "action": "BUY",
+    "entry": 1983.9,
+    "stop": 1969.8,
+    "target": 2019.14,
+    "qty": 9,
+    "verdict": "SKIP",
+    "confidence": 75,
+    "trigger": "Valid only on a clean breakout and close above 1988.50",
+    "setup_hash": "c1dd86df743fee2b266c6c50a0b86c7357bc1309",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.28,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "Price is trapped in a tight 1981-1988 range. The 13:20 candle surged to 1988.5 on 59.8k volume but left a long upper wick, followed by a drop to 1980.9 at 13:25. RSI of 57.61 shows no strong upside momentum.",
+      "sentiment": "No news feed is available; judging strictly from the tape, the sudden volume burst at 13:20 was heavily sold into at 1988.5, indicating strong overhead supply rather than aggressive institutional accumulation.",
+      "macro": "NIFTY is down -0.28% and trending downward. Initiating a long position counter to index direction with only 121 minutes remaining requires pristine relative strength, which is missing.",
+      "risk": "Target distance of 3.75 ATR (35.24 points) is overly ambitious for 121 minutes remaining, especially given the stock's sluggish range-bound action. Nominal R:R is 2.5 with a 1.5 ATR stop, but probability of target completion is minimal. Results risk is clear."
+    },
+    "rationale": "SKIP SUNPHARMA BUY. The stock faced immediate rejection at 1988.5 on high volume (59.8k), retreating to 1984.0. Requiring 3.75 ATR of upside in 121 minutes against a declining index (-0.28%) is an unfavorable proposition.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
