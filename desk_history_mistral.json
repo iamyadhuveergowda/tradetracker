@@ -11792,5 +11792,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261214-113027-SBICARD",
+    "signal_time": "2026-12-14T11:30:27+05:30",
+    "judged_at": "2026-12-14T11:30:45+05:30",
+    "age_min": 0.3,
+    "ticker": "SBICARD",
+    "action": "BUY",
+    "entry": 561.1,
+    "stop": 557.7,
+    "target": 569.61,
+    "qty": 69,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "b2a274591fb4d64dffe02cdb38d78fba1e2bfdca",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.14,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 52.09 indicates neutral momentum; ATR buffer (1.5x) is tight for a stop-loss. The last 12 candles show choppy, low-volume action with no clear breakout structure. The 11:25 candle (560.75-562.25) had a spike in volume (35568) but failed to sustain above 561.50, suggesting weak follow-through. The entry at 561.10 is near the 11:30 high, indicating a potential late-session exhaustion setup rather than a fresh breakout.",
+      "sentiment": "No headline information available. Volume spike at 11:25 (vol_ratio 4.82) suggests intraday interest, but the lack of follow-through into 11:30 implies caution. Sector (Financial Services) and NIFTY are neutral per scout, but tape behavior does not support aggressive entries.",
+      "macro": "NIFTY is neutral, and the trade direction (long) aligns with the index tape only if the broader market shows late-session strength. With 240 minutes left, late-session entries require exceptional structure, which is absent here. The trade direction does not align with the time-of-day (late-session) without a clear catalyst.",
+      "risk": "Target distance (3.75 ATR) is achievable in 240 minutes, but the reward:risk (2.5) is not compelling given the lack of momentum and weak candle structure. Stop distance (1.5 ATR) is tight, and the trade lacks a clear trigger for entry. No results risk identified, but the lack of follow-through increases the risk of a trap. Feasibility is empty, but the trade is TIGHT due to stop placement and time constraints."
+    },
+    "rationale": "SBICARD is a SKIP due to weak technical structure (choppy candles, no follow-through), neutral sentiment from the tape, and misalignment with late-session macro dynamics. The reward:risk (2.5) is insufficient for the tight stop (1.5 ATR) and lack of momentum. A valid GO would require a breakout above 562.25 with sustained volume and a higher RSI (>60).",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
