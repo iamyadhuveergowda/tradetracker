@@ -5293,5 +5293,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261214-113027-SBICARD",
+    "signal_time": "2026-12-14T11:30:27+05:30",
+    "judged_at": "2026-12-14T11:30:48+05:30",
+    "age_min": 0.4,
+    "ticker": "SBICARD",
+    "action": "BUY",
+    "entry": 561.1,
+    "stop": 557.7,
+    "target": 569.61,
+    "qty": 69,
+    "verdict": "SKIP",
+    "confidence": 75,
+    "trigger": "Valid only on a sustained 5m close above 563.75 with expanding volume",
+    "setup_hash": "b2a274591fb4d64dffe02cdb38d78fba1e2bfdca",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.14,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "Consolidating in a tight range between 560.10 and 562.25. The 11:25 candle saw a volume spike (35,568 shares) pushing to 562.25 but closed weakly at 561.35 with an upper wick, showing immediate supply. RSI at 52.09 confirms lack of directional momentum.",
+      "sentiment": "No headline news feed is available; judging strictly from the tape. The sudden volume surge at 11:25 failed to establish follow-through and saw selling pressure at highs. Sector tape in Financial Services is neutral.",
+      "macro": "NIFTY at 25890.8 and Financial Services sector are both marked neutral. With 240 minutes remaining, entering an unconfirmed breakout without index tailwinds carries unfavorable odds.",
+      "risk": "Target distance of 3.75 ATR (569.61) is ambitious for a range-bound stock in a neutral tape. Stop is 1.5 ATR (557.7). Results risk is clear."
+    },
+    "rationale": "SBICARD is stuck in a narrow range. A sharp volume spike at 11:25 met immediate overhead resistance at 562.25, well below the morning high of 563.75. Given a neutral sector and 3.75 ATR target distance, passing on the trade until a clean breakout occurs.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
