@@ -1,20 +1,20 @@
 {
-  "signal_id": "20261214-115132-HINDUNILVR",
-  "generated_at": "2026-12-14T11:51:32.849993+05:30",
-  "nifty_ltp": 25873.8,
+  "signal_id": "20261214-115340-HINDUNILVR",
+  "generated_at": "2026-12-14T11:53:40.411709+05:30",
+  "nifty_ltp": 25885.45,
   "candidates": [
     {
       "ticker": "HINDUNILVR",
       "signal": "SELL",
-      "ltp": 2184.1,
-      "stop": 2193.96,
-      "target": 2159.46,
+      "ltp": 2185.0,
+      "stop": 2195.11,
+      "target": 2159.74,
       "qty": 17,
       "indicators": {
         "rsi": 42.1,
-        "atr": 6.5705,
+        "atr": 6.7369,
         "atr_5m": 4.3404,
-        "vwap": 2190.19,
+        "vwap": 2190.16,
         "vol_ratio": 7.51
       },
       "scout_reason": "NIFTY NEUTRAL, sector FMCG BEARISH",
@@ -174,16 +174,16 @@
         [
           "11:50",
           2184.0,
-          2184.7,
+          2185.0,
           2183.0,
-          2184.7,
-          1572
+          2184.9,
+          4039
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-14T11:51:33.930250+05:30"
+      "outcome_at": "2026-12-14T11:53:40.942005+05:30"
     }
   ]
 }
