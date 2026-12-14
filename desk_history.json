@@ -5171,5 +5171,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261214-110609-ASIANPAINT",
+    "signal_time": "2026-12-14T11:06:09+05:30",
+    "judged_at": "2026-12-14T11:06:28+05:30",
+    "age_min": 0.3,
+    "ticker": "ASIANPAINT",
+    "action": "BUY",
+    "entry": 2635.4,
+    "stop": 2618.41,
+    "target": 2677.88,
+    "qty": 14,
+    "verdict": "SKIP",
+    "confidence": 75,
+    "trigger": "Valid only on a decisive breakout and hold above 2644.00",
+    "setup_hash": "01181059a412b342ef7399d7d34c76cd8c17a8c8",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.08,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI sits at 56.83 with choppy price action. A strong rejection occurred at 10:30 from 2643.60 on elevated volume (23,834). While the 11:00 bar showed a solid bounce from 2628.90 to 2635.70 on 23,068 volume, the 11:05 bar saw volume plummet to 1,543. Immediate overhead resistance at 2643.60 caps upside momentum.",
+      "sentiment": "No headline or news feed is available; sentiment is inferred strictly from tape dynamics. The tape displays severe chop with heavy institutional selling at 10:30 met by absorption at 11:00, lacking clean bullish follow-through.",
+      "macro": "NIFTY spot is neutral at 25899.45 and the Consumer Goods sector is flagged NEUTRAL. There is no broad market impulse to fuel an aggressive intraday trend.",
+      "risk": "While reward:risk is 2.5 with a 1.50 ATR stop (2618.41), the target at 2677.88 requires an ambitious 3.75 ATR expansion in 264 minutes against heavy recent overhead supply. Results risk is clear (empty)."
+    },
+    "rationale": "ASIANPAINT presents an unfavorable intraday risk profile due to sharp overhead rejection at 2643.60 and lack of follow-through volume at 11:05. Chasing a 3.75 ATR target in a neutral market with immediate resistance overhead is low-probability.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
