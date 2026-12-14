@@ -1,23 +1,23 @@
 {
-  "signal_id": "20261214-130211-NESTLEIND",
-  "generated_at": "2026-12-14T13:02:11.704121+05:30",
-  "nifty_ltp": 25855.35,
+  "signal_id": "20261214-130412-NESTLEIND",
+  "generated_at": "2026-12-14T13:04:12.588002+05:30",
+  "nifty_ltp": 25863.45,
   "candidates": [
     {
       "ticker": "NESTLEIND",
       "signal": "SELL",
-      "ltp": 1283.0,
-      "stop": 1289.21,
-      "target": 1267.47,
+      "ltp": 1282.9,
+      "stop": 1289.11,
+      "target": 1267.37,
       "qty": 30,
       "indicators": {
         "rsi": 44.39,
         "atr": 4.1414,
         "atr_5m": 2.2145,
-        "vwap": 1285.25,
+        "vwap": 1285.24,
         "vol_ratio": 2.2
       },
-      "scout_reason": "NIFTY BEARISH, sector FMCG BEARISH",
+      "scout_reason": "NIFTY NEUTRAL, sector FMCG BEARISH",
       "candles_5m": [
         [
           "11:25",
@@ -176,14 +176,14 @@
           1282.5,
           1283.3,
           1282.1,
-          1283.0,
-          603
+          1282.7,
+          1349
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-14T13:02:12.715990+05:30"
+      "outcome_at": "2026-12-14T13:04:13.460947+05:30"
     }
   ]
 }
