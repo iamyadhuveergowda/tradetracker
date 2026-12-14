@@ -12072,5 +12072,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261214-142354-EICHERMOT",
+    "signal_time": "2026-12-14T14:23:54+05:30",
+    "judged_at": "2026-12-14T14:24:13+05:30",
+    "age_min": 0.3,
+    "ticker": "EICHERMOT",
+    "action": "SELL",
+    "entry": 8282.5,
+    "stop": 8315.63,
+    "target": 8199.67,
+    "qty": 2,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "63096e24acf75ce694ab99676e54967e0ab5dc93",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.28,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 36.26 suggests oversold conditions, but the last 5-minute candle (14:20) is a bullish engulfing pattern (close at 8284.0 vs. open at 8277.5), indicating potential short-term reversal. The momentum is weak (low volume on the 14:20 candle: 1064), and the stop loss (8315.63) is placed above the recent highs, which is unconventional for a SELL setup. The ATR buffer (1.2) is tight, and the target (8199.67) is 2.99 ATR away, which is a reasonable distance but lacks follow-through on the downside.",
+      "sentiment": "No headline information available. Volume behavior shows a spike in the 14:15 candle (4332) but lacks follow-through in the subsequent candles, suggesting weak conviction. Sector-wide AUTO prints are not visible in the data, so sentiment is ambiguous.",
+      "macro": "NIFTY is bearish, and the AUTO sector is also bearish, which aligns with the SELL action. However, the time of day (67 minutes to close) is late in the session, and late-session entries require exceptional structure. This setup lacks such structure, as the price action is choppy and lacks clear momentum.",
+      "risk": "Reward:risk is 2.5, which is favorable, but the stop distance (1.2 ATR) is tight, and the target (8199.67) may not be reachable in the remaining 67 minutes given the current lack of momentum. No results risk is present, but the feasibility is not explicitly marked as INFEASIBLE or TIGHT, though the late-session timing and weak structure weigh against it."
+    },
+    "rationale": "The SELL setup on EICHERMOT lacks clear follow-through and momentum in the late session, despite the bearish NIFTY and AUTO sector context. The bullish engulfing candle at 14:20 and weak volume on subsequent candles suggest hesitation. The stop loss placement is unconventional, and the target may not be achievable in the remaining time. Default to SKIP due to weak structure and late-session timing.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
