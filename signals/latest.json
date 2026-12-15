@@ -1,14 +1,14 @@
 {
-  "signal_id": "20261215-125435-SHRIRAMFIN",
-  "generated_at": "2026-12-15T12:54:35.591282+05:30",
-  "nifty_ltp": 25952.75,
+  "signal_id": "20261215-125629-SHRIRAMFIN",
+  "generated_at": "2026-12-15T12:56:29.348139+05:30",
+  "nifty_ltp": 25948.35,
   "candidates": [
     {
       "ticker": "SHRIRAMFIN",
       "signal": "SELL",
-      "ltp": 895.75,
-      "stop": 900.16,
-      "target": 884.71,
+      "ltp": 895.9,
+      "stop": 900.31,
+      "target": 884.86,
       "qty": 43,
       "indicators": {
         "rsi": 48.95,
@@ -183,7 +183,7 @@
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-15T12:54:36.866690+05:30"
+      "outcome_at": "2026-12-15T12:56:30.575981+05:30"
     }
   ]
 }
