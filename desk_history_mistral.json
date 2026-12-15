@@ -12224,5 +12224,37 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261215-114207-ADANIPORTS",
+    "signal_time": "2026-12-15T11:42:07+05:30",
+    "judged_at": "2026-12-15T11:42:35+05:30",
+    "age_min": 0.5,
+    "ticker": "ADANIPORTS",
+    "action": "SELL",
+    "entry": 1849.7,
+    "stop": 1858.54,
+    "target": 1827.6,
+    "qty": 20,
+    "verdict": "SKIP",
+    "confidence": null,
+    "filter": "SELL_FILTER_REGIME",
+    "raw_verdict": null,
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.17,
+    "setup_hash": "075975ff5c116375695dbc2bbc784d51c75a74c1",
+    "trigger": "",
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "",
+      "sentiment": "",
+      "macro": "",
+      "risk": "SELL filtered: NIFTY 50 day -0.17% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
+    },
+    "rationale": "SELL filtered: NIFTY 50 day -0.17% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
