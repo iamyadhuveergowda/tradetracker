@@ -12712,5 +12712,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261215-141119-SBICARD",
+    "signal_time": "2026-12-15T14:11:19+05:30",
+    "judged_at": "2026-12-15T14:11:44+05:30",
+    "age_min": 0.4,
+    "ticker": "SBICARD",
+    "action": "BUY",
+    "entry": 563.0,
+    "stop": 560.19,
+    "target": 570.03,
+    "qty": 68,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "3ba10fbd859a11d0a6f7596223249f71d6a8d5eb",
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.1,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI (54.31) is neutral, not overbought or oversold. The last 5-minute candle (14:10) closed flat with minimal follow-through, and the 14:05 candle's spike to 563.00 lacked conviction (volume 43387, but no sustained momentum). The 14:05-14:10 range (562.75-563.0) shows choppy action with no clear breakout structure. ATR buffer (1.8744) suggests a tight stop (560.19), but the target (570.03) requires a 3.75 ATR move in 79 minutes—unlikely without a stronger catalyst. The 14:05 candle's high (563.0) aligns with the entry (563.0), but the lack of follow-through (close at 562.8) signals hesitation.",
+      "sentiment": "No headline information available. Volume behavior shows a late-session spike (14:05-14:10) with 43387 and 2084 volumes, respectively, but the 14:10 candle's low volume (2084) and flat close suggest fading interest. Sector (FINANCIAL SERVICES) and NIFTY are neutral, with no visible sector-wide prints pushing this stock.",
+      "macro": "Late-session entry (14:11) with 79 minutes left to close requires exceptional structure. The NIFTY is neutral, and the stock's lack of follow-through on a breakout attempt (14:05) makes it misaligned with the tape's late-session dynamics. No macro tailwind is evident.",
+      "risk": "Target distance (3.75 ATR) is aggressive for the remaining time (79 minutes), especially with a stop at 1.5 ATR (560.19). Reward:risk (2.5) is mathematically favorable, but the technical setup lacks conviction. No results risk, but the stock's inability to sustain momentum in the last 10 minutes is a red flag. Feasibility is empty, but the target is TIGHT given the time left."
+    },
+    "rationale": "SBICARD's late-session breakout attempt at 14:05 lacked follow-through, closing flat at 14:10 with low volume. The technical setup is weak (neutral RSI, choppy candles), sentiment shows fading interest, and the macro environment is neutral. The target (570.03) is TIGHT for the remaining 79 minutes, and the stop (560.19) is too close to justify the trade. SKIP unless a breakout above 563.65 (14:05 high) with volume confirmation occurs.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
