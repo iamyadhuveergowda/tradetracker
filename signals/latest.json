@@ -1,20 +1,20 @@
 {
-  "signal_id": "20261215-120057-BAJFINANCE",
-  "generated_at": "2026-12-15T12:00:57.993152+05:30",
-  "nifty_ltp": 25884.15,
+  "signal_id": "20261215-120342-BAJFINANCE",
+  "generated_at": "2026-12-15T12:03:42.777232+05:30",
+  "nifty_ltp": 25894.3,
   "candidates": [
     {
       "ticker": "BAJFINANCE",
       "signal": "SELL",
-      "ltp": 1091.2,
-      "stop": 1096.68,
-      "target": 1077.51,
+      "ltp": 1091.3,
+      "stop": 1096.78,
+      "target": 1077.61,
       "qty": 35,
       "indicators": {
         "rsi": 35.36,
         "atr": 3.6502,
         "atr_5m": 2.1349,
-        "vwap": 1098.33,
+        "vwap": 1098.24,
         "vol_ratio": 3.34
       },
       "scout_reason": "NIFTY NEUTRAL, sector FINANCIAL SERVICES BEARISH",
@@ -174,16 +174,16 @@
         [
           "12:00",
           1090.6,
-          1091.5,
+          1092.4,
           1090.6,
           1091.5,
-          4248
+          24292
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-15T12:00:58.849965+05:30"
+      "outcome_at": "2026-12-15T12:03:43.846393+05:30"
     }
   ]
 }
