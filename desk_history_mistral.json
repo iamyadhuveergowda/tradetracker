@@ -12412,5 +12412,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261215-131656-MARUTI",
+    "signal_time": "2026-12-15T13:16:56+05:30",
+    "judged_at": "2026-12-15T13:17:14+05:30",
+    "age_min": 0.3,
+    "ticker": "MARUTI",
+    "action": "BUY",
+    "entry": 13785.0,
+    "stop": 13703.89,
+    "target": 13987.78,
+    "qty": 2,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break above 13805.0 with follow-through volume > 10k",
+    "setup_hash": "26030d540bdb14b343b5d658672c4d394e16c188",
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.23,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 63.48 suggests moderate overbought conditions, but the 13:10 candle (13735→13805) shows a strong bullish spike with volume (12701) — a potential exhaustion setup. The 13:15 candle (13777→13785) is a small close below the high, lacking conviction. ATR buffer (54.0752) is tight for a late-session entry; stop at 13703.89 (1.5 ATR) is reasonable, but target (13987.78) is 3.75 ATR away, requiring a 2.5:1 reward:risk. The 13:15 close (13785) is near the 13:10 high (13805), hinting at resistance. No clear breakout structure yet.",
+      "sentiment": "No headline information available. Volume ratio (3.14) is elevated, but the 13:10 spike (12701) was an outlier; subsequent candles show fading momentum. Sector AUTO prints are mixed — no clear tape-wide follow-through visible in the last 12 candles.",
+      "macro": "NIFTY is neutral, but late-session entries (134 minutes left) require exceptional structure. MARUTI’s move is isolated; no alignment with broader index tape or sector-wide momentum. Time decay favors SKIP unless a fresh breakout emerges.",
+      "risk": "Stop distance (1.5 ATR) is adequate, but target feasibility is TIGHT (3.75 ATR in 134 minutes). No results risk. Reward:risk (2.5:1) is decent, but the lack of follow-through and late-session timing increase execution risk."
+    },
+    "rationale": "MARUTI’s 13:10 spike lacks confirmation; 13:15 candle shows hesitation. No sector-wide or index alignment. Late-session entry requires a break above 13805 with volume > 10k to justify GO. Current structure is speculative; default to SKIP.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
