@@ -12256,5 +12256,37 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261215-114611-DRREDDY",
+    "signal_time": "2026-12-15T11:46:11+05:30",
+    "judged_at": "2026-12-15T11:46:29+05:30",
+    "age_min": 0.3,
+    "ticker": "DRREDDY",
+    "action": "SELL",
+    "entry": 1369.5,
+    "stop": 1377.76,
+    "target": 1348.84,
+    "qty": 28,
+    "verdict": "SKIP",
+    "confidence": null,
+    "filter": "SELL_FILTER_REGIME",
+    "raw_verdict": null,
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.17,
+    "setup_hash": "52ae141353ff87888216be81b743683034e53b4c",
+    "trigger": "",
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "",
+      "sentiment": "",
+      "macro": "",
+      "risk": "SELL filtered: NIFTY 50 day -0.17% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
+    },
+    "rationale": "SELL filtered: NIFTY 50 day -0.17% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
