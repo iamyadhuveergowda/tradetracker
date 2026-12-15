@@ -1,14 +1,14 @@
 {
-  "signal_id": "20261215-135201-AXISBANK",
-  "generated_at": "2026-12-15T13:52:01.146786+05:30",
-  "nifty_ltp": 25956.35,
+  "signal_id": "20261215-135401-AXISBANK",
+  "generated_at": "2026-12-15T13:54:01.994448+05:30",
+  "nifty_ltp": 25959.55,
   "candidates": [
     {
       "ticker": "AXISBANK",
       "signal": "BUY",
-      "ltp": 1467.4,
-      "stop": 1460.67,
-      "target": 1484.23,
+      "ltp": 1467.5,
+      "stop": 1460.77,
+      "target": 1484.33,
       "qty": 26,
       "indicators": {
         "rsi": 57.14,
@@ -177,13 +177,13 @@
           1467.6,
           1467.0,
           1467.6,
-          9518
+          17130
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-15T13:52:03.706341+05:30"
+      "outcome_at": "2026-12-15T13:54:03.299412+05:30"
     }
   ]
 }
