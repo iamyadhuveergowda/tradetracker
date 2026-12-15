@@ -5168,9 +5168,9 @@
       "risk": "SELL filtered: NIFTY 50 day -0.10% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day -0.10% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.54,
+    "outcome_at": "2026-12-15T13:11:58+05:30"
   },
   {
     "signal_id": "20261214-110609-ASIANPAINT",
@@ -5198,9 +5198,9 @@
       "risk": "While reward:risk is 2.5 with a 1.50 ATR stop (2618.41), the target at 2677.88 requires an ambitious 3.75 ATR expansion in 264 minutes against heavy recent overhead supply. Results risk is clear (empty)."
     },
     "rationale": "ASIANPAINT presents an unfavorable intraday risk profile due to sharp overhead rejection at 2643.60 and lack of follow-through volume at 11:05. Chasing a 3.75 ATR target in a neutral market with immediate resistance overhead is low-probability.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-15T13:11:58+05:30"
   },
   {
     "signal_id": "20261214-111256-LT",
@@ -5228,9 +5228,9 @@
       "risk": "Reward-to-risk is favorable at 2.5 with a 41.63 pt target (4204.63) against a 16.65 pt stop (4146.35). The stop distance of 1.53 ATR sits securely below the morning consolidation low of 4154.30. Feasibility is unflagged with 258 minutes remaining, and no results risk is reported."
     },
     "rationale": "LT offers a high-conviction breakout retest at 4163.00 backed by a 3.48 vol_ratio spike at 11:05 and an orderly low-volume pullback at 11:10. R:R is attractive at 2.5 with 258 minutes left to capture the 4204.63 target.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.79,
+    "outcome_at": "2026-12-15T13:11:58+05:30"
   },
   {
     "signal_id": "20261214-112540-TATAMOTORS",
@@ -5258,9 +5258,9 @@
       "risk": "Stop at 954.85 gives an acceptable 1.50 ATR (6.10 points) buffer, but the 976.20 target demands a 3.75 ATR (15.25 points) expansion. With 245 minutes remaining and a neutral sector backdrop, capturing nearly 4 ATRs intraday is an excessively ambitious ask despite the 2.5 reward-to-risk ratio. Results risk is empty."
     },
     "rationale": "While the volume spike at 11:20 pushed TECHM to 962.30, the lack of IT sector momentum and an excessive target distance of 3.75 ATR over 245 minutes make this an unfavorable intraday bet; default to skepticism and skip unless 962.50 is cleared convincingly.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-15T13:11:58+05:30"
   },
   {
     "signal_id": "20261214-112540-TATAMOTORS",
@@ -5320,9 +5320,9 @@
       "risk": "Target distance of 3.75 ATR (569.61) is ambitious for a range-bound stock in a neutral tape. Stop is 1.5 ATR (557.7). Results risk is clear."
     },
     "rationale": "SBICARD is stuck in a narrow range. A sharp volume spike at 11:25 met immediate overhead resistance at 562.25, well below the morning high of 563.75. Given a neutral sector and 3.75 ATR target distance, passing on the trade until a clean breakout occurs.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": -0.32,
+    "outcome_at": "2026-12-15T13:11:58+05:30"
   },
   {
     "signal_id": "20261214-113520-TCS",
@@ -5352,9 +5352,9 @@
       "risk": "SELL filtered: NIFTY 50 day -0.16% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day -0.16% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.73,
+    "outcome_at": "2026-12-15T13:11:58+05:30"
   },
   {
     "signal_id": "20261214-113520-TCS",
@@ -5384,9 +5384,9 @@
       "risk": "SELL filtered: NIFTY 50 day -0.16% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day -0.16% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.92,
+    "outcome_at": "2026-12-15T13:11:58+05:30"
   },
   {
     "signal_id": "20261214-123748-GRASIM",
@@ -5416,9 +5416,9 @@
       "risk": "SELL filtered: NIFTY 50 day -0.21% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day -0.21% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-15T13:11:58+05:30"
   },
   {
     "signal_id": "20261214-124150-BAJAJ-AUTO",
@@ -5446,9 +5446,9 @@
       "risk": "Target distance of 3.75 ATR (217.62 points to 10832.62) is exceptionally ambitious for the 169 minutes remaining in the session. While the 1.5 ATR stop (10527.95) is technically sound below the morning shelf, the target feasibility in the available time window is poor."
     },
     "rationale": "SKIP BAJAJ-AUTO at 10615.00. Entering after a vertical 2-candle surge directly beneath 10635.00 resistance carries high chasing risk, and requiring a 3.75 ATR move to 10832.62 across the remaining 169 minutes in a neutral tape is unrealistic.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": -0.02,
+    "outcome_at": "2026-12-15T13:11:58+05:30"
   },
   {
     "signal_id": "20261214-125201-HEROMOTOCO",
@@ -5478,9 +5478,9 @@
       "risk": "SELL filtered: NIFTY 50 day -0.17% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day -0.17% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": -0.3,
+    "outcome_at": "2026-12-15T13:11:58+05:30"
   },
   {
     "signal_id": "20261214-130211-NESTLEIND",
@@ -5510,9 +5510,9 @@
       "risk": "SELL filtered: NIFTY 50 day -0.25% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day -0.25% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.26,
+    "outcome_at": "2026-12-15T13:11:58+05:30"
   },
   {
     "signal_id": "20261214-132938-SUNPHARMA",
@@ -5540,9 +5540,9 @@
       "risk": "Target distance of 3.75 ATR (35.24 points) is overly ambitious for 121 minutes remaining, especially given the stock's sluggish range-bound action. Nominal R:R is 2.5 with a 1.5 ATR stop, but probability of target completion is minimal. Results risk is clear."
     },
     "rationale": "SKIP SUNPHARMA BUY. The stock faced immediate rejection at 1988.5 on high volume (59.8k), retreating to 1984.0. Requiring 3.75 ATR of upside in 121 minutes against a declining index (-0.28%) is an unfavorable proposition.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.26,
+    "outcome_at": "2026-12-15T13:11:58+05:30"
   },
   {
     "signal_id": "20261214-141825-BPCL",
@@ -5570,9 +5570,9 @@
       "risk": "Target of 295.51 requires a 2.84 ATR drop (2.99 points), which is highly demanding given the 72 minutes left to close. R:R is 2.51 with stop distance of 1.13 ATR, but the target is unrealistic in the remaining time."
     },
     "rationale": "BPCL exhibits erratic late-session volatility with a large 770k volume spike to 300.00 at 14:05. The target distance of 2.84 ATR is excessive for the 72 minutes remaining, and the stop at 299.69 is poorly sheltered beneath the spike high, warranting a SKIP.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": -0.8,
+    "outcome_at": "2026-12-15T13:11:58+05:30"
   },
   {
     "signal_id": "20261214-142354-EICHERMOT",
@@ -5600,9 +5600,9 @@
       "risk": "Stop distance of 1.20 ATR (8315.63, 33.13 pts) is acceptable, but the 8199.67 target requires traversing 2.99 ATR (82.83 pts) in just 67 minutes. Achieving a nearly 3-ATR move this late in the day is highly improbable."
     },
     "rationale": "While sector and index trends align with the short side, demanding an 82.83-point drop (2.99 ATR) to 8199.67 with only 67 minutes remaining makes target completion unrealistic. Defaulting to SKIP.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": -0.08,
+    "outcome_at": "2026-12-15T13:11:58+05:30"
   },
   {
     "signal_id": "20261215-111518-RELIANCE",
