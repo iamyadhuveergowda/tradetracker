@@ -5603,5 +5603,37 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261215-111518-RELIANCE",
+    "signal_time": "2026-12-15T11:15:18+05:30",
+    "judged_at": "2026-12-15T11:18:40+05:30",
+    "age_min": 3.4,
+    "ticker": "RELIANCE",
+    "action": "SELL",
+    "entry": 1273.6,
+    "stop": 1279.41,
+    "target": 1259.08,
+    "qty": 30,
+    "verdict": "SKIP",
+    "confidence": null,
+    "filter": "SELL_FILTER_REGIME",
+    "raw_verdict": null,
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.23,
+    "setup_hash": "75313a737bd8e7e88aa98bed8bae68e94e5c8cb7",
+    "trigger": "",
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "",
+      "sentiment": "",
+      "macro": "",
+      "risk": "SELL filtered: NIFTY 50 day -0.23% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
+    },
+    "rationale": "SELL filtered: NIFTY 50 day -0.23% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
