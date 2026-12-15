@@ -1,20 +1,20 @@
 {
-  "signal_id": "20261215-110223-RELIANCE",
-  "generated_at": "2026-12-15T11:02:23.866532+05:30",
-  "nifty_ltp": 25847.4,
+  "signal_id": "20261215-110427-RELIANCE",
+  "generated_at": "2026-12-15T11:04:27.652836+05:30",
+  "nifty_ltp": 25843.05,
   "candidates": [
     {
       "ticker": "RELIANCE",
       "signal": "SELL",
-      "ltp": 1275.0,
-      "stop": 1280.8,
-      "target": 1260.49,
+      "ltp": 1274.3,
+      "stop": 1280.1,
+      "target": 1259.79,
       "qty": 30,
       "indicators": {
         "rsi": 42.44,
         "atr": 3.869,
         "atr_5m": 2.4079,
-        "vwap": 1279.33,
+        "vwap": 1279.24,
         "vol_ratio": 2.86
       },
       "scout_reason": "NIFTY BEARISH, sector ENERGY BEARISH",
@@ -175,28 +175,28 @@
           "11:00",
           1275.3,
           1276.1,
-          1275.0,
-          1275.0,
-          110955
+          1274.1,
+          1274.3,
+          163873
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-15T11:02:27.831439+05:30"
+      "outcome_at": "2026-12-15T11:04:28.806886+05:30"
     },
     {
       "ticker": "ICICIBANK",
       "signal": "SELL",
-      "ltp": 1659.2,
-      "stop": 1666.51,
-      "target": 1640.93,
+      "ltp": 1659.4,
+      "stop": 1666.71,
+      "target": 1641.13,
       "qty": 23,
       "indicators": {
         "rsi": 38.25,
         "atr": 4.8725,
         "atr_5m": 3.2727,
-        "vwap": 1667.73,
+        "vwap": 1667.66,
         "vol_ratio": 2.49
       },
       "scout_reason": "NIFTY BEARISH, sector BANK BEARISH",
@@ -358,14 +358,14 @@
           1659.8,
           1660.4,
           1658.5,
-          1658.8,
-          122229
+          1659.5,
+          169611
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-15T11:02:27.831463+05:30"
+      "outcome_at": "2026-12-15T11:04:28.806906+05:30"
     }
   ]
 }
