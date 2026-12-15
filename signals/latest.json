@@ -1,7 +1,7 @@
 {
-  "signal_id": "20261215-141119-SBICARD",
-  "generated_at": "2026-12-15T14:11:19.592404+05:30",
-  "nifty_ltp": 25962.4,
+  "signal_id": "20261215-141324-SBICARD",
+  "generated_at": "2026-12-15T14:13:24.755346+05:30",
+  "nifty_ltp": 25954.4,
   "candidates": [
     {
       "ticker": "SBICARD",
@@ -174,16 +174,16 @@
         [
           "14:10",
           562.8,
-          563.0,
-          562.75,
-          562.8,
-          2084
+          563.15,
+          562.65,
+          563.05,
+          5385
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
-      "outcome_reason": "DISTRIBUTION: heaviest volume bar (78594) at 13:55 showed price hitting high 563.65 then closing below entry, indicating supply into highs against BUY direction; TIME_DECAY: target distance 7.03 excee",
-      "outcome_at": "2026-12-15T14:11:24.945840+05:30"
+      "outcome_reason": "DISTRIBUTION: heaviest volume bar at 13:55 with volume 78594 printed supply into highs (high 563.65, close 562.05) against BUY direction",
+      "outcome_at": "2026-12-15T14:13:28.668864+05:30"
     }
   ]
 }
