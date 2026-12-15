@@ -1,20 +1,20 @@
 {
-  "signal_id": "20261215-131202-M&M",
-  "generated_at": "2026-12-15T13:12:02.130494+05:30",
-  "nifty_ltp": 25958.4,
+  "signal_id": "20261215-131402-M&M",
+  "generated_at": "2026-12-15T13:14:02.742633+05:30",
+  "nifty_ltp": 25968.75,
   "candidates": [
     {
       "ticker": "M&M",
       "signal": "BUY",
-      "ltp": 3510.9,
-      "stop": 3489.88,
-      "target": 3563.44,
+      "ltp": 3519.0,
+      "stop": 3497.98,
+      "target": 3571.54,
       "qty": 11,
       "indicators": {
         "rsi": 51.0,
         "atr": 14.0119,
         "atr_5m": 7.6357,
-        "vwap": 3503.7,
+        "vwap": 3503.87,
         "vol_ratio": 10.84
       },
       "scout_reason": "NIFTY NEUTRAL, sector AUTO BULLISH",
@@ -174,16 +174,16 @@
         [
           "13:10",
           3508.6,
-          3512.4,
+          3519.0,
           3507.0,
-          3510.8,
-          9539
+          3518.4,
+          24642
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-15T13:12:03.467822+05:30"
+      "outcome_at": "2026-12-15T13:14:03.553632+05:30"
     }
   ]
 }
