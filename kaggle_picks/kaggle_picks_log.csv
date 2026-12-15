@@ -45,3 +45,5 @@ pick_date,market,ticker,yf_symbol,ref_price,stop,target,watch_level,score,reason
 2026-12-11,NIFTY,TECHM,TECHM.NS,955.5,908.57,1072.83,972.8,7,above 50d MA; 20d return +6.6%; RSI 64 strong; volume 1.2x avg; near 20d high; ATR 3.4% alive,31.29,63.9,0.0662,0.0343,PENDING,,,1
 2026-12-14,NIFTY,APOLLOHOSP,APOLLOHOSP.NS,9440.0,9195.39,10051.52,9432.0,6,above 50d MA; 20d return +9.9%; RSI 65 strong; near 20d high; ATR 1.8% alive,163.07,65.4,0.0992,0.0176,PENDING,,,1
 2026-12-14,NIFTY,EICHERMOT,EICHERMOT.NS,8328.0,8073.48,8964.29,8400.0,6,above 50d MA; 20d return +10.0%; RSI 66 strong; near 20d high; ATR 2.1% alive,169.68,66.5,0.0996,0.0205,PENDING,,,1
+2026-12-15,NIFTY,SUNPHARMA,SUNPHARMA.NS,1991.0,1925.88,2153.8,1995.8,7,above 50d MA; 20d return +5.9%; RSI 66 strong; volume 1.2x avg; near 20d high; ATR 2.2% alive,43.41,65.7,0.059,0.0218,,,,0
+2026-12-15,NIFTY,APOLLOHOSP,APOLLOHOSP.NS,9360.0,9112.98,9977.54,9432.0,6,above 50d MA; 20d return +9.9%; RSI 65 strong; near 20d high; ATR 1.8% alive,164.68,65.4,0.0992,0.0176,,,,0
