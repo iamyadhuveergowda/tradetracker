@@ -5825,5 +5825,37 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261215-125435-SHRIRAMFIN",
+    "signal_time": "2026-12-15T12:54:35+05:30",
+    "judged_at": "2026-12-15T12:54:53+05:30",
+    "age_min": 0.3,
+    "ticker": "SHRIRAMFIN",
+    "action": "SELL",
+    "entry": 895.75,
+    "stop": 900.16,
+    "target": 884.71,
+    "qty": 43,
+    "verdict": "SKIP",
+    "confidence": null,
+    "filter": "SELL_FILTER_REGIME",
+    "raw_verdict": null,
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.07,
+    "setup_hash": "60f3d6ba6cb5529d7fed7c2b5a0b1404f534f498",
+    "trigger": "",
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "",
+      "sentiment": "",
+      "macro": "",
+      "risk": "SELL filtered: NIFTY 50 day +0.07% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
+    },
+    "rationale": "SELL filtered: NIFTY 50 day +0.07% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
