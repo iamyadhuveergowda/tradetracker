@@ -5763,5 +5763,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261215-115338-LT",
+    "signal_time": "2026-12-15T11:53:38+05:30",
+    "judged_at": "2026-12-15T11:55:57+05:30",
+    "age_min": 2.3,
+    "ticker": "LT",
+    "action": "BUY",
+    "entry": 4194.0,
+    "stop": 4177.03,
+    "target": 4236.42,
+    "qty": 9,
+    "verdict": "SKIP",
+    "confidence": 75,
+    "trigger": "Valid only on a clean breakout and hold above 4201.00",
+    "setup_hash": "100c6a375c9056eec4b2f0d9e0d2a251796c7f42",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.16,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "LT surged from 4172.00 to 4200.00 between 11:00 and 11:40, but stalled squarely at the 4200.00 round-number psychological barrier. The 11:40 and 11:45 bars printed high volume (54,140 and 58,061) with upper wicks and closed flat at 4194.00, signaling distribution/churn rather than clean continuation. RSI is at 64.32, and buying at 4194.00 represents chasing into immediate overhead supply.",
+      "sentiment": "No headline news is available; sentiment is deduced purely from tape dynamics. The heavy volume churn at 4194.00-4200.00 followed by an abrupt volume collapse to 8,934 on the 11:50 candle shows buyer exhaustion at the resistance level.",
+      "macro": "NIFTY at 25889.95 is marked NEUTRAL, and the Infrastructure sector is also NEUTRAL, offering no directional momentum or macro tailwind to force a breakout through 4200.",
+      "risk": "Target distance is 3.75 ATR (42.42 pts to 4236.42), which is an ambitious ask in 217 minutes with neutral market tailwinds. Stop distance is 1.50 ATR (4177.03). R:R is theoretically 2.50, but probability is weighed down by immediate overhead resistance."
+    },
+    "rationale": "LT is stalling at the 4200.00 resistance level after an intraday surge, with heavy volume absorption visible in the 11:40-11:45 bars. With NIFTY and sector neutral, buying ahead of resistance rather than waiting for a confirmed breakout above 4201.00 presents unfavorable asymmetry. Verdict is SKIP.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
