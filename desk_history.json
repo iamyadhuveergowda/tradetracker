@@ -5632,9 +5632,9 @@
       "risk": "SELL filtered: NIFTY 50 day -0.23% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day -0.23% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-16T10:15:45+05:30"
   },
   {
     "signal_id": "20261215-112521-BAJFINANCE",
@@ -5664,9 +5664,9 @@
       "risk": "SELL filtered: NIFTY 50 day -0.19% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day -0.19% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 1.04,
+    "outcome_at": "2026-12-16T10:15:45+05:30"
   },
   {
     "signal_id": "20261215-113242-ICICIBANK",
@@ -5696,9 +5696,9 @@
       "risk": "SELL filtered: NIFTY 50 day -0.09% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day -0.09% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-16T10:15:45+05:30"
   },
   {
     "signal_id": "20261215-114207-ADANIPORTS",
@@ -5728,9 +5728,9 @@
       "risk": "SELL filtered: NIFTY 50 day -0.17% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day -0.17% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 1.32,
+    "outcome_at": "2026-12-16T10:15:45+05:30"
   },
   {
     "signal_id": "20261215-114611-DRREDDY",
@@ -5760,9 +5760,9 @@
       "risk": "SELL filtered: NIFTY 50 day -0.17% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day -0.17% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-16T10:15:45+05:30"
   },
   {
     "signal_id": "20261215-115338-LT",
@@ -5790,9 +5790,9 @@
       "risk": "Target distance is 3.75 ATR (42.42 pts to 4236.42), which is an ambitious ask in 217 minutes with neutral market tailwinds. Stop distance is 1.50 ATR (4177.03). R:R is theoretically 2.50, but probability is weighed down by immediate overhead resistance."
     },
     "rationale": "LT is stalling at the 4200.00 resistance level after an intraday surge, with heavy volume absorption visible in the 11:40-11:45 bars. With NIFTY and sector neutral, buying ahead of resistance rather than waiting for a confirmed breakout above 4201.00 presents unfavorable asymmetry. Verdict is SKIP.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "TARGET",
+    "outcome_r": 2.5,
+    "outcome_at": "2026-12-16T10:15:45+05:30"
   },
   {
     "signal_id": "20261215-121916-KOTAKBANK",
@@ -5822,9 +5822,9 @@
       "risk": "SELL filtered: NIFTY 50 day -0.08% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day -0.08% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.21,
+    "outcome_at": "2026-12-16T10:15:45+05:30"
   },
   {
     "signal_id": "20261215-125435-SHRIRAMFIN",
@@ -5854,9 +5854,9 @@
       "risk": "SELL filtered: NIFTY 50 day +0.07% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day +0.07% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-16T10:15:45+05:30"
   },
   {
     "signal_id": "20261215-131656-MARUTI",
@@ -5884,9 +5884,9 @@
       "risk": "Reward-to-risk is robust at 2.5 with target at 13987.78 and stop at 13703.89 (1.5 ATR). Feasibility is clear, and there is no results risk flagged."
     },
     "rationale": "MARUTI presents a clean volume-backed breakout aligned with sector strength. Healthy momentum (RSI 63.48), a 3.14x volume spike, and an attractive 2.5 R:R justify a GO entry with 134 minutes remaining.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-16T10:15:45+05:30"
   },
   {
     "signal_id": "20261215-134231-DRREDDY",
@@ -5914,9 +5914,9 @@
       "risk": "Reward-to-risk is 2.5 with a 1.5 ATR stop at 1369.34 (7.16 pts). However, the target of 1394.39 sits 3.75 ATR (17.89 pts) away; covering this distance in 108 minutes while stuck below 1378.40 resistance presents poor intraday probability."
     },
     "rationale": "DRREDDY is stalling below overhead resistance at 1378.40 with recurrent upper wicks. Reaching a 3.75 ATR target within 108 minutes is improbable without an established breakout. Defaulting to SKIP.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 1.27,
+    "outcome_at": "2026-12-16T10:15:45+05:30"
   },
   {
     "signal_id": "20261215-134231-DRREDDY",
@@ -5944,8 +5944,8 @@
       "risk": "Target of 908.51 demands 3.75 ATR (10.91 pts) of expansion against a 1.5 ATR stop (893.23). Incurring this risk with only 108 minutes remaining and resistance firmly active at 899.50 is unjustified."
     },
     "rationale": "SHRIRAMFIN rejected off 899.50 on high volume, leaving an upper wick and failing to establish acceptance near 900.00. With neutral sector macro and 108 minutes remaining, achieving a 3.75 ATR target is low probability. SKIP.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.41,
+    "outcome_at": "2026-12-16T10:15:45+05:30"
   }
 ]
