@@ -1,23 +1,23 @@
 {
-  "signal_id": "20261216-115718-SBILIFE",
-  "generated_at": "2026-12-16T11:57:18.873260+05:30",
-  "nifty_ltp": 25749.75,
+  "signal_id": "20261216-115919-SBILIFE",
+  "generated_at": "2026-12-16T11:59:19.836028+05:30",
+  "nifty_ltp": 25753.2,
   "candidates": [
     {
       "ticker": "SBILIFE",
       "signal": "BUY",
-      "ltp": 1814.0,
-      "stop": 1804.88,
-      "target": 1836.8,
+      "ltp": 1813.3,
+      "stop": 1804.18,
+      "target": 1836.1,
       "qty": 10,
       "indicators": {
         "rsi": 56.83,
         "atr": 6.0796,
         "atr_5m": 3.3004,
-        "vwap": 1811.01,
+        "vwap": 1811.02,
         "vol_ratio": 4.64
       },
-      "scout_reason": "NIFTY 50 -0.58% trending; BUY size cut 50%",
+      "scout_reason": "NIFTY 50 -0.57% trending; BUY size cut 50%",
       "candles_5m": [
         [
           "10:20",
@@ -175,15 +175,15 @@
           "11:55",
           1815.7,
           1816.2,
-          1814.0,
-          1814.0,
-          602
+          1812.3,
+          1813.3,
+          2050
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-16T11:57:19.882460+05:30"
+      "outcome_at": "2026-12-16T11:59:20.811537+05:30"
     }
   ]
 }
