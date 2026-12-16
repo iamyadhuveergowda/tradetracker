@@ -1,7 +1,7 @@
 {
-  "signal_id": "20261216-114132-TATAMOTORS",
-  "generated_at": "2026-12-16T11:41:32.527484+05:30",
-  "nifty_ltp": 25766.15,
+  "signal_id": "20261216-114334-TATAMOTORS",
+  "generated_at": "2026-12-16T11:43:34.684421+05:30",
+  "nifty_ltp": 25771.65,
   "candidates": [
     {
       "ticker": "TATAMOTORS",
@@ -14,7 +14,7 @@
         "rsi": 40.02,
         "atr": 0.7846,
         "atr_5m": 0.4361,
-        "vwap": 259.8,
+        "vwap": 259.79,
         "vol_ratio": 2.79
       },
       "scout_reason": "NIFTY BEARISH, sector AUTO BEARISH",
@@ -175,15 +175,15 @@
           "11:40",
           259.15,
           259.15,
-          258.95,
-          259.1,
-          31071
+          258.85,
+          259.0,
+          74404
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-16T11:41:34.137169+05:30"
+      "outcome_at": "2026-12-16T11:43:36.045751+05:30"
     }
   ]
 }
