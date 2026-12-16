@@ -1,14 +1,14 @@
 {
-  "signal_id": "20261216-134736-SBICARD",
-  "generated_at": "2026-12-16T13:47:36.476643+05:30",
-  "nifty_ltp": 25714.95,
+  "signal_id": "20261216-134940-SBICARD",
+  "generated_at": "2026-12-16T13:49:40.730252+05:30",
+  "nifty_ltp": 25712.1,
   "candidates": [
     {
       "ticker": "SBICARD",
       "signal": "SELL",
-      "ltp": 554.5,
-      "stop": 557.51,
-      "target": 546.98,
+      "ltp": 554.1,
+      "stop": 557.11,
+      "target": 546.58,
       "qty": 34,
       "indicators": {
         "rsi": 43.25,
@@ -17,7 +17,7 @@
         "vwap": 556.2,
         "vol_ratio": 5.12
       },
-      "scout_reason": "NIFTY 50 -0.72% oversold for SELL; size cut 50%",
+      "scout_reason": "NIFTY 50 -0.73% oversold for SELL; size cut 50%",
       "candles_5m": [
         [
           "12:10",
@@ -176,14 +176,14 @@
           554.25,
           554.7,
           554.1,
-          554.25,
-          2334
+          554.15,
+          2610
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
-      "outcome_reason": "DISTRIBUTION: heavy volume bar at 13:40 (vol 41298) shows absorption of lows against SELL direction.",
-      "outcome_at": "2026-12-16T13:47:41.832670+05:30"
+      "outcome_reason": "DEBATE: BULL: SELL entry at 554.1 aligns with a retest of the 554.25-554.55 consolidation zone, with momentum shifting lower after a failed breakout attempt at 558.4. The RSI (43.25) suggests room for",
+      "outcome_at": "2026-12-16T13:49:51.273056+05:30"
     }
   ]
 }
