@@ -6037,5 +6037,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261216-133526-TITAN",
+    "signal_time": "2026-12-16T13:35:26+05:30",
+    "judged_at": "2026-12-16T13:36:32+05:30",
+    "age_min": 1.1,
+    "ticker": "TITAN",
+    "action": "SELL",
+    "entry": 4750.2,
+    "stop": 4773.0,
+    "target": 4693.21,
+    "qty": 4,
+    "verdict": "SKIP",
+    "confidence": 75,
+    "trigger": "Valid only on a clean breakdown and 5m close below 4745.0",
+    "setup_hash": "c8a5fd66a8d0e8bdc9d476d75ca48c54faba3f56",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.79,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "Price declined from the 12:55 peak of 4767.80 to test 4745.00 at 13:30, but the bar left a visible lower shadow closing back up at 4750.20, finding support near the 12:40 low of 4746.20. RSI stands at 42.04 with no breakdown confirmation yet.",
+      "sentiment": "Tape shows volume expansion to 12,640 on the 13:30 bar, but the absorption wick at 4745.0 indicates responsive buyers defending intraday support. Note that no headline or news feed is available.",
+      "macro": "NIFTY is trading down at 25694.9 (-0.79%), flagged by the scout as already oversold for fresh shorting. With 115 minutes remaining, selling directly into support during an extended index move carries high bounce risk.",
+      "risk": "Target of 4693.21 requires a massive 56.99-point drop (3.75 ATR) across 115 minutes, which is an aggressive requirement following a rejection of lower prices at 4745.00. Results risk is empty."
+    },
+    "rationale": "SKIP TITAN short at 4750.20. The 13:30 candle rejected 4745.00 support on higher volume, and requiring 3.75 ATR to reach 4693.21 in 115 minutes while NIFTY is already oversold presents poor odds.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
