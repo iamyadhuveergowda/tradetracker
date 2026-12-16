@@ -13132,5 +13132,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261216-123802-SBICARD",
+    "signal_time": "2026-12-16T12:38:02+05:30",
+    "judged_at": "2026-12-16T12:38:20+05:30",
+    "age_min": 0.3,
+    "ticker": "SBICARD",
+    "action": "SELL",
+    "entry": 554.45,
+    "stop": 557.45,
+    "target": 546.95,
+    "qty": 34,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "d0c0799b42acb2c767cd93475d7bff2b45913484",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.85,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 45.32 suggests neither extreme overbought nor oversold conditions. The last 5-minute candle (12:35) shows a bearish close after a sharp drop from 555.55 to 554.45, but the 12:20 candle is a volatile spike (553.4 to 558.4), indicating erratic momentum. ATR buffer (1.9988) is tight for a SELL setup, and the stop (557.45) is placed above the recent high, which is unconventional for a short. The target (546.95) is 3.75 ATR away, but the candle structure lacks a clean breakdown or follow-through.",
+      "sentiment": "No headline information available. Volume surged in the 12:20 candle (37,891) but has since tapered, suggesting a lack of conviction in the downside. The stock is not showing sector-wide leadership or rejection in the tape.",
+      "macro": "NIFTY is down -0.88%, but the time remaining (172 minutes) is insufficient for a SELL to reach the target (546.95) without exceptional structure. Late-session shorts require a clear breakdown or a strong macro narrative, neither of which is present here.",
+      "risk": "Reward:risk is 2.5, which is mathematically attractive, but the stop placement (above recent high) is risky. Feasibility is not flagged as INFEASIBLE, but the target distance (3.75 ATR) in 172 minutes is tight given the lack of momentum. No results risk is present."
+    },
+    "rationale": "The SELL on SBICARD lacks a clean technical setup, follow-through, or macro alignment. The erratic candle structure and unconventional stop placement increase risk, while the time remaining makes the target unreachable without a stronger catalyst. Default to SKIP.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
