@@ -5947,5 +5947,35 @@
     "outcome": "CLOSE",
     "outcome_r": 0.41,
     "outcome_at": "2026-12-16T10:15:45+05:30"
+  },
+  {
+    "signal_id": "20261216-111945-TITAN",
+    "signal_time": "2026-12-16T11:19:45+05:30",
+    "judged_at": "2026-12-16T11:20:26+05:30",
+    "age_min": 0.7,
+    "ticker": "TITAN",
+    "action": "SELL",
+    "entry": 4773.2,
+    "stop": 4798.11,
+    "target": 4710.93,
+    "qty": 8,
+    "verdict": "SKIP",
+    "confidence": 75,
+    "trigger": "Valid only on a break below 4764.90",
+    "setup_hash": "09ca6d71cc26849433dfd3e542c29e94ccd39444",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.49,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "Strong initial impulse down from 4789.6 to 4764.9 between 10:55 and 11:00, but price has stalled into a tight 4-bar range (4770.0-4775.5) with RSI at 41.23. Entering at 4773.2 enters the middle of consolidation rather than a confirmed breakdown.",
+      "sentiment": "No headline information is available. Tape reveals volume expansion on down-bars (6,785 at 11:00 and 9,422 at 11:10, overall vol_ratio 1.82), yet the heavy volume at 11:10 failed to print fresh lows, signaling absorption at the 4770-4771 shelf.",
+      "macro": "Direction aligns with the broader NIFTY tape (bearish at 25781.3), though the Consumer Goods sector is neutral. 251 minutes remaining to close provides ample time, but lack of sector weakness dampens follow-through conviction.",
+      "risk": "Stop at 4798.11 (1.50 ATR, 24.91 pts) is safely above the morning high of 4794.10, but the target at 4710.93 requires a large 3.75 ATR extension (62.27 pts) despite R:R being 2.5. Results risk is empty."
+    },
+    "rationale": "While TITAN aligns with a bearish NIFTY with 251 minutes left, heavy volume absorption at 4771.0 and a demanding 3.75 ATR target warrant patience. SKIP entry at 4773.2 and wait for a clean break below 4764.90.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
