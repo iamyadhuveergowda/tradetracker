@@ -13192,5 +13192,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261216-124647-NTPC",
+    "signal_time": "2026-12-16T12:46:47+05:30",
+    "judged_at": "2026-12-16T12:47:10+05:30",
+    "age_min": 0.4,
+    "ticker": "NTPC",
+    "action": "BUY",
+    "entry": 319.75,
+    "stop": 318.05,
+    "target": 324.0,
+    "qty": 60,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "d0facf58a8c8b77f2c29e2d5a97f60eeead2d6d8",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.79,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 55.32 suggests neutral momentum; ATR buffer (1.13) is tight, but the last 5m candle (12:45) closed flat at entry (319.75) with no follow-through. Candle structure lacks conviction: 12:25-12:40 saw a choppy range (318.95-320.35) with no clear breakout. Volume spike at 12:25 (576k) was intraday but failed to sustain momentum. Stop distance (1.5 ATR) is reasonable, but target (324.0) requires a 4.25-point move (~3.75 ATR) in 164 minutes—unlikely without a catalyst.",
+      "sentiment": "No headline information available. Volume ratio (2.45) is elevated but not exceptional; tape shows no sector-wide follow-through. NIFTY is trending lower (-0.79%), and NTPC’s action is isolated without broader participation.",
+      "macro": "Late-session entry (12:46) in a weakening NIFTY (-0.79%) is high-risk. Time-to-close (164 mins) is insufficient for a 4.25-point move unless a reversal occurs, which requires exceptional structure—none present here.",
+      "risk": "Reward:risk (2.5) is mathematically attractive, but target feasibility is **INFEASIBLE** (3.75 ATR in 164 mins = ~1.35% move; NIFTY’s 5m ATR is ~1.5% of spot, but intraday moves are often smaller). No results risk, but stop (318.05) is 1.7 ATR away—tight for a late-session trade. Prefer waiting for a breakout with volume confirmation."
+    },
+    "rationale": "SKIP: Late-session BUY lacks momentum, sector participation, and feasible target reach in remaining time (164 mins). Structure is choppy, and NIFTY’s downtrend increases risk of a false break. Requires a break above 320.35 with volume to reconsider.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
