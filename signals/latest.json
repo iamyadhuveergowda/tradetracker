@@ -1,14 +1,14 @@
 {
-  "signal_id": "20261216-123802-SBICARD",
-  "generated_at": "2026-12-16T12:38:02.860620+05:30",
-  "nifty_ltp": 25672.0,
+  "signal_id": "20261216-124000-SBICARD",
+  "generated_at": "2026-12-16T12:40:00.109442+05:30",
+  "nifty_ltp": 25682.0,
   "candidates": [
     {
       "ticker": "SBICARD",
       "signal": "SELL",
-      "ltp": 554.45,
-      "stop": 557.45,
-      "target": 546.95,
+      "ltp": 554.75,
+      "stop": 557.75,
+      "target": 547.25,
       "qty": 34,
       "indicators": {
         "rsi": 45.32,
@@ -17,7 +17,7 @@
         "vwap": 556.98,
         "vol_ratio": 2.36
       },
-      "scout_reason": "NIFTY 50 -0.88% oversold for SELL; size cut 50%",
+      "scout_reason": "NIFTY 50 -0.84% oversold for SELL; size cut 50%",
       "candles_5m": [
         [
           "11:00",
@@ -183,7 +183,7 @@
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-16T12:38:03.697247+05:30"
+      "outcome_at": "2026-12-16T12:40:01.220155+05:30"
     }
   ]
 }
