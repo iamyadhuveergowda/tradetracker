@@ -47,3 +47,5 @@ pick_date,market,ticker,yf_symbol,ref_price,stop,target,watch_level,score,reason
 2026-12-14,NIFTY,EICHERMOT,EICHERMOT.NS,8328.0,8073.48,8964.29,8400.0,6,above 50d MA; 20d return +10.0%; RSI 66 strong; near 20d high; ATR 2.1% alive,169.68,66.5,0.0996,0.0205,PENDING,,,1
 2026-12-15,NIFTY,APOLLOHOSP,APOLLOHOSP.NS,9576.5,9328.46,10196.59,9432.0,6,above 50d MA; 20d return +9.9%; RSI 65 strong; near 20d high; ATR 1.8% alive,165.36,65.4,0.0992,0.0176,PENDING,,,1
 2026-12-15,NIFTY,SUNPHARMA,SUNPHARMA.NS,2042.6,1975.17,2211.16,1995.8,7,above 50d MA; 20d return +5.9%; RSI 66 strong; volume 1.2x avg; near 20d high; ATR 2.2% alive,44.95,65.7,0.059,0.0218,PENDING,,,1
+2026-12-16,NIFTY,SUNPHARMA,SUNPHARMA.NS,2042.6,1975.17,2211.16,2047.9,6,above 50d MA; 20d return +9.4%; volume 1.2x avg; near 20d high; ATR 2.2% alive,44.95,70.6,0.0938,0.022,,,,0
+2026-12-16,NIFTY,AXISBANK,AXISBANK.NS,1462.3,1414.39,1582.09,1481.0,6,above 50d MA; 20d return +8.9%; RSI 66 strong; near 20d high; ATR 2.2% alive,31.94,65.6,0.0893,0.0218,,,,0
