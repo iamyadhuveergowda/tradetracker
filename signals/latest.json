@@ -1,23 +1,23 @@
 {
-  "signal_id": "20261216-132554-SHRIRAMFIN",
-  "generated_at": "2026-12-16T13:25:54.143301+05:30",
-  "nifty_ltp": 25719.25,
+  "signal_id": "20261216-132757-SHRIRAMFIN",
+  "generated_at": "2026-12-16T13:27:57.746940+05:30",
+  "nifty_ltp": 25721.9,
   "candidates": [
     {
       "ticker": "SHRIRAMFIN",
       "signal": "SELL",
-      "ltp": 886.6,
-      "stop": 891.66,
-      "target": 873.94,
+      "ltp": 886.8,
+      "stop": 891.86,
+      "target": 874.14,
       "qty": 21,
       "indicators": {
         "rsi": 48.27,
         "atr": 3.3753,
         "atr_5m": 1.765,
-        "vwap": 892.73,
+        "vwap": 892.69,
         "vol_ratio": 5.67
       },
-      "scout_reason": "NIFTY 50 -0.70% oversold for SELL; size cut 50%",
+      "scout_reason": "NIFTY 50 -0.69% oversold for SELL; size cut 50%",
       "candles_5m": [
         [
           "11:50",
@@ -175,15 +175,15 @@
           "13:25",
           886.8,
           886.9,
-          886.4,
-          886.45,
-          7043
+          886.15,
+          886.75,
+          36932
         ]
       ],
       "stop_floor_bound": false,
-      "outcome": "dropped_other",
-      "outcome_reason": "CHASE: entry 886.6 is 6.13 below VWAP (VWAP 892.73) exceeding VWAP-1.5*ATR (887.67) with no visible base or retest in recent 5‑minute candles",
-      "outcome_at": "2026-12-16T13:25:59.843532+05:30"
+      "outcome": "executed",
+      "outcome_reason": "",
+      "outcome_at": "2026-12-16T13:28:07.602222+05:30"
     }
   ]
 }
