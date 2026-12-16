@@ -38,7 +38,7 @@ pick_date,market,ticker,yf_symbol,ref_price,stop,target,watch_level,score,reason
 2026-12-08,NIFTY,CIPLA,CIPLA.NS,1498.9,1449.09,1623.43,1508.2,7,above 50d MA; 20d return +6.0%; RSI 69 strong; volume 1.2x avg; near 20d high; ATR 2.2% alive,33.21,69.1,0.0598,0.0216,CLOSE,2026-12-15,0.48383858662918744,1
 2026-12-08,NIFTY,TCS,TCS.NS,2667.1,2538.7,2988.1,2665.0,7,above 50d MA; 20d return +6.8%; RSI 64 strong; volume 1.2x avg; near 20d high; ATR 3.1% alive,85.6,64.2,0.0677,0.0313,CLOSE,2026-12-15,-0.2889408099688464,1
 2026-12-09,NIFTY,DRREDDY,DRREDDY.NS,1444.0,1399.4,1555.51,1441.8,7,above 50d MA; 20d return +5.2%; RSI 67 strong; volume 1.2x avg; near 20d high; ATR 2.1% alive,29.74,66.6,0.052,0.0206,LOSS,2026-12-11,-1.0,1
-2026-12-09,NIFTY,TECHM,TECHM.NS,962.25,912.74,1086.03,964.0,7,above 50d MA; 20d return +4.7%; RSI 63 strong; volume 1.2x avg; near 20d high; ATR 3.3% alive,33.01,63.2,0.0469,0.0335,PENDING,,,1
+2026-12-09,NIFTY,TECHM,TECHM.NS,962.25,912.74,1086.03,964.0,7,above 50d MA; 20d return +4.7%; RSI 63 strong; volume 1.2x avg; near 20d high; ATR 3.3% alive,33.01,63.2,0.0469,0.0335,CLOSE,2026-12-16,-0.34841446172490415,1
 2026-12-10,NIFTY,TCS,TCS.NS,2670.1,2535.2,3007.36,2743.0,7,above 50d MA; 20d return +8.8%; RSI 66 strong; volume 1.2x avg; near 20d high; ATR 3.3% alive,89.94,65.8,0.0879,0.033,PENDING,,,1
 2026-12-10,NIFTY,TECHM,TECHM.NS,947.8,898.91,1070.02,972.8,7,above 50d MA; 20d return +6.6%; RSI 64 strong; volume 1.2x avg; near 20d high; ATR 3.4% alive,32.59,63.9,0.0662,0.0343,PENDING,,,1
 2026-12-11,NIFTY,APOLLOHOSP,APOLLOHOSP.NS,9360.0,9112.98,9977.54,9415.0,6,above 50d MA; 20d return +9.5%; RSI 67 strong; near 20d high; ATR 2.1% alive,164.68,67.4,0.0948,0.0206,PENDING,,,1
@@ -47,5 +47,5 @@ pick_date,market,ticker,yf_symbol,ref_price,stop,target,watch_level,score,reason
 2026-12-14,NIFTY,EICHERMOT,EICHERMOT.NS,8328.0,8073.48,8964.29,8400.0,6,above 50d MA; 20d return +10.0%; RSI 66 strong; near 20d high; ATR 2.1% alive,169.68,66.5,0.0996,0.0205,PENDING,,,1
 2026-12-15,NIFTY,APOLLOHOSP,APOLLOHOSP.NS,9576.5,9328.46,10196.59,9432.0,6,above 50d MA; 20d return +9.9%; RSI 65 strong; near 20d high; ATR 1.8% alive,165.36,65.4,0.0992,0.0176,PENDING,,,1
 2026-12-15,NIFTY,SUNPHARMA,SUNPHARMA.NS,2042.6,1975.17,2211.16,1995.8,7,above 50d MA; 20d return +5.9%; RSI 66 strong; volume 1.2x avg; near 20d high; ATR 2.2% alive,44.95,65.7,0.059,0.0218,PENDING,,,1
-2026-12-16,NIFTY,SUNPHARMA,SUNPHARMA.NS,2042.6,1975.17,2211.16,2047.9,6,above 50d MA; 20d return +9.4%; volume 1.2x avg; near 20d high; ATR 2.2% alive,44.95,70.6,0.0938,0.022,,,,0
-2026-12-16,NIFTY,AXISBANK,AXISBANK.NS,1462.3,1414.39,1582.09,1481.0,6,above 50d MA; 20d return +8.9%; RSI 66 strong; near 20d high; ATR 2.2% alive,31.94,65.6,0.0893,0.0218,,,,0
+2026-12-16,NIFTY,AXISBANK,AXISBANK.NS,1440.0,1393.84,1555.39,1481.0,6,above 50d MA; 20d return +8.9%; RSI 66 strong; near 20d high; ATR 2.2% alive,30.77,65.6,0.0893,0.0218,PENDING,,,1
+2026-12-16,NIFTY,SUNPHARMA,SUNPHARMA.NS,2084.3,2014.28,2259.34,2047.9,6,above 50d MA; 20d return +9.4%; volume 1.2x avg; near 20d high; ATR 2.2% alive,46.68,70.6,0.0938,0.022,PENDING,,,1
