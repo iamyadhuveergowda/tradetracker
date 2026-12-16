@@ -1,20 +1,20 @@
 {
-  "signal_id": "20261216-111535-TITAN",
-  "generated_at": "2026-12-16T11:15:35.683068+05:30",
-  "nifty_ltp": 25776.15,
+  "signal_id": "20261216-111742-TITAN",
+  "generated_at": "2026-12-16T11:17:42.759859+05:30",
+  "nifty_ltp": 25790.25,
   "candidates": [
     {
       "ticker": "TITAN",
       "signal": "SELL",
-      "ltp": 4771.7,
-      "stop": 4796.61,
-      "target": 4709.43,
+      "ltp": 4772.4,
+      "stop": 4797.31,
+      "target": 4710.13,
       "qty": 8,
       "indicators": {
         "rsi": 41.23,
         "atr": 16.6062,
         "atr_5m": 8.7193,
-        "vwap": 4778.57,
+        "vwap": 4778.53,
         "vol_ratio": 1.82
       },
       "scout_reason": "NIFTY BEARISH, sector CONSUMER GOODS NEUTRAL",
@@ -174,32 +174,32 @@
         [
           "11:15",
           4771.7,
-          4771.7,
-          4771.0,
-          4771.0,
-          195
+          4774.4,
+          4770.0,
+          4773.6,
+          1758
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-16T11:15:42.413535+05:30"
+      "outcome_at": "2026-12-16T11:17:44.125330+05:30"
     },
     {
       "ticker": "SBILIFE",
       "signal": "BUY",
-      "ltp": 1815.0,
-      "stop": 1805.6,
-      "target": 1838.49,
+      "ltp": 1815.1,
+      "stop": 1805.7,
+      "target": 1838.59,
       "qty": 10,
       "indicators": {
         "rsi": 59.5,
         "atr": 6.2637,
         "atr_5m": 3.5941,
-        "vwap": 1808.27,
+        "vwap": 1808.9,
         "vol_ratio": 6.71
       },
-      "scout_reason": "NIFTY 50 -0.48% trending; BUY size cut 50%",
+      "scout_reason": "NIFTY 50 -0.43% trending; BUY size cut 50%",
       "candles_5m": [
         [
           "09:40",
@@ -356,16 +356,16 @@
         [
           "11:15",
           1814.4,
-          1815.0,
-          1814.4,
-          1814.8,
-          43
+          1816.5,
+          1813.6,
+          1816.5,
+          12082
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
-      "outcome_reason": "INTO_WALL: entry 1815.0 is within 0.5*ATR (3.13) of session high 1817.2",
-      "outcome_at": "2026-12-16T11:15:42.413560+05:30"
+      "outcome_reason": "scout: omitted from LLM output",
+      "outcome_at": "2026-12-16T11:17:44.125359+05:30"
     }
   ]
 }
