@@ -1,14 +1,14 @@
 {
-  "signal_id": "20261216-124647-NTPC",
-  "generated_at": "2026-12-16T12:46:47.971762+05:30",
-  "nifty_ltp": 25696.6,
+  "signal_id": "20261216-124851-NTPC",
+  "generated_at": "2026-12-16T12:48:51.661879+05:30",
+  "nifty_ltp": 25704.45,
   "candidates": [
     {
       "ticker": "NTPC",
       "signal": "BUY",
-      "ltp": 319.75,
-      "stop": 318.05,
-      "target": 324.0,
+      "ltp": 319.7,
+      "stop": 318.0,
+      "target": 323.95,
       "qty": 60,
       "indicators": {
         "rsi": 55.32,
@@ -17,7 +17,7 @@
         "vwap": 319.46,
         "vol_ratio": 2.45
       },
-      "scout_reason": "NIFTY 50 -0.79% trending; BUY size cut 50%",
+      "scout_reason": "NIFTY 50 -0.76% trending; BUY size cut 50%",
       "candles_5m": [
         [
           "11:10",
@@ -175,15 +175,15 @@
           "12:45",
           320.25,
           320.3,
+          319.6,
           319.75,
-          319.75,
-          97426
+          145069
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
-      "outcome_reason": "DISTRIBUTION: heaviest volume bar in last 6 candles at 12:25 (vol 576871) showed price failing to hold near high (high 319.85, close 319.55), indicating supply against BUY.",
-      "outcome_at": "2026-12-16T12:46:53.286152+05:30"
+      "outcome_reason": "DISTRIBUTION: heaviest volume bar in last 6 candles at 12:25 has volume 576871 with high 319.85, close 319.55 indicating supply into highs against BUY direction",
+      "outcome_at": "2026-12-16T12:48:57.180248+05:30"
     }
   ]
 }
