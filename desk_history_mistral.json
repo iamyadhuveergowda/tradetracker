@@ -13372,5 +13372,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261216-140248-NESTLEIND",
+    "signal_time": "2026-12-16T14:02:48+05:30",
+    "judged_at": "2026-12-16T14:03:19+05:30",
+    "age_min": 0.5,
+    "ticker": "NESTLEIND",
+    "action": "BUY",
+    "entry": 1316.6,
+    "stop": 1309.0,
+    "target": 1335.6,
+    "qty": 14,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break above 1323.50 with follow-through volume > 30k",
+    "setup_hash": "19b1854610e91227457e4bc4d3409b91251d0024",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.87,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI (53.95) is neutral, not extreme. Candle structure shows a descending triangle formation with lower highs and higher lows since 13:15, but the 14:02 candle (entry at 1316.6) is a bearish engulfing pattern (close 1317.3 vs. open 1317.5) with weak follow-through. ATR buffer (stop at 1309.0, ~1.5 ATR) is tight, but the target (1335.6, ~3.75 ATR) is aggressive for the remaining 88 minutes. Volume spike at 13:55 (37048) was a failed breakout attempt, suggesting weak momentum. No clear momentum or structure for a late-session entry.",
+      "sentiment": "No headline information available. Volume behavior shows hesitation: the 13:15-13:30 range saw high volume (38734-22061) but failed to sustain momentum. The 13:55 spike (37048) was a dead-cat bounce attempt that stalled. Sector-wide prints are not visible in the data, but the tape suggests a lack of conviction in FMCG/defensive stocks.",
+      "macro": "NIFTY is down -0.87%, and the time (14:02) is late in the session. Late-session entries require exceptional structure, especially in a trending market. The index is likely consolidating or reversing, making a directional bet on NESTLEIND risky without a clear macro catalyst.",
+      "risk": "Reward:risk (2.5) is mathematically attractive, but the target (1335.6) is 1.8% away from the current spot (1316.6), which is aggressive for 88 minutes left. Stop distance (1.5 ATR) is tight, and the trade would require a sharp reversal to hit the target. No results risk, but the lack of follow-through and weak candle structure increases the risk of a false breakout."
+    },
+    "rationale": "NESTLEIND shows no clean setup for a late-session BUY. The descending triangle breakdown, bearish engulfing candle, and lack of follow-through volume make this a high-risk entry. The target is aggressive for the remaining time, and the trade would require a sharp reversal to work. Default to SKIP unless a break above 1323.50 with volume > 30k occurs, signaling renewed momentum.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
