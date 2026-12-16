@@ -5974,9 +5974,9 @@
       "risk": "Stop at 4798.11 (1.50 ATR, 24.91 pts) is safely above the morning high of 4794.10, but the target at 4710.93 requires a large 3.75 ATR extension (62.27 pts) despite R:R being 2.5. Results risk is empty."
     },
     "rationale": "While TITAN aligns with a bearish NIFTY with 251 minutes left, heavy volume absorption at 4771.0 and a demanding 3.75 ATR target warrant patience. SKIP entry at 4773.2 and wait for a clean break below 4764.90.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.93,
+    "outcome_at": "2026-12-17T01:25:57+05:30"
   },
   {
     "signal_id": "20261216-120849-SBILIFE",
@@ -6004,9 +6004,9 @@
       "risk": "Target distance is 3.75 ATR (1837.00, 22.80 points away) with 202 minutes remaining. Reward-to-risk is 2.50, but the compressed range does not justify reaching a 3.75 ATR target."
     },
     "rationale": "SKIP. Counter-trend BUY in a soft tape (NIFTY -0.65%) with deteriorating volume (1,158 on the 12:05 bar) and choppy price action unable to push past 1819.50.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": -0.44,
+    "outcome_at": "2026-12-17T01:25:57+05:30"
   },
   {
     "signal_id": "20261216-120849-SBILIFE",
@@ -6034,9 +6034,9 @@
       "risk": "Target of 1165.15 requires a 3.75 ATR move (13.85 points) over the remaining 202 minutes against a 1.50 ATR stop at 1145.76. Risk is elevated buying into a stall bar."
     },
     "rationale": "SKIP. While demonstrating relative strength against a falling index (-0.65%), the rejection at 1153.00 and volume dry-up to 3,456 at 12:05 warrant waiting for a clean breakout before committing capital.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": -0.05,
+    "outcome_at": "2026-12-17T01:25:57+05:30"
   },
   {
     "signal_id": "20261216-133526-TITAN",
@@ -6064,9 +6064,9 @@
       "risk": "Target of 4693.21 requires a massive 56.99-point drop (3.75 ATR) across 115 minutes, which is an aggressive requirement following a rejection of lower prices at 4745.00. Results risk is empty."
     },
     "rationale": "SKIP TITAN short at 4750.20. The 13:30 candle rejected 4745.00 support on higher volume, and requiring 3.75 ATR to reach 4693.21 in 115 minutes while NIFTY is already oversold presents poor odds.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.01,
+    "outcome_at": "2026-12-17T01:25:57+05:30"
   },
   {
     "signal_id": "20261216-134940-SBICARD",
@@ -6094,8 +6094,8 @@
       "risk": "Target distance of 3.75 ATR (7.52 points down to 546.58) is overly ambitious for 101 minutes of trade given the tight 5-minute ATR of 2.0041, making target realization unlikely before the 15:30 close despite the 2.5 reward-to-risk ratio."
     },
     "rationale": "SKIP. Shorting at 554.10 enters into choppy consolidation above the 552.55 support floor. Demanding a 3.75 ATR move to 546.58 within 101 minutes is structurally unrealistic given muted follow-through after the 13:40 volume spike.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.32,
+    "outcome_at": "2026-12-17T01:25:57+05:30"
   }
 ]
