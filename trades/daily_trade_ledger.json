@@ -3245,7 +3245,7 @@
     "ticker": "BPCL",
     "action": "SELL",
     "qty": 65,
-    "remaining_qty": 65,
+    "remaining_qty": 0,
     "requested_qty": 65,
     "locked_margin_per_share": 59.52,
     "partial_booked": false,
@@ -3256,21 +3256,26 @@
     "open": 298.35,
     "high": 298.4,
     "low": 297.8,
-    "close": 295.8,
+    "close": 295.85,
     "time": "11:47:46",
-    "status": "OPEN ⏳",
-    "exit_price": null,
-    "net_pnl": 0.0,
+    "status": "WIN 🟢",
+    "exit_price": 296.0,
+    "net_pnl": 49.99,
     "rationale": "BULL: Entry sits just below VWAP (297.95) on a pull‑back, ATR‑based target (3.66 points ≈3.75 ATR) is within the 6.58‑point expected travel and well inside the 1.5× buffer, giving ample room before the 15:10 square‑off. / BEAR: Target lies below the session low (296.8) requiring a break of recent support and further downside despite mixed 5‑minute candles and no clear bearish catalyst; the move may be stretched if buying pressure resumes. / VERDICT: APPROVED",
     "events": [
       {
         "time": "2026-12-16T11:47:46+05:30",
         "type": "ENTRY",
         "text": "PAPER SELL 65 @ ₹297.60"
+      },
+      {
+        "time": "2026-12-16T15:10:14+05:30",
+        "type": "EXIT",
+        "text": "15:10 square-off: 65 @ ₹296.00, net ₹49.99"
       }
     ],
     "mode": "PAPER",
-    "last_price": 295.8,
+    "last_price": 296.0,
     "atr": 0.9765,
     "target_booked": false,
     "breakeven_set": false,
@@ -3282,11 +3287,22 @@
     "stop_atr_mult": 1.5,
     "rvol": 0.6,
     "rule_version": "v14",
-    "entry_brokerage_remaining": 20.0,
-    "charges": {},
-    "pnl_by_date": {},
+    "entry_brokerage_remaining": 0.0,
+    "charges": {
+      "brokerage": 40.0,
+      "exchange": 1.15,
+      "sebi": 0.04,
+      "stt": 4.84,
+      "stamp": 0.58,
+      "gst": 7.41,
+      "total": 54.01
+    },
+    "pnl_by_date": {
+      "2026-12-16": 49.99
+    },
     "orders": {},
-    "breakeven_price": 296.39
+    "breakeven_price": 296.39,
+    "exit_time": "2026-12-16T15:10:14+05:30"
   },
   {
     "trade_id": "20261216132806-SHRIRAMFIN",
@@ -3294,7 +3310,7 @@
     "ticker": "SHRIRAMFIN",
     "action": "SELL",
     "qty": 21,
-    "remaining_qty": 21,
+    "remaining_qty": 0,
     "requested_qty": 21,
     "locked_margin_per_share": 177.28,
     "partial_booked": false,
@@ -3305,36 +3321,52 @@
     "open": 889.95,
     "high": 890.4,
     "low": 886.9,
-    "close": 889.05,
+    "close": 889.15,
     "time": "13:28:06",
-    "status": "OPEN ⏳",
-    "exit_price": null,
-    "net_pnl": 0.0,
+    "status": "LOSS 🔴",
+    "exit_price": 889.59,
+    "net_pnl": -120.76,
     "rationale": "BULL: Entry at 886.8 is below VWAP (892.69) and within 1.5 ATR of VWAP, indicating a pull‑back into a sell zone; price has been trending lower from the session high (909.6) with recent candles (13:15‑13:20) closing lower, ATR‑based stop (891.86) gives ~1.5 ATR risk and target 874.14 is within 4.5 ATR, making the risk‑reward acceptable. / BEAR: Target 874.14 lies only 0.5 ATR above the session low (882.0) and requires a 12.66‑point move in the remaining 102 min, slightly above the typical 11.48‑p",
     "events": [
       {
         "time": "2026-12-16T13:28:06+05:30",
         "type": "ENTRY",
         "text": "PAPER SELL 21 @ ₹886.40"
+      },
+      {
+        "time": "2026-12-16T15:10:15+05:30",
+        "type": "EXIT",
+        "text": "15:10 square-off: 21 @ ₹889.59, net ₹-120.76"
       }
     ],
     "mode": "PAPER",
-    "last_price": 889.05,
+    "last_price": 889.59,
     "atr": 3.3753,
     "target_booked": false,
     "breakeven_set": false,
     "mfe_r": 0.188,
-    "mae_r": -0.534,
+    "mae_r": -0.543,
     "size_tag": "short_halfsize_ab",
     "size_reason": "short_halfsize",
     "vol_ratio": 5.67,
     "stop_atr_mult": 1.5,
     "rvol": 1.48,
     "rule_version": "v14",
-    "entry_brokerage_remaining": 20.0,
-    "charges": {},
-    "pnl_by_date": {},
+    "entry_brokerage_remaining": 0.0,
+    "charges": {
+      "brokerage": 40.0,
+      "exchange": 1.11,
+      "sebi": 0.04,
+      "stt": 4.65,
+      "stamp": 0.56,
+      "gst": 7.41,
+      "total": 53.77
+    },
+    "pnl_by_date": {
+      "2026-12-16": -120.76
+    },
     "orders": {},
-    "breakeven_price": 882.6
+    "breakeven_price": 882.6,
+    "exit_time": "2026-12-16T15:10:15+05:30"
   }
 ]
