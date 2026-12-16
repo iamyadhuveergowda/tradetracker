@@ -1,14 +1,14 @@
 {
-  "signal_id": "20261216-121633-HDFCBANK",
-  "generated_at": "2026-12-16T12:16:33.811544+05:30",
-  "nifty_ltp": 25706.65,
+  "signal_id": "20261216-121846-HDFCBANK",
+  "generated_at": "2026-12-16T12:18:46.134279+05:30",
+  "nifty_ltp": 25721.45,
   "candidates": [
     {
       "ticker": "HDFCBANK",
       "signal": "SELL",
-      "ltp": 871.45,
-      "stop": 875.42,
-      "target": 861.53,
+      "ltp": 872.15,
+      "stop": 876.12,
+      "target": 862.23,
       "qty": 22,
       "indicators": {
         "rsi": 42.81,
@@ -17,7 +17,7 @@
         "vwap": 872.25,
         "vol_ratio": 2.56
       },
-      "scout_reason": "NIFTY 50 -0.75% oversold for SELL; size cut 50%",
+      "scout_reason": "NIFTY 50 -0.69% oversold for SELL; size cut 50%",
       "candles_5m": [
         [
           "10:40",
@@ -174,32 +174,32 @@
         [
           "12:15",
           870.9,
-          871.55,
+          872.55,
           870.7,
-          871.25,
-          55935
+          872.05,
+          168343
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-16T12:16:44.647838+05:30"
+      "outcome_at": "2026-12-16T12:18:55.885059+05:30"
     },
     {
       "ticker": "GRASIM",
       "signal": "SELL",
-      "ltp": 3140.9,
-      "stop": 3155.88,
-      "target": 3103.46,
+      "ltp": 3143.5,
+      "stop": 3158.48,
+      "target": 3106.06,
       "qty": 6,
       "indicators": {
         "rsi": 42.38,
         "atr": 9.9846,
         "atr_5m": 5.5379,
-        "vwap": 3147.03,
+        "vwap": 3147.0,
         "vol_ratio": 3.32
       },
-      "scout_reason": "NIFTY 50 -0.75% oversold for SELL; size cut 50%",
+      "scout_reason": "NIFTY 50 -0.69% oversold for SELL; size cut 50%",
       "candles_5m": [
         [
           "10:40",
@@ -356,32 +356,32 @@
         [
           "12:15",
           3141.6,
-          3142.2,
+          3145.1,
           3140.0,
-          3140.8,
-          2286
+          3142.6,
+          4358
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
-      "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-16T12:16:44.647882+05:30"
+      "outcome_reason": "DEBATE: BULL: SELL entry just below VWAP with strong recent selling pressure (high volume 13821 at 12:10) and stop placed above recent swing high, offering good risk‑reward. BEAR: Target 3106.06 lies ",
+      "outcome_at": "2026-12-16T12:18:55.885085+05:30"
     },
     {
       "ticker": "SBILIFE",
       "signal": "BUY",
-      "ltp": 1812.9,
-      "stop": 1804.07,
-      "target": 1834.97,
+      "ltp": 1815.2,
+      "stop": 1806.37,
+      "target": 1837.27,
       "qty": 10,
       "indicators": {
         "rsi": 54.38,
         "atr": 5.8865,
         "atr_5m": 3.2987,
-        "vwap": 1811.91,
+        "vwap": 1811.95,
         "vol_ratio": 2.69
       },
-      "scout_reason": "NIFTY 50 -0.75% trending; BUY size cut 50%",
+      "scout_reason": "NIFTY 50 -0.69% trending; BUY size cut 50%",
       "candles_5m": [
         [
           "10:40",
@@ -538,32 +538,32 @@
         [
           "12:15",
           1814.3,
-          1814.8,
-          1812.2,
-          1812.8,
-          2145
+          1815.7,
+          1811.9,
+          1815.0,
+          4258
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
-      "outcome_reason": "STOP_IN_NOISE: stop 1804.07 is within 1.0*ATR (5.8865) of price level 1809.7 tested twice in recent 5m candles",
-      "outcome_at": "2026-12-16T12:16:44.647891+05:30"
+      "outcome_reason": "scout: omitted from LLM output",
+      "outcome_at": "2026-12-16T12:18:55.885093+05:30"
     },
     {
       "ticker": "BAJAJ-AUTO",
       "signal": "SELL",
-      "ltp": 10491.0,
-      "stop": 10558.94,
-      "target": 10321.15,
+      "ltp": 10487.0,
+      "stop": 10554.94,
+      "target": 10317.15,
       "qty": 1,
       "indicators": {
         "rsi": 38.93,
         "atr": 45.2924,
         "atr_5m": 23.7953,
-        "vwap": 10560.3,
+        "vwap": 10560.23,
         "vol_ratio": 2.24
       },
-      "scout_reason": "NIFTY 50 -0.75% oversold for SELL; size cut 50%",
+      "scout_reason": "NIFTY 50 -0.69% oversold for SELL; size cut 50%",
       "candles_5m": [
         [
           "10:40",
@@ -722,14 +722,14 @@
           10495.0,
           10498.0,
           10481.0,
-          10481.0,
-          4793
+          10486.0,
+          5334
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-16T12:16:44.647898+05:30"
+      "outcome_at": "2026-12-16T12:18:55.885101+05:30"
     }
   ]
 }
