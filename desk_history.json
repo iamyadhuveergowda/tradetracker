@@ -6221,5 +6221,37 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261217-123158-TATAMOTORS",
+    "signal_time": "2026-12-17T12:31:58+05:30",
+    "judged_at": "2026-12-17T12:32:19+05:30",
+    "age_min": 0.4,
+    "ticker": "TATAMOTORS",
+    "action": "SELL",
+    "entry": 253.2,
+    "stop": 254.69,
+    "target": 249.46,
+    "qty": 152,
+    "verdict": "SKIP",
+    "confidence": null,
+    "filter": "SELL_FILTER_REGIME",
+    "raw_verdict": null,
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.12,
+    "setup_hash": "bfeeb752743bdda08efa6c5524c636c08ee8dc93",
+    "trigger": "",
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "",
+      "sentiment": "",
+      "macro": "",
+      "risk": "SELL filtered: NIFTY 50 day -0.12% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
+    },
+    "rationale": "SELL filtered: NIFTY 50 day -0.12% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
