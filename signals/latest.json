@@ -1,20 +1,20 @@
 {
-  "signal_id": "20261217-135536-SBIN",
-  "generated_at": "2026-12-17T13:55:36.008676+05:30",
-  "nifty_ltp": 25622.75,
+  "signal_id": "20261217-135744-SBIN",
+  "generated_at": "2026-12-17T13:57:44.889354+05:30",
+  "nifty_ltp": 25616.45,
   "candidates": [
     {
       "ticker": "SBIN",
       "signal": "BUY",
-      "ltp": 1089.1,
-      "stop": 1083.4,
-      "target": 1103.34,
+      "ltp": 1088.8,
+      "stop": 1083.1,
+      "target": 1103.04,
       "qty": 35,
       "indicators": {
         "rsi": 52.15,
         "atr": 3.7979,
         "atr_5m": 2.052,
-        "vwap": 1085.56,
+        "vwap": 1085.61,
         "vol_ratio": 2.23
       },
       "scout_reason": "NIFTY NEUTRAL, sector BANK BULLISH",
@@ -174,29 +174,29 @@
         [
           "13:55",
           1089.2,
-          1089.7,
-          1088.8,
-          1089.5,
-          5847
+          1089.9,
+          1088.4,
+          1088.6,
+          113973
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-17T13:55:42.927843+05:30"
+      "outcome_at": "2026-12-17T13:57:49.458929+05:30"
     },
     {
       "ticker": "SHRIRAMFIN",
       "signal": "SELL",
-      "ltp": 872.1,
-      "stop": 877.69,
-      "target": 858.13,
+      "ltp": 871.8,
+      "stop": 877.39,
+      "target": 857.83,
       "qty": 44,
       "indicators": {
         "rsi": 44.9,
         "atr": 3.725,
         "atr_5m": 1.7163,
-        "vwap": 872.91,
+        "vwap": 872.9,
         "vol_ratio": 1.55
       },
       "scout_reason": "NIFTY NEUTRAL, sector FINANCIAL SERVICES NEUTRAL",
@@ -357,15 +357,15 @@
           "13:55",
           872.2,
           872.3,
-          871.85,
-          871.85,
-          3730
+          871.35,
+          871.55,
+          20849
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-17T13:55:42.927862+05:30"
+      "outcome_at": "2026-12-17T13:57:49.458948+05:30"
     }
   ]
 }
