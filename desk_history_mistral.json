@@ -13552,5 +13552,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261217-112158-ADANIENT",
+    "signal_time": "2026-12-17T11:21:58+05:30",
+    "judged_at": "2026-12-17T11:22:18+05:30",
+    "age_min": 0.3,
+    "ticker": "ADANIENT",
+    "action": "SELL",
+    "entry": 2406.0,
+    "stop": 2423.24,
+    "target": 2362.9,
+    "qty": 16,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "80e3fb9b9e8c728ab433b715f8c6f7ef1b14b478",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.34,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 42.86 suggests neither overbought nor oversold conditions. The last 5-minute candle (11:20) shows a bullish close at 2407.6 after a range of 2400.0-2407.6, but the prior 11:15 candle closed sharply lower at 2400.9, indicating weak follow-through. The stop at 2423.24 is 1.5 ATR (~11.49) away, which is tight for a SELL setup in a bearish NIFTY context. The target of 2362.9 is 3.75 ATR away, a reasonable reward:risk of 2.5, but the candle structure lacks conviction for a short entry at this late stage (249 minutes to close).",
+      "sentiment": "No headline information available. Volume behavior shows a spike at 10:35 (58,530) and 11:15 (43,961), but the recent candles (11:10-11:20) exhibit low volume follow-through (15,720-41,666), suggesting lack of conviction in the downside. Sector-wide prints are not visible in the data, but the diversified neutral stance from the scout aligns with the broader index tape.",
+      "macro": "NIFTY is bearish, but the time of day (11:21 IST, 249 minutes to close) is late for a short entry. Late-session entries require exceptional structure, which is absent here. The index is not showing a clear downside momentum at this juncture, and the stock's action lacks alignment with the broader tape's direction.",
+      "risk": "Reward:risk is favorable at 2.5, but the stop is tight (1.5 ATR) and the target (2362.9) may not be reachable in the remaining 249 minutes given the current lack of momentum. No results risk is present. Feasibility is not flagged as INFEASIBLE or TIGHT, but the late-session timing and weak candle structure make this a high-risk setup."
+    },
+    "rationale": "ADANIENT's SELL setup lacks conviction due to weak candle structure, late-session timing, and absence of strong downside momentum in the broader NIFTY tape. The reward:risk is mathematically favorable, but the execution risk outweighs the potential. SKIP unless a break below 2400.0 with increased volume and follow-through occurs, which would justify a reassessment.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
