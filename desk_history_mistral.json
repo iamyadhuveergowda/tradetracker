@@ -13890,5 +13890,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261217-133052-ICICIBANK",
+    "signal_time": "2026-12-17T13:30:52+05:30",
+    "judged_at": "2026-12-17T13:31:14+05:30",
+    "age_min": 0.4,
+    "ticker": "ICICIBANK",
+    "action": "BUY",
+    "entry": 1651.2,
+    "stop": 1644.6,
+    "target": 1667.71,
+    "qty": 23,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break above 1654.4 with follow-through volume > 2x avg. 13:00-13:30",
+    "setup_hash": "6e23b2d11c9346514098284a0628b06774b757d2",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.2,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 50.8 is neutral; ATR buffer (4.35) suggests tight stop (1.52 ATR) but target (3.79 ATR) is reachable in 120 mins if momentum holds. Last 5m candle (13:30) is a doji with no follow-through, indicating indecision. Sector BANK is bullish, but ICICIBANK lacks a clean breakout structure—current entry (1651.2) is below the 13:25 high (1652.5) and 13:30 close (1651.1), signaling weak follow-through. Volume spike at 13:20 (374K) was a dead-cat bounce with no upward momentum.",
+      "sentiment": "No headline information available. Volume behavior shows sector-wide caution: BANK prints are mixed, with ICICIBANK underperforming peers (e.g., HDFCBANK held 1650+ better). Tape suggests profit-taking or hesitation ahead of close.",
+      "macro": "NIFTY neutral aligns with late-session risk-off mode (120 mins left). Bank stocks typically underperform in final hour unless NIFTY breaks key levels (e.g., 25650). ICICIBANK’s action is misaligned with index tape and time-of-day dynamics.",
+      "risk": "Reward:risk (2.5) is mathematically attractive, but stop distance (1.52 ATR) is too tight for late-session entry. Target (1667.71) is feasible in 120 mins only if NIFTY rallies sharply (unlikely given neutral bias), but ICICIBANK’s relative weakness makes this a low-probability scenario. No results risk, but sector volatility could trigger stop prematurely."
+    },
+    "rationale": "ICICIBANK lacks a clean breakout structure for a late-session BUY. The doji at 13:30, weak follow-through volume, and misalignment with NIFTY’s neutral tape make this a high-risk chase. Requires a break above 1654.4 with sustained volume to reconsider, but even then, time-to-close (120 mins) is insufficient for a reliable trade given current momentum.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
