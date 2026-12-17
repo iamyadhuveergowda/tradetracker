@@ -1,20 +1,20 @@
 {
-  "signal_id": "20261217-135046-APOLLOHOSP",
-  "generated_at": "2026-12-17T13:50:46.775646+05:30",
-  "nifty_ltp": 25613.5,
+  "signal_id": "20261217-135249-APOLLOHOSP",
+  "generated_at": "2026-12-17T13:52:49.734442+05:30",
+  "nifty_ltp": 25613.1,
   "candidates": [
     {
       "ticker": "APOLLOHOSP",
       "signal": "BUY",
-      "ltp": 9630.0,
-      "stop": 9587.89,
-      "target": 9735.27,
+      "ltp": 9624.5,
+      "stop": 9582.39,
+      "target": 9729.77,
       "qty": 4,
       "indicators": {
         "rsi": 53.66,
         "atr": 28.0713,
         "atr_5m": 13.6159,
-        "vwap": 9590.08,
+        "vwap": 9590.13,
         "vol_ratio": 2.62
       },
       "scout_reason": "NIFTY NEUTRAL, sector HEALTHCARE NEUTRAL",
@@ -175,15 +175,15 @@
           "13:50",
           9627.5,
           9630.0,
-          9625.5,
-          9627.5,
-          139
+          9622.0,
+          9624.5,
+          458
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-17T13:50:50.364701+05:30"
+      "outcome_at": "2026-12-17T13:52:50.690173+05:30"
     }
   ]
 }
