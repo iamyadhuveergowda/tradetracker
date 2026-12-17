@@ -1,23 +1,23 @@
 {
-  "signal_id": "20261217-135744-SBIN",
-  "generated_at": "2026-12-17T13:57:44.889354+05:30",
-  "nifty_ltp": 25616.45,
+  "signal_id": "20261217-135957-SBIN",
+  "generated_at": "2026-12-17T13:59:57.183945+05:30",
+  "nifty_ltp": 25600.65,
   "candidates": [
     {
       "ticker": "SBIN",
       "signal": "BUY",
-      "ltp": 1088.8,
-      "stop": 1083.1,
-      "target": 1103.04,
-      "qty": 35,
+      "ltp": 1088.7,
+      "stop": 1083.04,
+      "target": 1102.86,
+      "qty": 17,
       "indicators": {
         "rsi": 52.15,
-        "atr": 3.7979,
+        "atr": 3.7766,
         "atr_5m": 2.052,
-        "vwap": 1085.61,
+        "vwap": 1085.63,
         "vol_ratio": 2.23
       },
-      "scout_reason": "NIFTY NEUTRAL, sector BANK BULLISH",
+      "scout_reason": "NIFTY 50 -0.26% trending; BUY size cut 50%",
       "candles_5m": [
         [
           "12:20",
@@ -175,31 +175,31 @@
           "13:55",
           1089.2,
           1089.9,
-          1088.4,
-          1088.6,
-          113973
+          1088.3,
+          1088.7,
+          153030
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-17T13:57:49.458929+05:30"
+      "outcome_at": "2026-12-17T14:00:07.109426+05:30"
     },
     {
       "ticker": "SHRIRAMFIN",
       "signal": "SELL",
-      "ltp": 871.8,
-      "stop": 877.39,
-      "target": 857.83,
+      "ltp": 871.4,
+      "stop": 876.82,
+      "target": 857.84,
       "qty": 44,
       "indicators": {
         "rsi": 44.9,
-        "atr": 3.725,
+        "atr": 3.6161,
         "atr_5m": 1.7163,
         "vwap": 872.9,
         "vol_ratio": 1.55
       },
-      "scout_reason": "NIFTY NEUTRAL, sector FINANCIAL SERVICES NEUTRAL",
+      "scout_reason": "NIFTY BEARISH, sector FINANCIAL SERVICES NEUTRAL",
       "candles_5m": [
         [
           "12:20",
@@ -357,15 +357,15 @@
           "13:55",
           872.2,
           872.3,
-          871.35,
-          871.55,
-          20849
+          871.1,
+          871.65,
+          44648
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-17T13:57:49.458948+05:30"
+      "outcome_at": "2026-12-17T14:00:07.109446+05:30"
     }
   ]
 }
