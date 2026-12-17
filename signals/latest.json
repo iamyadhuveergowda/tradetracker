@@ -1,20 +1,20 @@
 {
-  "signal_id": "20261217-132118-COALINDIA",
-  "generated_at": "2026-12-17T13:21:18.275787+05:30",
-  "nifty_ltp": 25619.5,
+  "signal_id": "20261217-132325-COALINDIA",
+  "generated_at": "2026-12-17T13:23:25.777897+05:30",
+  "nifty_ltp": 25616.2,
   "candidates": [
     {
       "ticker": "COALINDIA",
       "signal": "BUY",
-      "ltp": 386.05,
-      "stop": 384.51,
-      "target": 389.91,
+      "ltp": 386.0,
+      "stop": 384.46,
+      "target": 389.86,
       "qty": 100,
       "indicators": {
         "rsi": 56.65,
         "atr": 0.9872,
         "atr_5m": 0.4687,
-        "vwap": 385.18,
+        "vwap": 385.19,
         "vol_ratio": 2.17
       },
       "scout_reason": "NIFTY NEUTRAL, sector ENERGY BULLISH",
@@ -176,14 +176,14 @@
           386.0,
           386.05,
           386.0,
-          386.05,
-          2448
+          386.0,
+          9241
         ]
       ],
       "stop_floor_bound": true,
       "outcome": "dropped_other",
-      "outcome_reason": "DISTRIBUTION: heaviest volume bar at 13:10 (vol 137660) printed against BUY direction, price hit high 386.05 (entry) then closed lower 385.95, showing supply into highs. ; INTO_WALL: entry 386.05 is w",
-      "outcome_at": "2026-12-17T13:21:24.079516+05:30"
+      "outcome_reason": "scout: omitted from LLM output",
+      "outcome_at": "2026-12-17T13:23:28.871843+05:30"
     }
   ]
 }
