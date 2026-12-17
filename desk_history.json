@@ -6533,5 +6533,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261217-141131-CIPLA",
+    "signal_time": "2026-12-17T14:11:31+05:30",
+    "judged_at": "2026-12-17T14:11:53+05:30",
+    "age_min": 0.4,
+    "ticker": "CIPLA",
+    "action": "BUY",
+    "entry": 1528.1,
+    "stop": 1521.45,
+    "target": 1544.73,
+    "qty": 25,
+    "verdict": "SKIP",
+    "confidence": 75,
+    "trigger": "Valid only on a break above 1532.00 with sustained volume",
+    "setup_hash": "e62490ac4b67c52e3c17504ee2b20ac69a386ba3",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.12,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "The tape shows choppy range-bound action between 1523.30 and 1531.80 over the last hour. While the 14:05 bar bounced from 1524.20 to 1527.60, the 14:10 bar closed at 1528.20 with volume drying up significantly to 2,806 shares. RSI sits neutral at 55.54 without clear breakout momentum.",
+      "sentiment": "Tape sentiment is mixed; a sharp sell-off occurred between 13:55 and 14:00, followed by an immediate bounce on 27,591 volume at 14:05 that failed to establish follow-through. No headline news is available from the feed.",
+      "macro": "NIFTY is neutral at 25633.55 and the pharma sector is indicated bullish, but late-session execution with 79 minutes left requires exceptional structural clarity, which is absent here.",
+      "risk": "Target of 1544.73 sits 3.75 ATR (16.63 points) away, which is an unrealistic distance to cover in just 79 minutes. Stop at 1521.45 is 1.5 ATR away and exposes the trade to a retest of the recent 1523.30 low. Results risk is empty."
+    },
+    "rationale": "SKIP. CIPLA requires an improbable 3.75 ATR push to 1544.73 with only 79 minutes remaining in the session, while the tape remains trapped under local resistance at 1531.80 with fading volume.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
