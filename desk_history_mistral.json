@@ -13612,5 +13612,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261217-112603-APOLLOHOSP",
+    "signal_time": "2026-12-17T11:26:03+05:30",
+    "judged_at": "2026-12-17T11:26:24+05:30",
+    "age_min": 0.3,
+    "ticker": "APOLLOHOSP",
+    "action": "BUY",
+    "entry": 9600.0,
+    "stop": 9548.86,
+    "target": 9727.86,
+    "qty": 2,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "6727fb3226725fbd1a45a177aa1cde1ae9bd1509",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.46,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI (59.76) is neutral, not extreme. Candle structure shows choppy action with no clear breakout: last 5m candle closed flat at 9600.0, failing to sustain momentum above 9600. ATR buffer (34.0952) suggests volatility, but the stop (9548.86) is 1.5 ATR away, which is tight for a late-session entry. No follow-through on prior break attempts (e.g., 9600.0 resistance).",
+      "sentiment": "No headline information available. Volume ratio (2.06) is elevated but not exceptional; tape shows no sector-wide follow-through or clear directional bias. Last 5m volume (331) is low, indicating lack of conviction.",
+      "macro": "NIFTY is down -0.44%, but late-session entries (244 minutes left) require exceptional structure. The trade direction (BUY) is against the index trend, increasing macro risk. No alignment with broader tape behavior.",
+      "risk": "Reward:risk (2.5) is mathematically attractive, but target (9727.86) is 3.75 ATR away—feasibility is tight given time left (244 minutes). Stop is 1.5 ATR away, offering minimal room for error. No results risk, but late-session entries in a weakening index are inherently risky."
+    },
+    "rationale": "SKIP due to lack of clear momentum, weak follow-through, and misalignment with the broader index trend. Late-session entries require stronger structure, and the current setup is choppy with no directional conviction. Feasibility is tight (3.75 ATR target in 244 minutes), and the stop is too close for comfort in this environment.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
