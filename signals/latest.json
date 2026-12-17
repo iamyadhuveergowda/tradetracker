@@ -1,23 +1,23 @@
 {
-  "signal_id": "20261217-112603-APOLLOHOSP",
-  "generated_at": "2026-12-17T11:26:03.507918+05:30",
-  "nifty_ltp": 25553.0,
+  "signal_id": "20261217-112806-APOLLOHOSP",
+  "generated_at": "2026-12-17T11:28:06.050321+05:30",
+  "nifty_ltp": 25557.05,
   "candidates": [
     {
       "ticker": "APOLLOHOSP",
       "signal": "BUY",
-      "ltp": 9600.0,
-      "stop": 9548.86,
-      "target": 9727.86,
+      "ltp": 9601.5,
+      "stop": 9550.36,
+      "target": 9729.36,
       "qty": 2,
       "indicators": {
         "rsi": 59.76,
         "atr": 34.0952,
         "atr_5m": 20.9899,
-        "vwap": 9568.44,
+        "vwap": 9568.57,
         "vol_ratio": 2.06
       },
-      "scout_reason": "NIFTY 50 -0.44% trending; BUY size cut 50%",
+      "scout_reason": "NIFTY 50 -0.43% trending; BUY size cut 50%",
       "candles_5m": [
         [
           "09:50",
@@ -175,31 +175,31 @@
           "11:25",
           9602.0,
           9606.0,
-          9600.0,
-          9600.0,
-          331
+          9595.5,
+          9599.5,
+          875
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-17T11:26:04.767821+05:30"
+      "outcome_at": "2026-12-17T11:28:09.219008+05:30"
     },
     {
       "ticker": "CIPLA",
       "signal": "BUY",
-      "ltp": 1522.3,
-      "stop": 1514.26,
-      "target": 1542.41,
+      "ltp": 1523.0,
+      "stop": 1514.96,
+      "target": 1543.11,
       "qty": 12,
       "indicators": {
         "rsi": 62.72,
         "atr": 5.3628,
         "atr_5m": 3.2898,
-        "vwap": 1518.14,
+        "vwap": 1518.15,
         "vol_ratio": 2.52
       },
-      "scout_reason": "NIFTY 50 -0.44% trending; BUY size cut 50%",
+      "scout_reason": "NIFTY 50 -0.43% trending; BUY size cut 50%",
       "candles_5m": [
         [
           "09:50",
@@ -356,16 +356,16 @@
         [
           "11:25",
           1522.6,
-          1522.8,
+          1523.3,
           1521.8,
-          1522.6,
-          1585
+          1523.3,
+          2880
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-17T11:26:04.767842+05:30"
+      "outcome_at": "2026-12-17T11:28:09.219028+05:30"
     }
   ]
 }
