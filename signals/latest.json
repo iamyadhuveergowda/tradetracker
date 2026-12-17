@@ -1,7 +1,7 @@
 {
-  "signal_id": "20261217-115638-POWERGRID",
-  "generated_at": "2026-12-17T11:56:38.445807+05:30",
-  "nifty_ltp": 25617.35,
+  "signal_id": "20261217-115838-POWERGRID",
+  "generated_at": "2026-12-17T11:58:38.969427+05:30",
+  "nifty_ltp": 25622.15,
   "candidates": [
     {
       "ticker": "POWERGRID",
@@ -17,7 +17,7 @@
         "vwap": 265.22,
         "vol_ratio": 4.31
       },
-      "scout_reason": "NIFTY NEUTRAL, sector ENERGY NEUTRAL",
+      "scout_reason": "NIFTY NEUTRAL, sector ENERGY BULLISH",
       "candles_5m": [
         [
           "10:20",
@@ -175,15 +175,15 @@
           "11:55",
           266.15,
           266.2,
-          266.05,
+          266.0,
           266.1,
-          7056
+          13899
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-17T11:56:39.519432+05:30"
+      "outcome_at": "2026-12-17T11:58:40.521785+05:30"
     }
   ]
 }
