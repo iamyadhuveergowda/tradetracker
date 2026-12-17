@@ -1,20 +1,20 @@
 {
-  "signal_id": "20261217-141131-CIPLA",
-  "generated_at": "2026-12-17T14:11:31.554447+05:30",
-  "nifty_ltp": 25633.55,
+  "signal_id": "20261217-141334-CIPLA",
+  "generated_at": "2026-12-17T14:13:34.851821+05:30",
+  "nifty_ltp": 25645.25,
   "candidates": [
     {
       "ticker": "CIPLA",
       "signal": "BUY",
-      "ltp": 1528.1,
-      "stop": 1521.45,
-      "target": 1544.73,
+      "ltp": 1529.0,
+      "stop": 1522.35,
+      "target": 1545.63,
       "qty": 25,
       "indicators": {
         "rsi": 55.54,
         "atr": 4.4349,
         "atr_5m": 2.3868,
-        "vwap": 1521.92,
+        "vwap": 1521.97,
         "vol_ratio": 1.68
       },
       "scout_reason": "NIFTY NEUTRAL, sector PHARMA BULLISH",
@@ -174,16 +174,16 @@
         [
           "14:10",
           1528.0,
-          1528.8,
+          1529.9,
           1527.5,
-          1528.2,
-          2806
+          1529.9,
+          8400
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
-      "outcome_reason": "TIME_DECAY: target distance 16.63 exceeds 1.5*expected travel 12.95",
-      "outcome_at": "2026-12-17T14:11:36.166114+05:30"
+      "outcome_reason": "TIME_DECAY: target distance 16.63 exceeds 1.5*expected travel 12.51",
+      "outcome_at": "2026-12-17T14:13:39.835396+05:30"
     }
   ]
 }
