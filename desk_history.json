@@ -6409,5 +6409,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261217-135249-APOLLOHOSP",
+    "signal_time": "2026-12-17T13:52:49+05:30",
+    "judged_at": "2026-12-17T13:54:45+05:30",
+    "age_min": 1.9,
+    "ticker": "APOLLOHOSP",
+    "action": "BUY",
+    "entry": 9624.5,
+    "stop": 9582.39,
+    "target": 9729.77,
+    "qty": 4,
+    "verdict": "SKIP",
+    "confidence": 80,
+    "trigger": "Valid only on a confirmed breakout above 9650 with volume expansion",
+    "setup_hash": "643a70e08d118e0053a4cd61068c4d20024f7057",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.19,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "Candle structure shows a slow drift lower from 9649 at 13:00 to recent lows near 9614.5 at 13:40. While RSI sits neutral at 53.66, the 13:50 bar closed near its low at 9624.5 with no clear reversal candle or base formed to justify an immediate long.",
+      "sentiment": "No headline news feed is available. Tape reading shows a volume surge to 6,047 shares on the 13:45 green candle that immediately fizzled into a weak close at 9624.5 on 458 shares at 13:50, showing no sustained buying follow-through.",
+      "macro": "NIFTY at 25613.1 and the Healthcare sector are both tagged neutral. In the final 98 minutes of the session, initiating a long requires clear sector tailwinds or strong index momentum, neither of which is present.",
+      "risk": "Target of 9729.77 sits 105.27 points (3.75 ATR) away with only 98 minutes remaining. Expecting a 3.75 ATR move late in the session against the prevailing downward intraday drift is highly unfavorable, despite the theoretical 2.5 R:R and 1.5 ATR stop. Results risk is clear."
+    },
+    "rationale": "SKIP. APOLLOHOSP is drifting lower into the close with no bullish reversal confirmation, and demanding a 3.75 ATR expansion to target within 98 minutes in a neutral tape is an unrealistic expectation.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
