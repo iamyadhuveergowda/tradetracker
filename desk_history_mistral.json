@@ -13522,5 +13522,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261217-111953-DRREDDY",
+    "signal_time": "2026-12-17T11:19:53+05:30",
+    "judged_at": "2026-12-17T11:20:17+05:30",
+    "age_min": 0.4,
+    "ticker": "DRREDDY",
+    "action": "BUY",
+    "entry": 1381.3,
+    "stop": 1372.87,
+    "target": 1402.37,
+    "qty": 14,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "bb1577c65f7476b3e0537c707526fd201f9f6d41",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.36,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "Candle structure shows a late-morning consolidation with a breakout attempt at 11:15 (1381.9 high), but the follow-through is weak (close at 1381.0, not near the high). RSI (54.3) is neutral, and the ATR buffer (5.6196) suggests volatility is moderate. The entry at 1381.3 is near the recent high, indicating a potential chase rather than a clean setup. The 5-minute candle at 11:15 is a hammer with a long upper wick but a weak close, lacking conviction. No clear momentum or structure for a late-session entry with 251 minutes left.",
+      "sentiment": "No headline information available. Volume behavior shows a spike at 10:40 (57725) during the breakout attempt, but subsequent candles (11:00-11:15) exhibit low follow-through volume (avg. ~10k-45k), suggesting lack of conviction or fading interest. Sector-wide prints are not visible in the data, so sentiment cannot be extrapolated beyond the stock itself.",
+      "macro": "NIFTY is trending lower (-0.39% at signal time), and the trade direction (BUY) is counter to the broader index tape. Late-session entries require exceptional structure, which is absent here. The time remaining (251 minutes) is insufficient to justify a speculative long setup without a clear macro alignment or high-probability structure.",
+      "risk": "Stop distance (1.5 ATR) is reasonable, but the target (1402.37) is 3.75 ATR away, which is ambitious given the time left (251 minutes) and the lack of momentum. Reward:risk is 2.5, but the feasibility is TIGHT due to the target distance and time constraints. No results risk is present, but the lack of follow-through and weak candle structure increases the risk of a false breakout."
+    },
+    "rationale": "SKIP due to weak follow-through, lack of momentum, and counter-trend alignment with NIFTY. The candle structure at entry is speculative, and the time remaining (251 minutes) is insufficient to justify the target distance (3.75 ATR). No meaningful trigger exists in-session to override the skepticism.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
