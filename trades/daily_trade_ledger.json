@@ -3375,7 +3375,7 @@
     "ticker": "SBILIFE",
     "action": "BUY",
     "qty": 21,
-    "remaining_qty": 21,
+    "remaining_qty": 0,
     "requested_qty": 21,
     "locked_margin_per_share": 365.8,
     "partial_booked": false,
@@ -3386,36 +3386,52 @@
     "open": 1824.4,
     "high": 1828.6,
     "low": 1824.0,
-    "close": 1819.0,
+    "close": 1816.8,
     "time": "13:17:02",
-    "status": "OPEN ⏳",
-    "exit_price": null,
-    "net_pnl": 0.0,
+    "status": "LOSS 🔴",
+    "exit_price": 1814.38,
+    "net_pnl": -367.67,
     "rationale": "BULL: Entry 1829.1 sits just above VWAP (1821.55) and within 1.5*ATR (12.2), recent 5‑minute candles show strong upward moves with volume spikes (e.g., 84,807 at 11:50, 64,026 at 11:55) pushing price toward session high, target 1859.56 is within expected travel 30.62 (distance 30.46) and below 1.5×expected travel. BEAR: Target lies 20.1 points above the day high (1839.5), requiring a new high in ~113 min; momentum wanes after 12:30 and RSI is only 53, so upside may be limited. VERDICT: APPROVED",
     "events": [
       {
         "time": "2026-12-17T13:17:02+05:30",
         "type": "ENTRY",
         "text": "PAPER BUY 21 @ ₹1829.00"
+      },
+      {
+        "time": "2026-12-17T14:03:40+05:30",
+        "type": "EXIT",
+        "text": "Stop hit: 21 @ ₹1814.38, net ₹-367.67"
       }
     ],
     "mode": "PAPER",
-    "last_price": 1819.0,
+    "last_price": 1814.38,
     "atr": 8.1218,
     "target_booked": false,
     "breakeven_set": false,
     "mfe_r": 0.345,
-    "mae_r": -0.895,
+    "mae_r": -1.002,
     "size_tag": "standard",
     "size_reason": "standard",
     "vol_ratio": 2.15,
     "stop_atr_mult": 1.5,
     "rvol": 2.33,
     "rule_version": "v14",
-    "entry_brokerage_remaining": 20.0,
-    "charges": {},
-    "pnl_by_date": {},
+    "entry_brokerage_remaining": 0.0,
+    "charges": {
+      "brokerage": 40.0,
+      "exchange": 2.27,
+      "sebi": 0.08,
+      "stt": 9.53,
+      "stamp": 1.15,
+      "gst": 7.62,
+      "total": 60.65
+    },
+    "pnl_by_date": {
+      "2026-12-17": -367.67
+    },
     "orders": {},
-    "breakeven_price": 1833.13
+    "breakeven_price": 1833.13,
+    "exit_time": "2026-12-17T14:03:40+05:30"
   }
 ]
