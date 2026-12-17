@@ -13492,5 +13492,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261217-111546-LT",
+    "signal_time": "2026-12-17T11:15:46+05:30",
+    "judged_at": "2026-12-17T11:16:17+05:30",
+    "age_min": 0.5,
+    "ticker": "LT",
+    "action": "SELL",
+    "entry": 4257.0,
+    "stop": 4279.95,
+    "target": 4199.62,
+    "qty": 9,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "8f51f9e0271a084efcc1223116f38be1c963e3b3",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.42,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI (45.39) is neutral, but the stock is trading in a tight range (4248.2–4269.4) with no clear breakout or breakdown. The last 5-minute candle (11:10) closed near its high (4260.9), but the volume (10,127) is low compared to earlier spikes (e.g., 10:35 volume: 34,391). The ATR buffer (15.30) suggests a stop at 4279.95 is too far for a short entry at 4257.0, and the target (4199.62) is 3.75 ATR away—unlikely to be reached in 255 minutes without a catalyst. Candle structure lacks conviction for a short.",
+      "sentiment": "No headline information available. Volume behavior shows prior spikes (e.g., 10:35, 10:40) were not followed through, suggesting weak sector-wide momentum. The infrastructure sector remains neutral per the scout note, but tape activity does not support a short thesis.",
+      "macro": "NIFTY is bearish, but the time of day (255 minutes to close) is late for a short entry without a clear trigger. Late-session shorts require exceptional structure or a break of key levels, neither of which is present here.",
+      "risk": "Results risk is empty, but the reward:risk (2.5) is misleading due to the target's distance (3.75 ATR) and time constraints. Stop distance (1.5 ATR) is too tight for a short in this range. Feasibility is TIGHT due to target distance and time left."
+    },
+    "rationale": "SKIP LT short due to lack of clear technical breakdown, weak volume follow-through, and insufficient time-to-target in a late-session environment. The setup is speculative without a catalyst, and the risk:reward is skewed by ATR-based distances.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
