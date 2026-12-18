@@ -14384,5 +14384,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261218-125019-GRASIM",
+    "signal_time": "2026-12-18T12:50:19+05:30",
+    "judged_at": "2026-12-18T12:50:55+05:30",
+    "age_min": 0.6,
+    "ticker": "GRASIM",
+    "action": "BUY",
+    "entry": 3152.8,
+    "stop": 3128.96,
+    "target": 3212.39,
+    "qty": 12,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "187563643160c2478f9d3416b58261522f1d62b1",
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.28,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 64.61 suggests moderate overbought conditions, but the recent candle (12:50) is a doji (open=close=3151.3), indicating indecision. The 12:25-12:45 range (3136-3159.5) shows a failed breakout attempt with volume spike (17094) at 12:25, followed by a lack of follow-through. ATR buffer (15.89) is tight for a late-session entry, and the stop (3128.96) is only 1.5 ATR away, leaving little room for error. The target (3212.39) is 3.75 ATR away, but the time-to-close (160 minutes) is insufficient for such a move given the current structure.",
+      "sentiment": "No headline information available. Volume behavior shows a spike at 12:25 (17094) but no sustained follow-through; the 12:50 candle volume (43) is negligible, indicating weak participation. Sector-wide prints (CEMENT NEUTRAL) do not support a directional bias.",
+      "macro": "NIFTY is bullish, but GRASIM’s action is detached from the index tape. Late-session entries require exceptional structure, which is absent here. The stock is trading in a narrow range (3126.3-3159.5) with no clear momentum alignment to the broader market.",
+      "risk": "Reward:risk is 2.5, but the stop is too close (1.5 ATR), and the target is unlikely to be reached in 160 minutes given the current lack of momentum. No results risk, but the technical setup is weak for a late-session trade. Feasibility is TIGHT due to time constraints and lack of follow-through."
+    },
+    "rationale": "GRASIM lacks a clean setup for a late-session BUY. The doji candle at 12:50, weak volume, and failed breakout attempt make this a high-risk, low-probability trade. The target is unreachable in the remaining time (160 minutes) without a structural shift, and the stop is too tight. SKIP.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
