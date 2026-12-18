@@ -51,3 +51,5 @@ pick_date,market,ticker,yf_symbol,ref_price,stop,target,watch_level,score,reason
 2026-12-16,NIFTY,SUNPHARMA,SUNPHARMA.NS,2084.3,2014.28,2259.34,2047.9,6,above 50d MA; 20d return +9.4%; volume 1.2x avg; near 20d high; ATR 2.2% alive,46.68,70.6,0.0938,0.022,PENDING,,,1
 2026-12-17,NIFTY,LT,LT.NS,4290.0,4189.58,4541.06,4357.9,7,above 50d MA; 20d return +3.2%; RSI 67 strong; volume 1.2x avg; near 20d high; ATR 1.5% alive,66.95,67.4,0.0324,0.0155,PENDING,,,1
 2026-12-17,NIFTY,SUNPHARMA,SUNPHARMA.NS,2075.0,2005.22,2249.46,2084.3,6,above 50d MA; 20d return +11.5%; volume 1.2x avg; near 20d high; ATR 2.2% alive,46.52,73.8,0.1146,0.0224,PENDING,,,1
+2026-12-18,NIFTY,SUNPHARMA,SUNPHARMA.NS,2075.0,2005.22,2249.46,2095.2,6,above 50d MA; 20d return +10.9%; volume 1.2x avg; near 20d high; ATR 2.2% alive,46.52,71.9,0.1087,0.0224,,,,0
+2026-12-18,NIFTY,HDFCBANK,HDFCBANK.NS,877.5,853.18,938.3,886.3,6,above 50d MA; 20d return +8.6%; RSI 67 strong; near 20d high; ATR 1.8% alive,16.21,67.0,0.0858,0.0185,,,,0
