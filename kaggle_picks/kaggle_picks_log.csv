@@ -41,8 +41,8 @@ pick_date,market,ticker,yf_symbol,ref_price,stop,target,watch_level,score,reason
 2026-12-09,NIFTY,TECHM,TECHM.NS,962.25,912.74,1086.03,964.0,7,above 50d MA; 20d return +4.7%; RSI 63 strong; volume 1.2x avg; near 20d high; ATR 3.3% alive,33.01,63.2,0.0469,0.0335,CLOSE,2026-12-16,-0.34841446172490415,1
 2026-12-10,NIFTY,TCS,TCS.NS,2670.1,2535.2,3007.36,2743.0,7,above 50d MA; 20d return +8.8%; RSI 66 strong; volume 1.2x avg; near 20d high; ATR 3.3% alive,89.94,65.8,0.0879,0.033,LOSS,2026-12-17,-1.0,1
 2026-12-10,NIFTY,TECHM,TECHM.NS,947.8,898.91,1070.02,972.8,7,above 50d MA; 20d return +6.6%; RSI 64 strong; volume 1.2x avg; near 20d high; ATR 3.4% alive,32.59,63.9,0.0662,0.0343,CLOSE,2026-12-17,-0.33340151360196274,1
-2026-12-11,NIFTY,APOLLOHOSP,APOLLOHOSP.NS,9360.0,9112.98,9977.54,9415.0,6,above 50d MA; 20d return +9.5%; RSI 67 strong; near 20d high; ATR 2.1% alive,164.68,67.4,0.0948,0.0206,PENDING,,,1
-2026-12-11,NIFTY,TECHM,TECHM.NS,955.5,908.57,1072.83,972.8,7,above 50d MA; 20d return +6.6%; RSI 64 strong; volume 1.2x avg; near 20d high; ATR 3.4% alive,31.29,63.9,0.0662,0.0343,PENDING,,,1
+2026-12-11,NIFTY,APOLLOHOSP,APOLLOHOSP.NS,9360.0,9112.98,9977.54,9415.0,6,above 50d MA; 20d return +9.5%; RSI 67 strong; near 20d high; ATR 2.1% alive,164.68,67.4,0.0948,0.0206,CLOSE,2026-12-18,1.0849323941381246,1
+2026-12-11,NIFTY,TECHM,TECHM.NS,955.5,908.57,1072.83,972.8,7,above 50d MA; 20d return +6.6%; RSI 64 strong; volume 1.2x avg; near 20d high; ATR 3.4% alive,31.29,63.9,0.0662,0.0343,CLOSE,2026-12-18,0.1129338971440178,1
 2026-12-14,NIFTY,APOLLOHOSP,APOLLOHOSP.NS,9440.0,9195.39,10051.52,9432.0,6,above 50d MA; 20d return +9.9%; RSI 65 strong; near 20d high; ATR 1.8% alive,163.07,65.4,0.0992,0.0176,PENDING,,,1
 2026-12-14,NIFTY,EICHERMOT,EICHERMOT.NS,8328.0,8073.48,8964.29,8400.0,6,above 50d MA; 20d return +10.0%; RSI 66 strong; near 20d high; ATR 2.1% alive,169.68,66.5,0.0996,0.0205,PENDING,,,1
 2026-12-15,NIFTY,APOLLOHOSP,APOLLOHOSP.NS,9576.5,9328.46,10196.59,9432.0,6,above 50d MA; 20d return +9.9%; RSI 65 strong; near 20d high; ATR 1.8% alive,165.36,65.4,0.0992,0.0176,PENDING,,,1
@@ -51,5 +51,5 @@ pick_date,market,ticker,yf_symbol,ref_price,stop,target,watch_level,score,reason
 2026-12-16,NIFTY,SUNPHARMA,SUNPHARMA.NS,2084.3,2014.28,2259.34,2047.9,6,above 50d MA; 20d return +9.4%; volume 1.2x avg; near 20d high; ATR 2.2% alive,46.68,70.6,0.0938,0.022,PENDING,,,1
 2026-12-17,NIFTY,LT,LT.NS,4290.0,4189.58,4541.06,4357.9,7,above 50d MA; 20d return +3.2%; RSI 67 strong; volume 1.2x avg; near 20d high; ATR 1.5% alive,66.95,67.4,0.0324,0.0155,PENDING,,,1
 2026-12-17,NIFTY,SUNPHARMA,SUNPHARMA.NS,2075.0,2005.22,2249.46,2084.3,6,above 50d MA; 20d return +11.5%; volume 1.2x avg; near 20d high; ATR 2.2% alive,46.52,73.8,0.1146,0.0224,PENDING,,,1
-2026-12-18,NIFTY,SUNPHARMA,SUNPHARMA.NS,2075.0,2005.22,2249.46,2095.2,6,above 50d MA; 20d return +10.9%; volume 1.2x avg; near 20d high; ATR 2.2% alive,46.52,71.9,0.1087,0.0224,,,,0
-2026-12-18,NIFTY,HDFCBANK,HDFCBANK.NS,877.5,853.18,938.3,886.3,6,above 50d MA; 20d return +8.6%; RSI 67 strong; near 20d high; ATR 1.8% alive,16.21,67.0,0.0858,0.0185,,,,0
+2026-12-18,NIFTY,HDFCBANK,HDFCBANK.NS,876.45,852.25,936.95,886.3,6,above 50d MA; 20d return +8.6%; RSI 67 strong; near 20d high; ATR 1.8% alive,16.13,67.0,0.0858,0.0185,PENDING,,,1
+2026-12-18,NIFTY,SUNPHARMA,SUNPHARMA.NS,2170.8,2097.93,2352.97,2095.2,6,above 50d MA; 20d return +10.9%; volume 1.2x avg; near 20d high; ATR 2.2% alive,48.58,71.9,0.1087,0.0224,PENDING,,,1
