@@ -6592,9 +6592,9 @@
       "risk": "SELL filtered: NIFTY 50 day +0.22% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day +0.22% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-18T21:46:29+05:30"
   },
   {
     "signal_id": "20261218-110520-DRREDDY",
@@ -6624,9 +6624,9 @@
       "risk": "SELL filtered: NIFTY 50 day +0.37% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day +0.37% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-18T21:46:29+05:30"
   },
   {
     "signal_id": "20261218-112741-APOLLOHOSP",
@@ -6654,9 +6654,9 @@
       "risk": "Target of 9772.75 requires an extensive 3.75 ATR (128.25 pts) expansion in 243 minutes, which is demanding for a neutral sector stock. Stop at 9593.2 is adequate at 1.5 ATR (51.3 pts), giving a 2.5 reward-to-risk ratio. No results risk is reported."
     },
     "rationale": "SKIP. Despite a bullish index and a volume surge on the 11:20 candle, the 11:25 candle rejected 9657.0 and closed at 9644.0 without follow-through. Target distance of 3.75 ATR is overly ambitious for a neutral sector name without a confirmed structural breakout above 9657.0.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 1.46,
+    "outcome_at": "2026-12-18T21:46:29+05:30"
   },
   {
     "signal_id": "20261218-113236-DIVISLAB",
@@ -6684,9 +6684,9 @@
       "risk": "Stop is 1.5 ATR (12712.78) and target requires a 3.75 ATR expansion (12934.05) for a 2.5 R:R. Demanding nearly 4 ATRs after an aggressive rejection bar makes the upside target difficult to realize. No earnings results risk noted."
     },
     "rationale": "Despite supportive sector context, DIVISLAB printed a massive distribution wick at 12807.0 on 11,514 volume at 11:30, closing at 12768.0. Demanding 3.75 ATR through overhead supply warrants a SKIP until 12808 is reclaimed.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-18T21:46:29+05:30"
   },
   {
     "signal_id": "20261218-115544-TATAMOTORS",
@@ -6746,9 +6746,9 @@
       "risk": "Stop is set at 319.03 (1.50 ATR distance), but target at 323.82 requires a 3.76 ATR expansion (3.42 points on an ATR of 0.9107). Achieving a nearly 4 ATR move within 192 minutes on a low-beta utility name while price is drifting down presents poor execution probability. Results risk is clear."
     },
     "rationale": "NTPC is drifting downward with lower highs across the last 45 minutes and heavy volume on down bars. Asking for a 3.76 ATR expansion to 323.82 in 192 minutes while fighting local downward tape momentum warrants a SKIP.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": -0.36,
+    "outcome_at": "2026-12-18T21:46:29+05:30"
   },
   {
     "signal_id": "20261218-123608-NTPC",
@@ -6778,9 +6778,9 @@
       "risk": "SELL filtered: NIFTY 50 day +0.31% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day +0.31% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-18T21:46:29+05:30"
   },
   {
     "signal_id": "20261218-124733-HINDUNILVR",
@@ -6810,9 +6810,9 @@
       "risk": "SELL filtered: NIFTY 50 day +0.31% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day +0.31% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-18T21:46:29+05:30"
   },
   {
     "signal_id": "20261218-125019-GRASIM",
@@ -6840,9 +6840,9 @@
       "risk": "Target distance of 3.75 ATR (59.59 points to 3212.39) against a 1.50 ATR stop (3128.96) offers a 2.5 R:R, but capturing nearly 4 ATRs in 160 minutes without established trend continuation is demanding. Results risk is clear (empty)."
     },
     "rationale": "While volume expanded substantially during the 12:20-12:25 leg, the 12:45 candle met selling pressure at 3159.5, leaving an upper wick. Reaching a 3.75 ATR target in the remaining 160 minutes requires clearing that high first. Default to skepticism and SKIP until 3160.00 is breached.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": -0.03,
+    "outcome_at": "2026-12-18T21:46:29+05:30"
   },
   {
     "signal_id": "20261218-133151-HINDUNILVR",
@@ -6872,9 +6872,9 @@
       "risk": "SELL filtered: NIFTY 50 day +0.28% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day +0.28% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": -0.25,
+    "outcome_at": "2026-12-18T21:46:29+05:30"
   },
   {
     "signal_id": "20261218-133151-HINDUNILVR",
@@ -6936,8 +6936,8 @@
       "risk": "SELL filtered: NIFTY 50 day +0.40% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day +0.40% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": -0.82,
+    "outcome_at": "2026-12-18T21:46:29+05:30"
   }
 ]
