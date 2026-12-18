@@ -14322,5 +14322,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261218-124257-HEROMOTOCO",
+    "signal_time": "2026-12-18T12:42:57+05:30",
+    "judged_at": "2026-12-18T12:43:39+05:30",
+    "age_min": 0.7,
+    "ticker": "HEROMOTOCO",
+    "action": "BUY",
+    "entry": 5305.0,
+    "stop": 5277.17,
+    "target": 5374.58,
+    "qty": 7,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "46fd89bb5b6196176d8974dbaa6af629239e3f4f",
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.28,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 64.72 indicates moderate bullish momentum but not overbought. The last 5-minute candle (12:40) closed flat at 5305.0, showing indecision. The 12:35 candle had a high volume spike (16359) but closed lower than its high, suggesting a potential rejection. ATR buffer (1.5x) is tight, and the stop (5277.17) is close to recent lows (5291.5 in 11:55 candle). Candle structure lacks clear follow-through momentum.",
+      "sentiment": "No headline information available. Volume behavior shows a spike at 12:35, but subsequent candles (12:40) lack follow-through, indicating weak conviction. Sector (AUTO) is neutral per scout, but tape does not reflect strong sector-wide momentum.",
+      "macro": "NIFTY is bullish, but late-session entries (168 minutes to close) require exceptional structure. The trade direction (BUY) aligns with the index tape, but the lack of momentum and weak candle structure make it risky in the remaining time.",
+      "risk": "Reward:risk is 2.5, but the target (5374.58) is 3.75 ATR away, which is aggressive given the time left (168 minutes). Stop distance (1.5 ATR) is tight, and the target may not be reachable before close. No results risk, but the trade lacks conviction due to weak tape and structure."
+    },
+    "rationale": "SKIP due to weak candle structure, lack of follow-through momentum, and tight stop placement. Late-session entry requires stronger confirmation, which is absent here. Feasibility is not explicitly marked as infeasible, but the trade lacks conviction given the time-to-close and tape behavior.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
