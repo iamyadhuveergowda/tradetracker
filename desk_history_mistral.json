@@ -14198,5 +14198,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261218-113722-KOTAKBANK",
+    "signal_time": "2026-12-18T11:37:22+05:30",
+    "judged_at": "2026-12-18T11:37:50+05:30",
+    "age_min": 0.5,
+    "ticker": "KOTAKBANK",
+    "action": "BUY",
+    "entry": 522.75,
+    "stop": 520.33,
+    "target": 528.8,
+    "qty": 73,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "0434f69b96408444a96423f5388d7c5fb676dff8",
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.33,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 60.57 suggests moderate bullish momentum but not overbought. The last 5-minute candle (11:35) closed near the low, forming a potential bearish engulfing pattern (522.85 open/close vs. 522.5 low). ATR buffer (1.612) is tight, and the stop (520.33) is only 1.5 ATR away, leaving minimal room for error. Volume spike at 11:30 (285k) failed to sustain follow-through, indicating weak conviction. No clear breakout structure in the last 12 candles.",
+      "sentiment": "No headline information available. Volume ratio (2.27) is elevated but lacks directional clarity. Sector-wide bank prints are not visible in the provided data, and the tape shows no strong follow-through on the NIFTY bullish signal.",
+      "macro": "Late-session entry (233 minutes to close) requires exceptional structure. The trade direction (BUY) aligns with the NIFTY bullish signal, but the lack of follow-through and weak candle structure make it misaligned with the time-of-day tape. Late-session entries in banks typically require a clear breakout or strong momentum confirmation, neither of which is present here.",
+      "risk": "Reward:risk is 2.5, which is mathematically favorable, but the target distance (3.75 ATR) is tight given the time remaining (233 minutes). Stop distance (1.5 ATR) is aggressive, and the target may not be reachable before close. No results risk, but the lack of follow-through and weak structure elevate execution risk. Feasibility is empty, but the tight target distance and late-session timing make this a high-risk setup."
+    },
+    "rationale": "KOTAKBANK lacks a clean technical setup for a late-session BUY, despite the NIFTY bullish signal. Weak candle structure, no follow-through, and tight target distance (3.75 ATR) in the remaining 233 minutes make this a high-risk, low-probability trade. Default to SKIP.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
