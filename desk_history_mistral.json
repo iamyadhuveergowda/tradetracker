@@ -14352,5 +14352,37 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261218-124733-HINDUNILVR",
+    "signal_time": "2026-12-18T12:47:33+05:30",
+    "judged_at": "2026-12-18T12:48:01+05:30",
+    "age_min": 0.5,
+    "ticker": "HINDUNILVR",
+    "action": "SELL",
+    "entry": 2152.5,
+    "stop": 2163.55,
+    "target": 2124.88,
+    "qty": 8,
+    "verdict": "SKIP",
+    "confidence": null,
+    "filter": "SELL_FILTER_REGIME",
+    "raw_verdict": null,
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.31,
+    "setup_hash": "85ac06e61d2c225f0977075a1447cb748e44adb7",
+    "trigger": "",
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "",
+      "sentiment": "",
+      "macro": "",
+      "risk": "SELL filtered: NIFTY 50 day +0.31% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
+    },
+    "rationale": "SELL filtered: NIFTY 50 day +0.31% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
