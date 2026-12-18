@@ -6813,5 +6813,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261218-125019-GRASIM",
+    "signal_time": "2026-12-18T12:50:19+05:30",
+    "judged_at": "2026-12-18T12:51:02+05:30",
+    "age_min": 0.7,
+    "ticker": "GRASIM",
+    "action": "BUY",
+    "entry": 3152.8,
+    "stop": 3128.96,
+    "target": 3212.39,
+    "qty": 12,
+    "verdict": "SKIP",
+    "confidence": 72,
+    "trigger": "Valid only on a confirmed 5m close above 3160.00",
+    "setup_hash": "187563643160c2478f9d3416b58261522f1d62b1",
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.28,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 64.61 shows upward momentum, but the 12:45 bar printed a distinct upper shadow reaching 3159.5 before retracing to 3152.3. Buying directly at 3152.8 risks chasing into intraday overhead resistance without clear breakout confirmation.",
+      "sentiment": "The tape showed strong accumulation between 12:20 and 12:25 with volume surging to 17,094, followed by elevated volume (7,501) at 12:45. However, no headline news feed is available, so sentiment must be judged strictly from this buying surge.",
+      "macro": "Direction aligns with the bullish NIFTY (spot 25731.5), though the Cement sector remains neutral. With 160 minutes left in the session, macro conditions are supportive but require decisive relative strength.",
+      "risk": "Target distance of 3.75 ATR (59.59 points to 3212.39) against a 1.50 ATR stop (3128.96) offers a 2.5 R:R, but capturing nearly 4 ATRs in 160 minutes without established trend continuation is demanding. Results risk is clear (empty)."
+    },
+    "rationale": "While volume expanded substantially during the 12:20-12:25 leg, the 12:45 candle met selling pressure at 3159.5, leaving an upper wick. Reaching a 3.75 ATR target in the remaining 160 minutes requires clearing that high first. Default to skepticism and SKIP until 3160.00 is breached.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
