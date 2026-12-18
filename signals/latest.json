@@ -1,14 +1,14 @@
 {
-  "signal_id": "20261218-121839-NTPC",
-  "generated_at": "2026-12-18T12:18:39.932384+05:30",
-  "nifty_ltp": 25732.2,
+  "signal_id": "20261218-122034-NTPC",
+  "generated_at": "2026-12-18T12:20:34.059442+05:30",
+  "nifty_ltp": 25727.6,
   "candidates": [
     {
       "ticker": "NTPC",
       "signal": "BUY",
-      "ltp": 320.4,
-      "stop": 319.03,
-      "target": 323.82,
+      "ltp": 320.35,
+      "stop": 318.98,
+      "target": 323.77,
       "qty": 120,
       "indicators": {
         "rsi": 55.25,
@@ -183,7 +183,7 @@
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-18T12:18:41.138338+05:30"
+      "outcome_at": "2026-12-18T12:20:35.197225+05:30"
     }
   ]
 }
