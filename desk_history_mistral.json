@@ -14690,5 +14690,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261221-123704-EICHERMOT",
+    "signal_time": "2026-12-21T12:37:04+05:30",
+    "judged_at": "2026-12-21T12:37:28+05:30",
+    "age_min": 0.4,
+    "ticker": "EICHERMOT",
+    "action": "SELL",
+    "entry": 8398.0,
+    "stop": 8435.67,
+    "target": 8303.84,
+    "qty": 2,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break below 8389.0 with volume > 2x avg (7773) and RSI < 30",
+    "setup_hash": "4d3ac7040fe624127ac9360b3bb9afd75b90599b",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.63,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI (37.77) is neutral, not oversold. Last 5m candle (12:35) is a doji with no follow-through; prior candle (12:30) shows indecision (high=8406.5, close=8398.0). Stop at 8435.67 is 1.5 ATR (~25.11) away, but target (8303.84) is 3.75 ATR away. ATR buffer suggests high volatility; no clear momentum or breakout structure. Feasibility is empty, but 173 minutes left is tight for a 3.75 ATR move (target distance).",
+      "sentiment": "No headline information available. Volume spike at 12:30 (18042) suggests late-session interest, but no clear sector-wide follow-through. Vol ratio (3.83) is elevated but not extreme.",
+      "macro": "NIFTY is down -0.63% at 25566.9, but late-session entries (173 mins left) require exceptional structure. SELL aligns with index tape, but lack of momentum and tight timeframe make this risky.",
+      "risk": "Reward:risk (2.5) is decent, but stop distance (1.5 ATR) is too close for a late-session trade. Target feasibility is tight (3.75 ATR in 173 mins = ~1.25 ATR/hr, aggressive). No results risk, but volatility may increase pre-close. Feasibility is empty, but time constraint is a de facto infeasibility."
+    },
+    "rationale": "SKIP: No clean momentum or breakout structure; RSI neutral, late-session timeframe too tight for target (3.75 ATR in 173 mins). Requires a break below 8389.0 with volume > 2x avg and RSI < 30 to consider, but even then, risk/reward is skewed by time constraints.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
