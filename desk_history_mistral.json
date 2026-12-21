@@ -14750,5 +14750,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261221-131922-DIVISLAB",
+    "signal_time": "2026-12-21T13:19:22+05:30",
+    "judged_at": "2026-12-21T13:19:45+05:30",
+    "age_min": 0.4,
+    "ticker": "DIVISLAB",
+    "action": "SELL",
+    "entry": 12629.0,
+    "stop": 12692.66,
+    "target": 12469.86,
+    "qty": 3,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "1479491d6b69e811fb432244cfab5474d2318190",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.53,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "Candle structure shows choppy, low-volume prints with no clear momentum. The last 5m candle (13:10) has a high spike to 12653 but closes near the low (12623), indicating rejection. RSI (46.13) is neutral, and the ATR buffer (42.4386) suggests volatility is moderate but not extreme. The setup lacks a clean break or follow-through for a SELL entry at 12629.0. The target (12469.86) is 3.75 ATR away, but the time-to-close (131 minutes) is insufficient for a structured move given the current lack of conviction in the tape.",
+      "sentiment": "No headline information available. Volume behavior is inconsistent: the 13:10 candle shows a spike in volume (3470) but fails to sustain momentum, suggesting weak follow-through. Sector-wide prints (PHARMA) are not visible in the data, but the NIFTY tape is bearish as per the scout reason, which aligns with the SELL thesis. However, the lack of a clear downside break makes sentiment unreliable for a trade.",
+      "macro": "The SELL action aligns with the bearish NIFTY tape and PHARMA sector bias, but the time of day (13:19, 131 minutes to close) is late for a short entry without exceptional structure. Late-session entries require stronger confirmation, which is absent here. The index is not showing a clear downside acceleration to justify a sector-specific short.",
+      "risk": "Reward:risk is 2.5, which is mathematically attractive, but the stop distance (1.5 ATR) is tight given the current volatility. The target (12469.86) is reachable in 131 minutes if the move materializes, but the lack of a clean setup increases the risk of a false break. No results risk is present, but the absence of a strong technical trigger makes this a high-risk proposition. Feasibility is not flagged as INFEASIBLE or TIGHT, but the trade lacks conviction."
+    },
+    "rationale": "SKIP DIVISLAB SELL due to lack of a clean technical setup, weak follow-through, and late-session timing despite alignment with the bearish NIFTY and PHARMA bias. The reward:risk ratio is mathematically favorable, but the absence of conviction in the tape makes this a speculative trade. No meaningful trigger exists in-session to justify the entry.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
