@@ -14930,5 +14930,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261221-133808-RELIANCE",
+    "signal_time": "2026-12-21T13:38:08+05:30",
+    "judged_at": "2026-12-21T13:38:34+05:30",
+    "age_min": 0.4,
+    "ticker": "BAJAJ-AUTO",
+    "action": "SELL",
+    "entry": 10309.0,
+    "stop": 10357.94,
+    "target": 10186.65,
+    "qty": 3,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break below 10300.0 with follow-through volume > 2x average (last 12 candles avg vol: ~2,300)",
+    "setup_hash": "bef596b0a283d468d16a7212ce826c5f6f21d7e6",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.59,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 36.36 suggests oversold but not extreme; ATR buffer (1.5x) is tight for a SELL entry. The last 12 candles show a choppy, indecisive structure with no clear breakout or breakdown. The 13:30 candle (10303-10311) failed to close below 10300, a critical level for a SELL setup. Volume spike at 13:00 (11,161) was a one-off and did not sustain momentum. No clean momentum or structure for a SELL; appears to be chasing.",
+      "sentiment": "No headline information available. Volume behavior shows sector-wide hesitation in AUTO; no follow-through on the 13:00 drop. Tape suggests caution rather than conviction.",
+      "macro": "NIFTY is bearish, but the time-to-close (112 minutes) is insufficient for a SELL to reach the target (10186.65) without exceptional structure. Late-session entries require stronger confirmation, which is missing here.",
+      "risk": "Reward:risk of 2.5 is mathematically appealing, but the target distance (3.75 ATR) is tight for the remaining time (112 minutes). Stop distance (1.5 ATR) is too close for a SELL in a choppy tape. No results risk, but the lack of follow-through volume and indecisive candles elevate execution risk."
+    },
+    "rationale": "SKIP due to lack of clean breakdown structure, insufficient follow-through volume, and tight time-to-target (3.75 ATR in 112 minutes). Valid only if a decisive break below 10300 with volume > 2x average occurs, but even then, the late-session timing is a hurdle.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
