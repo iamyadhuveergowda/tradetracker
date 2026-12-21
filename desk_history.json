@@ -6969,5 +6969,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261221-111243-COALINDIA",
+    "signal_time": "2026-12-21T11:12:43+05:30",
+    "judged_at": "2026-12-21T11:13:43+05:30",
+    "age_min": 1.0,
+    "ticker": "COALINDIA",
+    "action": "SELL",
+    "entry": 386.35,
+    "stop": 387.9,
+    "target": 382.49,
+    "qty": 99,
+    "verdict": "SKIP",
+    "confidence": 72,
+    "trigger": "Valid only on a break below 385.70",
+    "setup_hash": "0abdb7fa520d072687de9f25deeb87402031609f",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.44,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "The proposed short entry at 386.35 sits directly in the middle of a consolidation range after a bounce from the 10:40 low of 385.70 to 386.95. RSI is neutral-bearish at 42.73, but selling here front-runs the breakdown without confirmation below key swing support at 385.70.",
+      "sentiment": "No headline news information is available. Tape inspection shows buyers absorbed lower prints with elevated volume bars at 10:55 (65,282) and 11:05 (82,971) on green pushes, while volume completely dried up on the latest 11:10 pull (4,530), indicating lack of immediate aggressive selling pressure.",
+      "macro": "NIFTY at 25615.2 and the Energy sector are flagged bearish, providing directional macro tailwinds for shorting with 258 minutes remaining in the session.",
+      "risk": "Reward:risk is mathematically sound at 2.49 (stop at 387.90, target at 382.49). However, demanding a 4.13 ATR decline on a low-beta counter without an established breakdown structure presents substantial execution friction. Results risk is empty."
+    },
+    "rationale": "While sector and index trends align bearishly, the intraday tape shows clear volume absorption around 386.00-386.70 following the 385.70 low. Entering short at 386.35 risks getting chopped inside consolidation; pass until 385.70 decisively cracks.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
