@@ -1,23 +1,23 @@
 {
-  "signal_id": "20261221-142717-DRREDDY",
-  "generated_at": "2026-12-21T14:27:17.510288+05:30",
-  "nifty_ltp": 25546.15,
+  "signal_id": "20261221-143001-DRREDDY",
+  "generated_at": "2026-12-21T14:30:01.340246+05:30",
+  "nifty_ltp": 25539.25,
   "candidates": [
     {
       "ticker": "DRREDDY",
       "signal": "SELL",
-      "ltp": 1320.5,
-      "stop": 1326.6,
-      "target": 1305.24,
+      "ltp": 1320.6,
+      "stop": 1326.7,
+      "target": 1305.34,
       "qty": 14,
       "indicators": {
         "rsi": 44.12,
         "atr": 7.6299,
         "atr_5m": 3.56,
-        "vwap": 1332.76,
+        "vwap": 1332.73,
         "vol_ratio": 1.59
       },
-      "scout_reason": "NIFTY 50 -0.71% oversold for SELL; size cut 50%",
+      "scout_reason": "NIFTY 50 -0.74% oversold for SELL; size cut 50%",
       "candles_5m": [
         [
           "12:50",
@@ -176,14 +176,14 @@
           1320.3,
           1321.5,
           1320.0,
-          1320.1,
-          138174
+          1320.5,
+          158430
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-21T14:27:18.327984+05:30"
+      "outcome_at": "2026-12-21T14:30:02.083713+05:30"
     }
   ]
 }
