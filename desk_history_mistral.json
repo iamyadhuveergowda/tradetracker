@@ -15020,5 +15020,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261221-140035-M&M",
+    "signal_time": "2026-12-21T14:00:35+05:30",
+    "judged_at": "2026-12-21T14:01:03+05:30",
+    "age_min": 0.5,
+    "ticker": "ADANIPORTS",
+    "action": "SELL",
+    "entry": 1815.9,
+    "stop": 1825.36,
+    "target": 1792.25,
+    "qty": 10,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "f89528850ba73d76461f893fcc145d6843e941a4",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.62,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 38.54 suggests oversold conditions, but the candle structure at 14:00 (1815.0 close) is a doji with a long lower wick, indicating indecision rather than a clean breakdown. The last 5-minute candle (13:55-14:00) shows a sharp drop to 1814.0 but failed to close below 1815.0, lacking follow-through. ATR buffer (stop at 1825.36) is too wide for a late-session SELL entry, and the target (1792.25) is 3.75 ATR away—unlikely to be reached in 90 minutes without a strong catalyst. Volume spike at 13:45 (28640) was a late rally attempt, but it stalled. No clear momentum or structure for a SELL.",
+      "sentiment": "No headline information available. Volume behavior shows a late-session attempt to rally (13:45 spike), but the lack of follow-through on the downside (13:55-14:00) suggests weak selling pressure. Sector-wide prints are not visible in the data, but the NIFTY oversold condition (-0.63%) is not actionable without confirmation.",
+      "macro": "Late-session SELL entries require exceptional structure, especially with 90 minutes left. The NIFTY is oversold, but this stock lacks alignment with the broader index tape—it is not participating in the downside momentum. The SELL action is counterintuitive to the time-of-day dynamics (late-session choppiness).",
+      "risk": "Stop distance is 1.5 ATR (6.3056 * 1.5 = ~9.46), which is too wide for a SELL in this context. Target distance is 3.75 ATR (~23.72), making the reward:risk (2.5) theoretically attractive but unrealistic in the time remaining. No results risk, but the lack of follow-through and weak candle structure elevate risk. Feasibility is TIGHT due to target distance and time constraints."
+    },
+    "rationale": "ADANIPORTS lacks a clean SELL setup at 14:00 IST. The doji candle with indecision, weak follow-through, and late-session timing make this a high-risk SKIP. The target is unreachable in 90 minutes without a catalyst, and the stop is too wide for the current structure. No sentiment or macro alignment supports the trade.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
