@@ -14720,5 +14720,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261221-124655-JSWSTEEL",
+    "signal_time": "2026-12-21T12:46:55+05:30",
+    "judged_at": "2026-12-21T12:47:16+05:30",
+    "age_min": 0.3,
+    "ticker": "JSWSTEEL",
+    "action": "SELL",
+    "entry": 1305.7,
+    "stop": 1311.78,
+    "target": 1290.51,
+    "qty": 14,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break below 1304.10 with volume > 20k and RSI < 30",
+    "setup_hash": "b7238664aafd4a540ea63b118c3dd6ed594c13f2",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.64,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI (37.83) is neutral, not oversold. The last 5m candle (12:45) closed at 1305.80, forming a small bullish candle after a 12:40 spike in volume (15189) that failed to sustain momentum. The 12:40 candle's low (1304.10) is a key support level, but the lack of follow-through below it invalidates the setup. ATR buffer (4.05) suggests a stop at 1311.78 is too tight for a SELL; the stock is not showing clear exhaustion.",
+      "sentiment": "No headline information available. Volume spike at 12:40 (15189) suggests short-covering or profit-booking, but no sector-wide prints are visible in the tape. The NIFTY oversold condition (-0.65%) is not reflected in JSWSTEEL's relative weakness; it is holding above its 5m lows.",
+      "macro": "Late-session SELL entries require exceptional structure, especially with 164 minutes left. The NIFTY is not in a clear downtrend; it is trading near session highs (25561.95). JSWSTEEL's SELL action is counterintuitive to the broader index tape and time-of-day dynamics.",
+      "risk": "Reward:risk (2.5) is mathematically attractive, but the target (1290.51) is 3.75 ATR away, which is **FEASIBLE** but tight given the time remaining. Stop distance (1.5 ATR) is too close for a SELL in this context, risking a quick stop-out. No results risk, but the stock lacks a clear catalyst for a directional move."
+    },
+    "rationale": "JSWSTEEL fails to meet the criteria for a SELL due to lack of exhaustion, weak follow-through, and misalignment with the NIFTY's tape. The setup is speculative without a break below 1304.10 with volume confirmation and RSI < 30. Default to SKIP despite the reward:risk ratio, as the risk of a false break is high in the remaining session time.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
