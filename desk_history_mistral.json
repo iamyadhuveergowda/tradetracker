@@ -15050,5 +15050,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261221-141015-BAJFINANCE",
+    "signal_time": "2026-12-21T14:10:15+05:30",
+    "judged_at": "2026-12-21T14:11:02+05:30",
+    "age_min": 0.8,
+    "ticker": "BAJFINANCE",
+    "action": "BUY",
+    "entry": 1085.3,
+    "stop": 1080.18,
+    "target": 1098.11,
+    "qty": 17,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break above 1088.70 with follow-through volume > 200k",
+    "setup_hash": "e30be68d54a1d67b87c0a7e885b97591d0a95190",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.58,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 55.44 is neutral; ATR buffer (3.41) suggests tight stop (1.5 ATR = 1080.18). The 14:10 candle is a doji at entry (1085.3), lacking momentum. The 13:35 candle shows a spike high (1088.7) with volume (257k), but the 13:40-14:05 range collapse (1084.1-1085.3) signals indecision. No clear breakout structure; target (1098.11) is 3.75 ATR away, requiring a sharp move in 80 minutes.",
+      "sentiment": "No headline information available. Volume ratio (2.22) is elevated but skewed by the 13:30-13:35 spike. Sector-wide prints are not visible in the data; tape suggests caution rather than conviction.",
+      "macro": "NIFTY is -0.58% at 25578.4, trending lower. Late-session entries (80 minutes left) require exceptional structure, especially in a weakening index. BAJFINANCE’s action is counter-trend to the broader tape.",
+      "risk": "Stop distance (1.5 ATR) is tight; target (3.75 ATR) is feasible in time but requires a strong follow-through. Reward:risk (2.5) is attractive, but the lack of momentum and counter-trend bias elevate risk. No results risk, but the stock’s volatility profile (spike-high at 1088.7 followed by rejection) suggests caution."
+    },
+    "rationale": "BAJFINANCE’s BUY lacks a clean breakout structure in a weakening NIFTY tape. The doji at entry (1085.3) and prior rejection at 1088.70 (with volume) signal indecision. While the reward:risk (2.5) is mathematically appealing, the late-session timing (80 minutes left) and counter-trend bias to the index make this a high-risk setup. Requires a break above 1088.70 with follow-through volume > 200k to reconsider.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
