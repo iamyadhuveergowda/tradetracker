@@ -7089,5 +7089,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261221-122135-HDFCBANK",
+    "signal_time": "2026-12-21T12:21:35+05:30",
+    "judged_at": "2026-12-21T12:21:55+05:30",
+    "age_min": 0.3,
+    "ticker": "HDFCBANK",
+    "action": "SELL",
+    "entry": 871.9,
+    "stop": 875.39,
+    "target": 863.18,
+    "qty": 22,
+    "verdict": "SKIP",
+    "confidence": 78,
+    "trigger": "Valid only on a break below 871.00 with expanding volume",
+    "setup_hash": "81e313ee8184703e75bde24b40649f482ebd9001",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.63,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "Price is tightly coiling between 871.60 and 873.70 over the last 60 minutes. RSI sits neutral at 44.75 with no clear directional momentum. Entry at 871.90 is positioned mid-consolidation rather than on a confirmed breakdown below the session support of 871.00.",
+      "sentiment": "No headline news feed is available; sentiment is inferred purely from tape action. Volume surged to 511,107 shares at 12:15 but failed to press below 871.60, indicating passive buyers absorbing supply at the local floor rather than aggressive panic selling.",
+      "macro": "NIFTY is down -0.62% and tagged as oversold by scout signals. Entering a fresh short during the midday 12:21 lull into an oversold index tape invites sharp mean-reversion squeeze risk.",
+      "risk": "While stated reward-to-risk is 2.50 with a 1.61 ATR stop (875.39), the target of 863.18 requires a 4.03 ATR (8.72 pts) expansion in just 189 minutes remaining. Results risk is clear (empty), but asking for a >4 ATR downside move from a tight chop is highly improbable."
+    },
+    "rationale": "SKIP HDFCBANK short. With RSI at 44.75, price consolidating above 871.00, and NIFTY already oversold at -0.62%, demanding an 8.72-point (4.03 ATR) drop into 863.18 with 189 minutes left offers poor structural expectancy.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
