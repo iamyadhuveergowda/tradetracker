@@ -1,32 +1,24 @@
 {
-  "signal_id": "20261221-140236-M&M",
-  "generated_at": "2026-12-21T14:02:36.654275+05:30",
-  "nifty_ltp": 25562.35,
+  "signal_id": "20261221-140524-M&M",
+  "generated_at": "2026-12-21T14:05:24.522068+05:30",
+  "nifty_ltp": 25579.2,
   "candidates": [
     {
       "ticker": "M&M",
       "signal": "BUY",
-      "ltp": 3479.8,
-      "stop": 3465.53,
-      "target": 3515.48,
+      "ltp": 3481.8,
+      "stop": 3467.53,
+      "target": 3517.48,
       "qty": 5,
       "indicators": {
-        "rsi": 55.54,
+        "rsi": 57.17,
         "atr": 9.5149,
-        "atr_5m": 5.2205,
-        "vwap": 3473.96,
-        "vol_ratio": 5.6
+        "atr_5m": 5.1262,
+        "vwap": 3474.09,
+        "vol_ratio": 1.99
       },
-      "scout_reason": "NIFTY 50 -0.65% trending; BUY size cut 50%",
+      "scout_reason": "NIFTY 50 -0.58% trending; BUY size cut 50%",
       "candles_5m": [
-        [
-          "12:25",
-          3470.5,
-          3473.7,
-          3470.2,
-          3473.1,
-          3263
-        ],
         [
           "12:30",
           3473.6,
@@ -174,16 +166,24 @@
         [
           "14:00",
           3480.3,
-          3480.8,
+          3482.3,
           3478.4,
-          3479.9,
-          8264
+          3481.4,
+          18170
+        ],
+        [
+          "14:05",
+          3481.9,
+          3482.3,
+          3480.1,
+          3480.1,
+          534
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-21T14:02:37.799247+05:30"
+      "outcome_at": "2026-12-21T14:05:27.191608+05:30"
     }
   ]
 }
