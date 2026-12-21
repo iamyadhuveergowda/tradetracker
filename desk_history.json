@@ -7059,5 +7059,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261221-120039-HINDALCO",
+    "signal_time": "2026-12-21T12:00:39+05:30",
+    "judged_at": "2026-12-21T12:01:09+05:30",
+    "age_min": 0.5,
+    "ticker": "HINDALCO",
+    "action": "SELL",
+    "entry": 925.3,
+    "stop": 930.8,
+    "target": 911.55,
+    "qty": 41,
+    "verdict": "SKIP",
+    "confidence": 75,
+    "trigger": "Valid only on a break below 924.00",
+    "setup_hash": "4f5437e5cb9e4cc653c1a91ade620dc14379b8da",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.56,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI stands at 37.49 showing bearish momentum, but the price has flatlined between 924.05 and 925.80 over the past 30 minutes. The entry at 925.30 sits directly inside consolidation support rather than catching a fresh breakdown.",
+      "sentiment": "No headline news feed is available. Tape analysis reveals heavy volume of 113,426 shares on the 11:55 candle that failed to press lower (low 924.35, close 925.15), signaling passive absorption by buyers at the range lows.",
+      "macro": "The short direction aligns well with the bearish NIFTY tape and Metal sector weakness at 12:00 IST with 210 minutes remaining in the session.",
+      "risk": "Stop distance of 1.50 ATR (930.80) and target distance of 3.75 ATR (911.55) provide a nominal 2.50 R:R. However, demanding 13.75 points of downside from a stalling base within 210 minutes carries substantial intraday execution drag. Results risk is empty."
+    },
+    "rationale": "While sector and index macro align with a short bias, HINDALCO has stalled at the 924.05-925.20 shelf with high volume absorption at 11:55. Chasing a short at 925.30 offers poor location; skip unless 924.00 support breaks decisively.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
