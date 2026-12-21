@@ -3505,7 +3505,7 @@
     "ticker": "APOLLOHOSP",
     "action": "SELL",
     "qty": 2,
-    "remaining_qty": 2,
+    "remaining_qty": 0,
     "requested_qty": 2,
     "locked_margin_per_share": 1922.6,
     "partial_booked": false,
@@ -3516,21 +3516,26 @@
     "open": 9616.5,
     "high": 9618.5,
     "low": 9607.5,
-    "close": 9606.0,
+    "close": 9608.5,
     "time": "13:26:04",
-    "status": "OPEN ⏳",
-    "exit_price": null,
-    "net_pnl": 0.0,
+    "status": "LOSS 🔴",
+    "exit_price": 9613.3,
+    "net_pnl": -54.58,
     "rationale": "BULL: SELL at 9613 just below VWAP, price has been slipping with recent lows around 9600 and RSI near neutral, target 9495 near session low and within 0.5 ATR of recent swing low, offering ~2.5R. / BEAR: Target requires 117.4 points (~1.2%) in 104 min, slightly above expected travel 108.5 points and recent high volume at 13:20 suggests buying pressure; stop only 46 points above entry, risk of reversal. / VERDICT: APPROVE",
     "events": [
       {
         "time": "2026-12-21T13:26:04+05:30",
         "type": "ENTRY",
         "text": "PAPER SELL 2 @ ₹9613.00"
+      },
+      {
+        "time": "2026-12-21T15:10:04+05:30",
+        "type": "EXIT",
+        "text": "15:10 square-off: 2 @ ₹9613.30, net ₹-54.58"
       }
     ],
     "mode": "PAPER",
-    "last_price": 9606.0,
+    "last_price": 9613.3,
     "atr": 31.3075,
     "target_booked": false,
     "breakeven_set": false,
@@ -3542,10 +3547,21 @@
     "stop_atr_mult": 1.5,
     "rvol": 1.01,
     "rule_version": "v14",
-    "entry_brokerage_remaining": 20.0,
-    "charges": {},
-    "pnl_by_date": {},
+    "entry_brokerage_remaining": 0.0,
+    "charges": {
+      "brokerage": 40.0,
+      "exchange": 1.14,
+      "sebi": 0.04,
+      "stt": 4.81,
+      "stamp": 0.58,
+      "gst": 7.41,
+      "total": 53.98
+    },
+    "pnl_by_date": {
+      "2026-12-21": -54.58
+    },
     "orders": {},
-    "breakeven_price": 9574.22
+    "breakeven_price": 9574.22,
+    "exit_time": "2026-12-21T15:10:04+05:30"
   }
 ]
