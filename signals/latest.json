@@ -1,23 +1,23 @@
 {
-  "signal_id": "20261221-110629-SHRIRAMFIN",
-  "generated_at": "2026-12-21T11:06:29.340976+05:30",
-  "nifty_ltp": 25622.7,
+  "signal_id": "20261221-110832-SHRIRAMFIN",
+  "generated_at": "2026-12-21T11:08:32.172999+05:30",
+  "nifty_ltp": 25621.5,
   "candidates": [
     {
       "ticker": "SHRIRAMFIN",
       "signal": "BUY",
-      "ltp": 882.45,
-      "stop": 873.66,
-      "target": 904.43,
+      "ltp": 881.85,
+      "stop": 873.06,
+      "target": 903.83,
       "qty": 21,
       "indicators": {
         "rsi": 56.73,
         "atr": 5.8625,
         "atr_5m": 3.0023,
-        "vwap": 884.74,
+        "vwap": 884.73,
         "vol_ratio": 3.79
       },
-      "scout_reason": "NIFTY 50 -0.41% trending; BUY size cut 50%",
+      "scout_reason": "NIFTY 50 -0.42% trending; BUY size cut 50%",
       "candles_5m": [
         [
           "09:30",
@@ -175,15 +175,15 @@
           "11:05",
           883.2,
           883.2,
-          882.05,
-          882.4,
-          15126
+          881.2,
+          881.8,
+          38442
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-21T11:06:32.075119+05:30"
+      "outcome_at": "2026-12-21T11:08:33.336682+05:30"
     }
   ]
 }
