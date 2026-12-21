@@ -15080,5 +15080,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261221-142033-ADANIENT",
+    "signal_time": "2026-12-21T14:20:33+05:30",
+    "judged_at": "2026-12-21T14:20:56+05:30",
+    "age_min": 0.4,
+    "ticker": "ADANIENT",
+    "action": "SELL",
+    "entry": 2260.9,
+    "stop": 2274.16,
+    "target": 2227.75,
+    "qty": 8,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "1a6981d5ff7488a587860e6f9dddef03f88960e5",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.71,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 42.69 suggests oversold conditions, but the last 5-minute candle (14:20) shows a tight range (2259.9-2261.0) with minimal follow-through. The 13:55 candle (2262.0 → 2251.9) was a violent drop with volume spike (305178), but the subsequent candles (14:00-14:20) lack momentum to sustain a SELL setup. ATR buffer (stop at 2274.16) is too far from current price (2260.9), indicating a potential chase. No clear breakout or breakdown structure is visible.",
+      "sentiment": "No headline information available. Volume behavior shows a spike during the 13:55-14:00 window, but the follow-through is weak. Sector-wide prints are not visible in the provided data, and the tape does not show a clear directional bias for ADANIENT.",
+      "macro": "NIFTY is down -0.70% at 25548.65, but the time of day (70 minutes to close) demands exceptional structure for late-session entries. The SELL action here lacks alignment with the broader index tape, which is already in a weak state. Late-session shorts require a clear breakdown with follow-through, which is absent.",
+      "risk": "Reward:risk is 2.5, but the target (2227.75) is 2.0 ATR away, and with only 70 minutes left, feasibility is TIGHT. Stop distance (0.8 ATR) is too wide for a late-session trade, increasing risk of being stopped out. No results risk, but the lack of momentum and weak follow-through make this a high-risk setup."
+    },
+    "rationale": "ADANIENT lacks a clean SELL setup with weak follow-through, no sector-wide bias, and poor alignment with the late-session index tape. The trade is too speculative with insufficient time to reach the target. SKIP due to high risk and lack of conviction.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
