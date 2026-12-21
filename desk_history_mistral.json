@@ -14780,5 +14780,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261221-132124-SBIN",
+    "signal_time": "2026-12-21T13:21:24+05:30",
+    "judged_at": "2026-12-21T13:21:46+05:30",
+    "age_min": 0.4,
+    "ticker": "SBIN",
+    "action": "SELL",
+    "entry": 1092.2,
+    "stop": 1097.88,
+    "target": 1078.0,
+    "qty": 35,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "d60e4faddff704fbab8bf16ff6b4edeb0291c774",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.54,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 40.59 suggests neutral momentum, not overbought or oversold. The last 5m candle (13:15) shows a sharp drop to 1090.6 from 1093.6, a 30-point swing in 5 minutes, indicating erratic late-session behavior. The 13:20 candle closed at 1092.4 with a low of 1091.8, but the volume spike (204,973) suggests forced selling rather than a structured breakdown. ATR buffer (3.7871) is not violated by the stop (1097.88), but the target (1078.0) is 5.2 ATRs away, a stretch in 129 minutes. Candle structure lacks confirmation: no clear rejection or follow-through.",
+      "sentiment": "No headline information available. Volume behavior shows a sudden surge in the 13:15 candle (241,692 vs. prior ~50k-80k), indicating panic or forced liquidation. Sector-wide bank prints are not visible in the data, but the NIFTY tape is bearish as per scout reason. The sell action aligns with the index direction but lacks tape confirmation.",
+      "macro": "Late-session entry (13:21 signal, 129 minutes left) requires exceptional structure. The NIFTY is bearish, but the timeframe is tight for a 14-point move (1092.2 to 1078.0) given the remaining minutes. The trade direction aligns with the index, but the lack of follow-through in the last 2 candles raises skepticism.",
+      "risk": "Reward:risk of 2.5 is mathematically appealing, but the target distance (5.2 ATRs) is aggressive for the time left. Stop distance (1.5 ATR) is reasonable, but the volatility implied by the 13:15 candle (30-point swing) suggests higher risk of a false breakdown. No results risk, but the erratic tape increases execution risk. Feasibility is TIGHT due to target distance and time constraints."
+    },
+    "rationale": "SKIP SBIN due to erratic late-session tape, lack of confirmation in candle structure, and aggressive target distance (5.2 ATRs) in 129 minutes. While the NIFTY and sector are bearish, the forced volume spike and absence of follow-through make this a high-risk setup. A valid GO would require a break below 1091.8 with volume confirmation and a tighter target.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
