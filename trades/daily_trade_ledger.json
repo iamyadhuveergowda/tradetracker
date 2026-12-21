@@ -3440,7 +3440,7 @@
     "ticker": "HDFCBANK",
     "action": "SELL",
     "qty": 22,
-    "remaining_qty": 22,
+    "remaining_qty": 0,
     "requested_qty": 22,
     "locked_margin_per_share": 174.32,
     "partial_booked": false,
@@ -3451,37 +3451,53 @@
     "open": 872.4,
     "high": 872.5,
     "low": 871.6,
-    "close": 875.05,
+    "close": 875.1,
     "time": "12:24:24",
-    "status": "OPEN ⏳",
-    "exit_price": null,
-    "net_pnl": 0.0,
+    "status": "LOSS 🔴",
+    "exit_price": 875.74,
+    "net_pnl": -145.04,
     "rationale": "BULL: Entry at 871.65 is just above the session low (870.5) and below VWAP (872.29), indicating bearish pressure; RSI 44.75 shows room to fall and target 862.93 is 8.72 points (~4.0 ATR) which is within the 1.5× expected travel of 11.96 points. / BEAR: Target lies 7.57 points below the session low, requiring a new low in a range that has held above 870.5; the move is 4.0 ATR, close to the 4.5 ATR fantasy cap, and no strong news or volume support backs a further drop. / VERDICT: APPROVE",
     "events": [
       {
         "time": "2026-12-21T12:24:24+05:30",
         "type": "ENTRY",
         "text": "PAPER SELL 22 @ ₹871.60"
+      },
+      {
+        "time": "2026-12-21T14:06:21+05:30",
+        "type": "EXIT",
+        "text": "Stop hit: 22 @ ₹875.74, net ₹-145.04"
       }
     ],
     "mode": "PAPER",
-    "last_price": 875.05,
+    "last_price": 875.74,
     "atr": 2.1657,
     "target_booked": false,
     "breakeven_set": false,
     "mfe_r": 0.014,
-    "mae_r": -0.989,
+    "mae_r": -1.003,
     "size_tag": "short_halfsize_ab",
     "size_reason": "short_halfsize",
     "vol_ratio": 3.33,
     "stop_atr_mult": 1.61,
     "rvol": 0.82,
     "rule_version": "v14",
-    "entry_brokerage_remaining": 20.0,
-    "charges": {},
-    "pnl_by_date": {},
+    "entry_brokerage_remaining": 0.0,
+    "charges": {
+      "brokerage": 40.0,
+      "exchange": 1.14,
+      "sebi": 0.04,
+      "stt": 4.79,
+      "stamp": 0.58,
+      "gst": 7.41,
+      "total": 53.96
+    },
+    "pnl_by_date": {
+      "2026-12-21": -145.04
+    },
     "orders": {},
-    "breakeven_price": 868.08
+    "breakeven_price": 868.08,
+    "exit_time": "2026-12-21T14:06:21+05:30"
   },
   {
     "trade_id": "20261221132604-APOLLOHOSP",
@@ -3500,7 +3516,7 @@
     "open": 9616.5,
     "high": 9618.5,
     "low": 9607.5,
-    "close": 9590.0,
+    "close": 9589.0,
     "time": "13:26:04",
     "status": "OPEN ⏳",
     "exit_price": null,
@@ -3514,7 +3530,7 @@
       }
     ],
     "mode": "PAPER",
-    "last_price": 9590.0,
+    "last_price": 9589.0,
     "atr": 31.3075,
     "target_booked": false,
     "breakeven_set": false,
