@@ -1,23 +1,23 @@
 {
-  "signal_id": "20261221-134210-KOTAKBANK",
-  "generated_at": "2026-12-21T13:42:10.541092+05:30",
-  "nifty_ltp": 25577.4,
+  "signal_id": "20261221-134454-KOTAKBANK",
+  "generated_at": "2026-12-21T13:44:54.166342+05:30",
+  "nifty_ltp": 25571.2,
   "candidates": [
     {
       "ticker": "KOTAKBANK",
       "signal": "SELL",
-      "ltp": 520.3,
-      "stop": 522.58,
-      "target": 514.6,
-      "qty": 74,
+      "ltp": 520.05,
+      "stop": 522.33,
+      "target": 514.35,
+      "qty": 37,
       "indicators": {
         "rsi": 47.19,
         "atr": 1.5206,
         "atr_5m": 0.8318,
-        "vwap": 521.03,
+        "vwap": 521.02,
         "vol_ratio": 2.43
       },
-      "scout_reason": "NIFTY BEARISH, sector BANK BEARISH",
+      "scout_reason": "NIFTY 50 -0.61% oversold for SELL; size cut 50%",
       "candles_5m": [
         [
           "12:05",
@@ -174,16 +174,16 @@
         [
           "13:40",
           520.2,
-          520.4,
+          520.45,
           520.0,
-          520.3,
-          44591
+          520.05,
+          142173
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-21T13:42:11.255499+05:30"
+      "outcome_at": "2026-12-21T13:44:55.045138+05:30"
     }
   ]
 }
