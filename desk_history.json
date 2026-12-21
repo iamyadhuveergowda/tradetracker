@@ -6939,5 +6939,35 @@
     "outcome": "CLOSE",
     "outcome_r": -0.82,
     "outcome_at": "2026-12-18T21:46:29+05:30"
+  },
+  {
+    "signal_id": "20261221-110223-SHRIRAMFIN",
+    "signal_time": "2026-12-21T11:02:23+05:30",
+    "judged_at": "2026-12-21T11:03:00+05:30",
+    "age_min": 0.6,
+    "ticker": "SHRIRAMFIN",
+    "action": "BUY",
+    "entry": 882.2,
+    "stop": 873.41,
+    "target": 904.18,
+    "qty": 21,
+    "verdict": "SKIP",
+    "confidence": 75,
+    "trigger": "Valid only on a sustained breakout above 887.50",
+    "setup_hash": "26ef9322f2d7149198782c8b0f5fbce1cdbf28e1",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.4,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "Price broke down from 887.50 to 879.15 before an aggressive volume surge at 10:55 (1.18M shares) lifted it to 883.15. However, the 11:00 bar immediately formed an upper wick reaching 883.65 and closing lower at 882.30 on heavy volume (637k), signaling heavy overhead supply from the earlier breakdown zone.",
+      "sentiment": "Tape-only observation shows strong institutional demand absorbing the 879-880 dip at 10:55, but quick exhaustion/selling pressure emerged at 883.65. Note that no headline or news feed is available to evaluate external catalysts.",
+      "macro": "NIFTY 50 is down -0.40% and trending lower at 25624.9. Buying a counter-trend reversal into a weak market tape requires tight targets, not an expansive multi-ATR target.",
+      "risk": "Target of 904.18 requires a 3.75 ATR (21.98 pt) rally against overhead resistance levels (886-887.50) with 268 minutes remaining. While the stop at 873.41 is a wide 1.5 ATR, asking for a 2.5% extension in a negative market backdrop is poor risk distribution. Results risk is empty."
+    },
+    "rationale": "Despite heavy volume off the 879.15 low, SHRIRAMFIN stalled immediately at 883.65 under the weight of prior overhead supply. Chasing a BUY with a 3.75 ATR target into a declining NIFTY (-0.40%) offers low continuation probability. SKIP.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
