@@ -7119,5 +7119,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261221-132124-SBIN",
+    "signal_time": "2026-12-21T13:21:24+05:30",
+    "judged_at": "2026-12-21T13:24:07+05:30",
+    "age_min": 2.7,
+    "ticker": "SBIN",
+    "action": "SELL",
+    "entry": 1092.2,
+    "stop": 1097.88,
+    "target": 1078.0,
+    "qty": 35,
+    "verdict": "SKIP",
+    "confidence": 75,
+    "trigger": "Valid only on a break below 1090.50",
+    "setup_hash": "d60e4faddff704fbab8bf16ff6b4edeb0291c774",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.54,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "SBIN has been oscillating in a tight 1091.7-1094.9 band over the last hour. At 13:15, a heavy volume spike flushed the price to 1090.6, but buyers immediately absorbed it, closing the candle back at 1092.5 with a prominent lower wick. RSI sits at 40.59. Entering short at 1092.2 sells directly into the absorbed wick rather than catching a confirmed trend continuation.",
+      "sentiment": "No headline information is available; sentiment is evaluated solely from the tape. The 13:15 candle recorded an isolated volume burst of 241,692 shares (vs ~60k average), but the resulting lower tail and subsequent volume collapse to 20,497 at 13:20 reveal responsive dip buying rather than sustained aggressive distribution.",
+      "macro": "NIFTY at 25591.7 and Bank sector prints reflect bearish alignment. With 129 minutes remaining to the 15:30 close, directional macro alignment is supportive, but afternoon short entries still demand structural breakdowns rather than mid-range entries.",
+      "risk": "Reward:risk is 2.5 with a stop at 1097.88 (1.50 ATR) and target at 1078.0 (3.75 ATR). Requiring a 14.2-point downmove (3.75 ATR) across 129 minutes from a consolidating base is steep without active downward velocity. Feasibility and results_risk fields are empty."
+    },
+    "rationale": "SKIP SBIN short at 1092.2. Although NIFTY and sector trends are bearish, the 13:15 volume flush to 1090.6 was absorbed back up to 1092.5. Shorting here front-runs the 1090.6 support floor, and capturing 3.75 ATR to 1078.0 within 129 minutes is improbable without a clear structural breakdown.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
