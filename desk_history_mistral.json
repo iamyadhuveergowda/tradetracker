@@ -14660,5 +14660,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261221-122135-HDFCBANK",
+    "signal_time": "2026-12-21T12:21:35+05:30",
+    "judged_at": "2026-12-21T12:21:56+05:30",
+    "age_min": 0.4,
+    "ticker": "HDFCBANK",
+    "action": "SELL",
+    "entry": 871.9,
+    "stop": 875.39,
+    "target": 863.18,
+    "qty": 22,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "81e313ee8184703e75bde24b40649f482ebd9001",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.63,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 44.75 suggests neither extreme overbought nor oversold conditions. The last 5-minute candle (12:20) closed near its low, but the structure lacks a clear breakout or breakdown signal. Volume surged in the 12:15 candle (511107), but this appears to be a late-session volume spike without follow-through momentum. ATR buffer (2.1657) is tight, and the stop (875.39) is only 1.61 ATR away, making the trade vulnerable to a quick reversal. No clean setup is visible; the trade resembles chasing a minor pullback without structural confirmation.",
+      "sentiment": "No headline information available. Volume behavior shows a late-session spike in the 12:15 candle, but the tape lacks clear sector-wide follow-through or directional conviction. The oversold condition of NIFTY (-0.62%) is not corroborated by HDFCBANK’s relative volume or price action.",
+      "macro": "The SELL action aligns with the broader index’s oversold condition, but the timing (189 minutes to close) is risky for a short setup. Late-session shorts require exceptional structure, which is absent here. The index is not showing a clear bearish reversal signal, and HDFCBANK’s relative weakness is not pronounced enough to justify a trade.",
+      "risk": "Reward:risk is 2.5, but the target (863.18) is 4.03 ATR away, which is aggressive for the remaining time (189 minutes). Stop distance (1.61 ATR) is tight, and the trade lacks a defined risk-reward edge. No results risk is present, but the lack of structural clarity elevates the risk of a false breakdown. Feasibility is not explicitly marked as infeasible, but the trade’s reliance on time decay rather than conviction makes it high-risk."
+    },
+    "rationale": "HDFCBANK’s SELL setup lacks structural clarity, clean momentum, or sector-wide conviction. The late-session timing (189 minutes to close) and tight stop distance (1.61 ATR) make this a high-risk trade without a clear edge. The volume spike at 12:15 is not followed by directional conviction, and the RSI does not support an extreme short. Default to SKIP due to insufficient conviction and macro alignment.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
