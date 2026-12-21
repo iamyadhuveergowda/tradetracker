@@ -15110,5 +15110,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261221-142717-DRREDDY",
+    "signal_time": "2026-12-21T14:27:17+05:30",
+    "judged_at": "2026-12-21T14:27:40+05:30",
+    "age_min": 0.4,
+    "ticker": "DRREDDY",
+    "action": "SELL",
+    "entry": 1320.5,
+    "stop": 1326.6,
+    "target": 1305.24,
+    "qty": 14,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break below 1318.20 with follow-through volume > 2x average (last 12 candles)",
+    "setup_hash": "a54fc3e5c9214968f398e7662fd18efa4ef52973",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.71,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI (44.12) is neutral, but the last 5-minute candle (14:25) shows a doji-like structure with minimal follow-through (close at 1320.1 vs. low of 1320.0). The 13:50 candle's sharp drop to 1320.0 (from 1325.9 high) suggests a potential exhaustion level, but the lack of a clear break below 1318.20 (low of 13:55) invalidates the setup. Stop distance (0.8 ATR) is tight, and the target (1305.24) requires a 15.26-point move (~2 ATRs) in 63 minutes, which is aggressive for late-session. Volume spike at 14:25 (138174) is suspicious—likely a reaction to the signal rather than organic momentum.",
+      "sentiment": "No headline information available. Volume behavior is erratic: the 14:25 candle's volume (138174) is 4.6x the 12-candle average (29383), but it lacks directional clarity. Sector-wide prints are not visible in the data, so sentiment remains ambiguous. The oversold NIFTY (-0.71%) may support the SELL thesis, but the stock's tape does not confirm.",
+      "macro": "Late-session entries (63 minutes left) require exceptional structure. The SELL aligns with the NIFTY's oversold condition, but the stock's lack of follow-through on the downside (e.g., failed break below 1318.20) contradicts the macro narrative. Time decay is a critical risk.",
+      "risk": "Reward:risk (2.5) is mathematically attractive, but the target (1305.24) is 2.0 ATRs away, and the stop (1326.6) is only 0.8 ATRs above entry. No results_risk identified. Feasibility is TIGHT: 2.0 ATRs in 63 minutes is a stretch unless the stock gaps lower (unlikely in intraday). The 14:25 candle's volume spike suggests a potential trap or forced liquidity."
+    },
+    "rationale": "SKIP DRREDDY SELL due to lack of a clean break below 1318.20 and erratic volume behavior. The setup is chasing, and the late-session timeframe (63 minutes) demands a more robust structure. Requires a confirmed break below 1318.20 with follow-through volume to reconsider. Confidence in SKIP is high (85) due to the absence of a high-probability entry condition.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
