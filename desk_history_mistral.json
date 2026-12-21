@@ -14630,5 +14630,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261221-120039-HINDALCO",
+    "signal_time": "2026-12-21T12:00:39+05:30",
+    "judged_at": "2026-12-21T12:01:21+05:30",
+    "age_min": 0.7,
+    "ticker": "HINDALCO",
+    "action": "SELL",
+    "entry": 925.3,
+    "stop": 930.8,
+    "target": 911.55,
+    "qty": 41,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "4f5437e5cb9e4cc653c1a91ade620dc14379b8da",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.56,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 37.49 suggests oversold conditions, but the candle structure at 12:00 IST (close: 925.2, low: 925.15) lacks a clear breakout or breakdown signal. The last 5-minute candle is a narrow-range doji, indicating indecision. The stop distance of 1.5 ATR (3.6653) is tight, and the target of 911.55 (3.75 ATR away) is aggressive for the remaining 210 minutes. The sector (METAL) is labeled bearish, but the tape shows no follow-through momentum post-11:25 drop (low: 925.5).",
+      "sentiment": "No headline information available. Volume behavior shows a spike at 11:55 (113,426) but no sustained follow-through. The 2.36 volume ratio (vs. average) suggests some interest, but the lack of a clear directional move post-drop raises skepticism about a short setup.",
+      "macro": "The NIFTY is labeled bearish, aligning with the SELL action. However, late-session entries (210 minutes to close) require exceptional structure, which is absent here. The index tape is not showing a clear downtrend acceleration, making this a high-risk time to short.",
+      "risk": "Reward:risk of 2.5 is mathematically appealing, but the target distance of 3.75 ATR in 210 minutes is **TIGHT**—the stock would need to move ~1.8 ATR/hour, which is aggressive for intraday. No results risk, but the stop is only 1.5 ATR away, leaving little room for error. The feasibility is **TIGHT** due to time constraints and lack of momentum."
+    },
+    "rationale": "The short setup on HINDALCO lacks a clean breakdown signal, and the late-session timing (210 minutes to close) compounds the risk. While the RSI and sector label support the thesis, the tape shows no follow-through momentum, and the target is **TIGHT** for the remaining time. Default to SKIP unless a clear breakdown below 925.15 occurs with volume confirmation.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
