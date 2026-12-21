@@ -5076,9 +5076,9 @@
       "risk": "Target distance is 2.0 ATR (3.25 pts to 269.25), which is unrealistic to traverse in the 75 minutes remaining given the current momentum. Stop distance is 0.8 ATR (264.70). Results risk is empty, but the time horizon makes the 2.5 R:R largely theoretical."
     },
     "rationale": "SKIP. Attempting to capture a 2.0 ATR move to 269.25 with only 75 minutes left while NIFTY is overextended at 25940.2 presents an unfavorable probability profile. Overhead supply at 266.55 limits immediate upside.",
-    "outcome": null,
+    "outcome": "NO_DATA",
     "outcome_r": null,
-    "outcome_at": null
+    "outcome_at": "2026-12-22T01:19:57+05:30"
   },
   {
     "signal_id": "20261211-141822-EICHERMOT",
@@ -6966,9 +6966,9 @@
       "risk": "Target of 904.18 requires a 3.75 ATR (21.98 pt) rally against overhead resistance levels (886-887.50) with 268 minutes remaining. While the stop at 873.41 is a wide 1.5 ATR, asking for a 2.5% extension in a negative market backdrop is poor risk distribution. Results risk is empty."
     },
     "rationale": "Despite heavy volume off the 879.15 low, SHRIRAMFIN stalled immediately at 883.65 under the weight of prior overhead supply. Chasing a BUY with a 3.75 ATR target into a declining NIFTY (-0.40%) offers low continuation probability. SKIP.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.26,
+    "outcome_at": "2026-12-22T01:19:57+05:30"
   },
   {
     "signal_id": "20261221-111243-COALINDIA",
@@ -6996,9 +6996,9 @@
       "risk": "Reward:risk is mathematically sound at 2.49 (stop at 387.90, target at 382.49). However, demanding a 4.13 ATR decline on a low-beta counter without an established breakdown structure presents substantial execution friction. Results risk is empty."
     },
     "rationale": "While sector and index trends align bearishly, the intraday tape shows clear volume absorption around 386.00-386.70 following the 385.70 low. Entering short at 386.35 risks getting chopped inside consolidation; pass until 385.70 decisively cracks.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": -0.19,
+    "outcome_at": "2026-12-22T01:19:57+05:30"
   },
   {
     "signal_id": "20261221-112011-SBIN",
@@ -7026,9 +7026,9 @@
       "risk": "Reward-to-risk is 2.5 with a 1.5 ATR stop (1102.49). However, capturing a 3.75 ATR move to 1076.97 requires sustained trend continuation that the immediate tape bounce calls into question."
     },
     "rationale": "While sector and index macro align cleanly for a short, the 11:15 candle shows buying support off 1092.90 back to 1095.30. Skepticism warrants passing until the 1092.90 intraday low is decisively broken.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 1.95,
+    "outcome_at": "2026-12-22T01:19:57+05:30"
   },
   {
     "signal_id": "20261221-112011-SBIN",
@@ -7056,9 +7056,9 @@
       "risk": "Target of 4606.88 sits 3.75 ATR away, requiring a complete breakdown through major support at 4655. Selling at 4669.70 places the trade right in the middle of a choppy range with a 1.5 ATR stop at 4694.83."
     },
     "rationale": "TITAN is range-bound with neutral RSI (48.75) and an unsupportive neutral sector backdrop. Entering short mid-range with a 3.75 ATR target lacks structural edge.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-22T01:19:57+05:30"
   },
   {
     "signal_id": "20261221-120039-HINDALCO",
@@ -7086,9 +7086,9 @@
       "risk": "Stop distance of 1.50 ATR (930.80) and target distance of 3.75 ATR (911.55) provide a nominal 2.50 R:R. However, demanding 13.75 points of downside from a stalling base within 210 minutes carries substantial intraday execution drag. Results risk is empty."
     },
     "rationale": "While sector and index macro align with a short bias, HINDALCO has stalled at the 924.05-925.20 shelf with high volume absorption at 11:55. Chasing a short at 925.30 offers poor location; skip unless 924.00 support breaks decisively.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.52,
+    "outcome_at": "2026-12-22T01:19:57+05:30"
   },
   {
     "signal_id": "20261221-122135-HDFCBANK",
@@ -7116,9 +7116,9 @@
       "risk": "While stated reward-to-risk is 2.50 with a 1.61 ATR stop (875.39), the target of 863.18 requires a 4.03 ATR (8.72 pts) expansion in just 189 minutes remaining. Results risk is clear (empty), but asking for a >4 ATR downside move from a tight chop is highly improbable."
     },
     "rationale": "SKIP HDFCBANK short. With RSI at 44.75, price consolidating above 871.00, and NIFTY already oversold at -0.62%, demanding an 8.72-point (4.03 ATR) drop into 863.18 with 189 minutes left offers poor structural expectancy.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": -0.07,
+    "outcome_at": "2026-12-22T01:19:57+05:30"
   },
   {
     "signal_id": "20261221-132124-SBIN",
@@ -7146,9 +7146,9 @@
       "risk": "Reward:risk is 2.5 with a stop at 1097.88 (1.50 ATR) and target at 1078.0 (3.75 ATR). Requiring a 14.2-point downmove (3.75 ATR) across 129 minutes from a consolidating base is steep without active downward velocity. Feasibility and results_risk fields are empty."
     },
     "rationale": "SKIP SBIN short at 1092.2. Although NIFTY and sector trends are bearish, the 13:15 volume flush to 1090.6 was absorbed back up to 1092.5. Shorting here front-runs the 1090.6 support floor, and capturing 3.75 ATR to 1078.0 within 129 minutes is improbable without a clear structural breakdown.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "TARGET",
+    "outcome_r": 2.5,
+    "outcome_at": "2026-12-22T01:19:57+05:30"
   },
   {
     "signal_id": "20261221-135745-BAJAJFINSV",
@@ -7176,8 +7176,8 @@
       "risk": "Target of 1814.47 requires traversing 3.75 ATR (21.43 points) in just 93 minutes out of a stagnant base, making target reachability low despite a theoretical 2.5 reward-to-risk ratio. Stop is set at 1844.47 (1.5 ATR)."
     },
     "rationale": "SKIP BAJAJFINSV SELL. Rangebound tape between 1833.00 and 1839.20 offers no breakdown confirmation, and demanding a 3.75 ATR expansion in 93 minutes against an oversold NIFTY tape (-0.68%) is an unfavorable late-session risk.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.11,
+    "outcome_at": "2026-12-22T01:19:57+05:30"
   }
 ]
