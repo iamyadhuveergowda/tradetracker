@@ -7149,5 +7149,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261221-135745-BAJAJFINSV",
+    "signal_time": "2026-12-21T13:57:45+05:30",
+    "judged_at": "2026-12-21T13:59:01+05:30",
+    "age_min": 1.3,
+    "ticker": "BAJAJFINSV",
+    "action": "SELL",
+    "entry": 1835.9,
+    "stop": 1844.47,
+    "target": 1814.47,
+    "qty": 10,
+    "verdict": "SKIP",
+    "confidence": 75,
+    "trigger": "Valid only on a break below 1833.00",
+    "setup_hash": "9d8c223a19c3c45edc90511a0e98fb97357a4823",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.68,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "Price is rangebound in a tight 6-point band between 1833.00 and 1839.20 across the last 12 candles. RSI sits at 41.62, showing lack of directional trend. Entering short at 1835.90 without a breakdown below local support at 1833.00 is premature.",
+      "sentiment": "No headline information is available. Tape analysis shows volume spikes at 13:10 (32,028) and 13:50 (39,509), but both bars closed mid-range, reflecting absorption rather than clear directional distribution.",
+      "macro": "NIFTY spot is at 25553.45 (-0.68%) and flagged as oversold. Initiating a fresh short 93 minutes before close into an already extended index tape invites mean-reversion and short-covering risk.",
+      "risk": "Target of 1814.47 requires traversing 3.75 ATR (21.43 points) in just 93 minutes out of a stagnant base, making target reachability low despite a theoretical 2.5 reward-to-risk ratio. Stop is set at 1844.47 (1.5 ATR)."
+    },
+    "rationale": "SKIP BAJAJFINSV SELL. Rangebound tape between 1833.00 and 1839.20 offers no breakdown confirmation, and demanding a 3.75 ATR expansion in 93 minutes against an oversold NIFTY tape (-0.68%) is an unfavorable late-session risk.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
