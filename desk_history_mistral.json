@@ -14960,5 +14960,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261221-135258-M&M",
+    "signal_time": "2026-12-21T13:52:58+05:30",
+    "judged_at": "2026-12-21T13:53:21+05:30",
+    "age_min": 0.4,
+    "ticker": "M&M",
+    "action": "BUY",
+    "entry": 3480.8,
+    "stop": 3466.52,
+    "target": 3516.51,
+    "qty": 5,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break above 3484.0 with volume > 15000 and RSI > 65",
+    "setup_hash": "e426cae9ead0aa1a8bac7f09e4949951770a3279",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.64,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI (60.59) is neutral, not overbought. The last 5m candle (13:50) closed at 3481.6, below the high of 3484.0, showing indecision. The 13:35 candle had a strong volume spike (16870) but failed to sustain momentum above 3484.0. ATR buffer (stop at 3466.52) is tight (1.5 ATR), and the target (3516.51) is 3.75 ATR away—unlikely to be reached in 98 minutes without a clear breakout. Candle structure lacks follow-through on higher timeframes.",
+      "sentiment": "No headline information available. Volume behavior shows late-session hesitation: the 13:35 spike (16870) was not followed by a sustained push higher. Sector-wide prints are not visible in the data, but the NIFTY is trending lower (-0.63%), which may suppress M&M's upside potential.",
+      "macro": "Trade direction (BUY) is counter to the NIFTY's late-session trend (-0.63%). With 98 minutes left, late-session entries require exceptional structure, which is absent here. The index is likely consolidating or weakening, reducing the probability of a successful breakout.",
+      "risk": "Reward:risk (2.5) is mathematically favorable, but the stop distance (1.5 ATR) is too tight for the time remaining. No results risk is present, but the lack of follow-through and weak macro context elevate risk. Feasibility is TIGHT due to target distance (3.75 ATR) and time left (98 minutes)."
+    },
+    "rationale": "M&M's BUY setup lacks conviction due to weak candle structure, neutral RSI, and late-session hesitation despite a volume spike. The trade direction conflicts with the NIFTY's downward trend, and the target is unreachable in the remaining time without a clear breakout. Default to SKIP unless a break above 3484.0 with volume > 15000 and RSI > 65 materializes.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
