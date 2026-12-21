@@ -14840,5 +14840,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261221-133319-NESTLEIND",
+    "signal_time": "2026-12-21T13:33:19+05:30",
+    "judged_at": "2026-12-21T13:33:42+05:30",
+    "age_min": 0.4,
+    "ticker": "NESTLEIND",
+    "action": "SELL",
+    "entry": 1311.2,
+    "stop": 1316.83,
+    "target": 1297.12,
+    "qty": 29,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "9fc1686574e60e5870b3089535d2bcad25b33320",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.59,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 49.48 suggests neutral momentum, not overbought or oversold. The last 5-minute candle (13:30) closed near its low (1311.1 → 1311.6), showing weak follow-through. The 13:25 candle had a high volume spike (18893) but failed to sustain momentum, indicating potential exhaustion. ATR buffer (stop at 1316.83) is tight relative to the current price (1311.2), and the target (1297.12) is 3.75 ATR away—unlikely to be reached in 117 minutes without a clear breakdown. Candle structure lacks conviction for a short entry.",
+      "sentiment": "No headline information available. Volume behavior shows a spike at 13:25 (18893), but the follow-through is weak, with volume dropping in subsequent candles (3387 at 13:30). Sector-wide FMCG prints are not visible in the data, but the NIFTY tape is bearish as per the scout reason. The lack of follow-through raises skepticism about a meaningful short setup.",
+      "macro": "The trade direction (SELL) aligns with the bearish NIFTY tape, but the time of day (117 minutes to close) is late for a short entry without a clear breakdown or extreme structure. Late-session shorts require exceptional conviction, which is lacking here.",
+      "risk": "Reward:risk is 2.5, which is mathematically favorable, but the target (1297.12) is 3.75 ATR away, making it highly unlikely to be reached in the remaining time. Stop distance (1.5 ATR) is tight, and the stock is not showing a clean breakdown. No results risk is flagged, but the lack of follow-through and weak candle structure increase the risk of a false move."
+    },
+    "rationale": "NESTLEIND lacks a clean short setup with weak follow-through, late-session timing, and an unreachable target (3.75 ATR away in 117 minutes). Volume spike at 13:25 failed to sustain momentum, and the candle structure is unconvincing. Default to SKIP despite bearish NIFTY and sector context.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
