@@ -1,23 +1,23 @@
 {
-  "signal_id": "20261222-112144-NTPC",
-  "generated_at": "2026-12-22T11:21:44.088800+05:30",
-  "nifty_ltp": 25392.2,
+  "signal_id": "20261222-112349-NTPC",
+  "generated_at": "2026-12-22T11:23:49.725884+05:30",
+  "nifty_ltp": 25392.6,
   "candidates": [
     {
       "ticker": "NTPC",
       "signal": "SELL",
-      "ltp": 316.1,
-      "stop": 317.45,
-      "target": 312.71,
+      "ltp": 316.35,
+      "stop": 317.7,
+      "target": 312.96,
       "qty": 60,
       "indicators": {
         "rsi": 40.02,
         "atr": 0.903,
         "atr_5m": 0.6526,
-        "vwap": 316.5,
+        "vwap": 316.49,
         "vol_ratio": 2.07
       },
-      "scout_reason": "NIFTY 50 -0.67% oversold for SELL; size cut 50%",
+      "scout_reason": "NIFTY 50 -0.66% oversold for SELL; size cut 50%",
       "candles_5m": [
         [
           "09:45",
@@ -174,16 +174,16 @@
         [
           "11:20",
           316.3,
-          316.3,
+          316.7,
           316.0,
-          316.1,
-          19089
+          316.35,
+          246650
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-22T11:21:47.907292+05:30"
+      "outcome_at": "2026-12-22T11:23:56.760039+05:30"
     },
     {
       "ticker": "POWERGRID",
@@ -199,7 +199,7 @@
         "vwap": 266.86,
         "vol_ratio": 6.44
       },
-      "scout_reason": "NIFTY 50 -0.67% trending; BUY size cut 50%",
+      "scout_reason": "NIFTY 50 -0.66% trending; BUY size cut 50%",
       "candles_5m": [
         [
           "09:45",
@@ -359,29 +359,29 @@
           267.6,
           267.45,
           267.45,
-          7515
+          24133
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
-      "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-22T11:21:47.907311+05:30"
+      "outcome_reason": "STOP_IN_NOISE: stop 266.2 is within 1.0*ATR (0.8303) of price level 266.2 tested 2 times in recent 5m candles",
+      "outcome_at": "2026-12-22T11:23:56.760062+05:30"
     },
     {
       "ticker": "EICHERMOT",
       "signal": "SELL",
-      "ltp": 8344.0,
-      "stop": 8387.31,
-      "target": 8235.72,
+      "ltp": 8343.0,
+      "stop": 8386.31,
+      "target": 8234.72,
       "qty": 2,
       "indicators": {
         "rsi": 47.49,
         "atr": 28.8757,
         "atr_5m": 17.9827,
-        "vwap": 8345.92,
+        "vwap": 8345.89,
         "vol_ratio": 2.38
       },
-      "scout_reason": "NIFTY 50 -0.67% oversold for SELL; size cut 50%",
+      "scout_reason": "NIFTY 50 -0.66% oversold for SELL; size cut 50%",
       "candles_5m": [
         [
           "09:45",
@@ -538,16 +538,16 @@
         [
           "11:20",
           8350.0,
-          8350.0,
+          8351.0,
           8342.0,
-          8348.0,
-          554
+          8345.5,
+          1223
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-22T11:21:47.907318+05:30"
+      "outcome_at": "2026-12-22T11:23:56.760070+05:30"
     }
   ]
 }
