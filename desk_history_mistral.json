@@ -15440,5 +15440,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261222-121151-TATAMOTORS",
+    "signal_time": "2026-12-22T12:11:51+05:30",
+    "judged_at": "2026-12-22T12:12:15+05:30",
+    "age_min": 0.4,
+    "ticker": "TATAMOTORS",
+    "action": "SELL",
+    "entry": 248.75,
+    "stop": 249.98,
+    "target": 245.67,
+    "qty": 77,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "0d977c0bcc7dfda819bfdfc804ee1ee8acd2b142",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.85,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI (42.25) is neutral, not extreme. Candle structure shows choppy action with no clear breakout or breakdown; last 5m candle (12:10) is a doji-like indecision candle. ATR buffer (0.8224) suggests tight stops, but the stock is not showing momentum or follow-through. Volume ratio (2.07) is elevated but lacks directional conviction.",
+      "sentiment": "No headline information available. Volume spike at 11:45 (142,208) and 11:50 (183,516) suggests some interest, but no follow-through into the 12:11 signal. Sector-wide prints are not visible in the data; tape behavior is inconsistent with a clean short setup.",
+      "macro": "NIFTY is down -0.84% at 25,346.95, but the time of day (199 minutes to close) is not ideal for late-session shorts. The trade direction (SELL) aligns with the index tape, but the lack of momentum and choppy structure raises concerns about execution risk.",
+      "risk": "Reward:risk (2.5) is mathematically attractive, but the stop distance (1.5 ATR) is tight, and the target distance (3.75 ATR) may not be reachable in the remaining time (199 minutes). Feasibility is not flagged as INFEASIBLE, but the structure is weak for a late-session short. No results risk identified."
+    },
+    "rationale": "TATAMOTORS lacks a clean short setup with choppy tape, no momentum, and weak follow-through. While the index is oversold and the trade direction aligns, the late-session timing and lack of conviction in the structure make this a high-risk SKIP. Confidence in the verdict is high (85) due to the absence of a compelling technical or sentiment-driven case.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
