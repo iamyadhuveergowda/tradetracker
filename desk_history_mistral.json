@@ -15500,5 +15500,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261222-125129-DIVISLAB",
+    "signal_time": "2026-12-22T12:51:29+05:30",
+    "judged_at": "2026-12-22T12:51:54+05:30",
+    "age_min": 0.4,
+    "ticker": "DIVISLAB",
+    "action": "BUY",
+    "entry": 12718.0,
+    "stop": 12643.04,
+    "target": 12905.41,
+    "qty": 1,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "4ef9c4b43703c42df594c31e39c5eda4cad8dae3",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -1.06,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 52.54 suggests neutral momentum; ATR buffer (1.5x) is tight for a late-session entry. The last 5m candle (12:50) shows a bullish close but lacks follow-through volume (1273 vs. prior 11135). No clear breakout structure—entry at 12718.0 is chasing the 12:45-12:50 rally without confirmation.",
+      "sentiment": "No headline information available. Volume spike at 12:45 (11135) suggests sector-wide interest, but 12:50 volume (1273) is weak, indicating fading momentum. No clear tape-driven follow-through.",
+      "macro": "NIFTY is -1.06% intraday, but late-session entries (159 mins left) require exceptional structure. The trade direction (BUY) aligns with the index’s recent rebound, but the lack of a broader tape confirmation (e.g., NIFTY holding above 25250) is a red flag.",
+      "risk": "Reward:risk of 2.5 is mathematically appealing, but target (12905.41, 3.75 ATR away) is **FEASIBLE** but tight given time left (159 mins). Stop at 12643.04 (1.5 ATR) is reasonable, but no earnings/results risk. Late-session volatility may erode gains before close."
+    },
+    "rationale": "SKIP: Late-session entry lacks tape confirmation, weak follow-through volume, and no exceptional structure to justify chasing the 12:45-12:50 rally. Feasibility is borderline (3.75 ATR in 159 mins), but risk/reward is skewed by time constraints and fading momentum. Confidence in SKIP is high (85) due to structural flaws.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
