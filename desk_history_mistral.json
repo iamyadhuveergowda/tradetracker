@@ -15530,5 +15530,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261222-130140-HDFCLIFE",
+    "signal_time": "2026-12-22T13:01:40+05:30",
+    "judged_at": "2026-12-22T13:02:18+05:30",
+    "age_min": 0.6,
+    "ticker": "HDFCLIFE",
+    "action": "SELL",
+    "entry": 582.45,
+    "stop": 585.55,
+    "target": 574.7,
+    "qty": 33,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "6e262553f1da552ba3bb85182657c16f3e66fe05",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -1.07,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 42.4 suggests oversold conditions, but the candle structure is mixed: the last 5-minute candle (13:00) closed higher (582.5) after a brief dip, indicating weak follow-through on the sell signal. The 12:55 candle showed a spike in volume (39,906) but failed to sustain momentum, printing a doji-like structure. ATR buffer (2.0677) is tight for a SELL entry, and the stop (585.55) is only 1.5 ATR away, leaving minimal room for error. The target (574.7) is 3.75 ATR away, which is a 2.5:1 reward-to-risk ratio but may not be achievable in the remaining 149 minutes (13:01-15:30) without a clear breakout or breakdown.",
+      "sentiment": "No headline information available. Volume behavior shows a spike at 12:55 (39,906) but lacks conviction; subsequent candles (13:00) printed lower volume (11,340), suggesting hesitation. Sector-wide prints are not visible in the provided data, and the sell signal lacks broad market confirmation.",
+      "macro": "The SELL action aligns with the NIFTY's -1.09% decline, but the time of day (13:01, 149 minutes to close) is late for a short setup without exceptional structure. Late-session entries require stronger confirmation, such as a clear breakdown below recent lows with volume, which is absent here.",
+      "risk": "Results risk is empty, but the stop distance (1.5 ATR) is aggressive for a SELL in a late-session environment. The target (574.7) is feasible in ATR terms (3.75 ATR), but the lack of follow-through and weak candle structure increases the risk of a false breakdown. The volatility window is tight, and the trade may not survive the remaining session without further confirmation."
+    },
+    "rationale": "HDFCLIFE's SELL setup lacks conviction due to weak candle structure, hesitation in volume follow-through, and late-session timing. The RSI (42.4) and ATR buffer (2.0677) do not justify the aggressive stop (1.5 ATR away), and the target (574.7) may not be reachable in the remaining 149 minutes without further breakdown confirmation. Defaulting to SKIP given the skepticism around late-session shorts without exceptional structure.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
