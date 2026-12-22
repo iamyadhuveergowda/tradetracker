@@ -1,14 +1,14 @@
 {
-  "signal_id": "20261222-112558-SBICARD",
-  "generated_at": "2026-12-22T11:25:58.812728+05:30",
-  "nifty_ltp": 25406.3,
+  "signal_id": "20261222-112753-SBICARD",
+  "generated_at": "2026-12-22T11:27:53.367434+05:30",
+  "nifty_ltp": 25406.5,
   "candidates": [
     {
       "ticker": "SBICARD",
       "signal": "SELL",
-      "ltp": 538.15,
-      "stop": 541.49,
-      "target": 529.8,
+      "ltp": 538.0,
+      "stop": 541.34,
+      "target": 529.65,
       "qty": 35,
       "indicators": {
         "rsi": 39.4,
@@ -183,7 +183,7 @@
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-22T11:25:59.647162+05:30"
+      "outcome_at": "2026-12-22T11:27:54.189299+05:30"
     }
   ]
 }
