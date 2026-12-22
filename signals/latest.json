@@ -1,23 +1,23 @@
 {
-  "signal_id": "20261222-121558-MARUTI",
-  "generated_at": "2026-12-22T12:15:58.436306+05:30",
-  "nifty_ltp": 25331.55,
+  "signal_id": "20261222-121759-MARUTI",
+  "generated_at": "2026-12-22T12:17:59.451182+05:30",
+  "nifty_ltp": 25347.0,
   "candidates": [
     {
       "ticker": "MARUTI",
       "signal": "BUY",
-      "ltp": 13563.0,
-      "stop": 13503.92,
-      "target": 13710.7,
+      "ltp": 13564.0,
+      "stop": 13504.92,
+      "target": 13711.7,
       "qty": 1,
       "indicators": {
         "rsi": 51.42,
         "atr": 39.3867,
         "atr_5m": 22.0659,
-        "vwap": 13578.86,
+        "vwap": 13578.77,
         "vol_ratio": 3.56
       },
-      "scout_reason": "NIFTY 50 -0.90% trending; BUY size cut 50%",
+      "scout_reason": "NIFTY 50 -0.84% trending; BUY size cut 50%",
       "candles_5m": [
         [
           "10:40",
@@ -175,15 +175,15 @@
           "12:15",
           13573.0,
           13577.0,
-          13563.0,
-          13563.0,
-          599
+          13561.0,
+          13564.0,
+          1572
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-22T12:15:59.359901+05:30"
+      "outcome_at": "2026-12-22T12:18:00.489471+05:30"
     }
   ]
 }
