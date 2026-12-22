@@ -15260,5 +15260,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261222-112558-SBICARD",
+    "signal_time": "2026-12-22T11:25:58+05:30",
+    "judged_at": "2026-12-22T11:26:23+05:30",
+    "age_min": 0.4,
+    "ticker": "SBICARD",
+    "action": "SELL",
+    "entry": 538.15,
+    "stop": 541.49,
+    "target": 529.8,
+    "qty": 35,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break below 537.00 with volume > 100k and RSI < 35",
+    "setup_hash": "e3c48e293f3686eb7b1cd10b2d043d046143baa3",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.6,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 39.4 is not oversold (typically <30 for SELL signals). Last 5m candle (11:25) shows indecision (close = low) with no follow-through. ATR buffer (1.5x ATR) stop at 541.49 is too tight for a late-session SELL; target (529.8) is 3.75x ATR away, requiring a 2.5:1 reward:risk. Candle structure lacks momentum: no clear breakdown or rejection of higher timeframe support.",
+      "sentiment": "No headline information available. Volume spike at 11:20 (111,934) was intraday but lacked follow-through; subsequent candles show fading participation. Sector-wide prints not visible in data.",
+      "macro": "NIFTY is -0.61% from spot (25406.3), but late-session SELL entries (245 mins left) require exceptional structure. Index is not in a clear downtrend; SELL signal lacks macro alignment.",
+      "risk": "Results_risk is empty. Stop distance (1.5x ATR) is aggressive for a SELL; target is feasible (3.75x ATR in 245 mins is ~1.5% move, achievable in late-session if momentum builds). However, no catalyst or tape confirmation justifies the trade."
+    },
+    "rationale": "SBICARD SELL lacks technical momentum (RSI 39.4, indecisive candle), sentiment confirmation (no volume follow-through), and macro alignment (late-session entry without index downtrend). Structure is weak for a GO; requires a breakdown below 537.00 with volume and RSI confirmation to reconsider. Feasibility is TIGHT due to stop distance and time constraints.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
