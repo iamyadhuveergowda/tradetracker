@@ -15560,5 +15560,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261222-131234-SBILIFE",
+    "signal_time": "2026-12-22T13:12:34+05:30",
+    "judged_at": "2026-12-22T13:12:57+05:30",
+    "age_min": 0.4,
+    "ticker": "SBILIFE",
+    "action": "SELL",
+    "entry": 1745.1,
+    "stop": 1755.75,
+    "target": 1718.47,
+    "qty": 11,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break below 1742.0 with follow-through volume > 10k",
+    "setup_hash": "8509fb29e00f244172e8fb61ef3838f88827806c",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -1.11,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 36.94 suggests oversold conditions, but the last 5m candle (13:10) is a doji with minimal range (1744.8-1745.3), indicating indecision. The 12:25 candle shows a strong bearish rejection (1742.9 low) but lacks follow-through. ATR buffer (7.10) is tight; stop at 1755.75 is 1.5 ATR away, but the target (1718.47) is 3.75 ATR away—unrealistic in 138 minutes. Volume spike at 13:05 (14402) was a dead-cat bounce; no fresh momentum.",
+      "sentiment": "No headline information available. Volume ratio (2.26) is elevated but not extreme; tape shows no sector-wide weakness in life insurance peers (no visible prints). Weak follow-through on the 12:25 breakdown suggests lack of conviction.",
+      "macro": "NIFTY is -1.11% but lacks late-session momentum (138 mins left). SELL aligns with index direction, but late-session shorts require a clean breakdown with volume. Current structure is choppy, not a clean setup.",
+      "risk": "Reward:risk of 2.5 is mathematically appealing, but target (1718.47) is 26.63 points away (~1.5% move) in 138 minutes—unlikely without a catalyst. Stop is 10.65 points away (0.6% move), but no clear trigger for a GO. **Results risk**: Empty (no earnings calendar conflict). **Feasibility**: TIGHT (3.75 ATR in 138 mins is aggressive)."
+    },
+    "rationale": "SBILIFE’s SELL setup lacks late-session conviction despite oversold RSI. The 12:25 breakdown failed to sustain, and the 13:10 doji signals indecision. Volume spikes are not followed by directional flow, and the target is unreachable in the timeframe without a catalyst. **SKIP** unless a break below 1742.0 with volume > 10k occurs, confirming fresh selling pressure.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
