@@ -3570,7 +3570,7 @@
     "ticker": "BRITANNIA",
     "action": "SELL",
     "qty": 4,
-    "remaining_qty": 4,
+    "remaining_qty": 0,
     "requested_qty": 4,
     "locked_margin_per_share": 955.34,
     "partial_booked": false,
@@ -3581,21 +3581,26 @@
     "open": 4780.4,
     "high": 4784.7,
     "low": 4771.5,
-    "close": 4748.4,
+    "close": 4749.2,
     "time": "11:33:17",
-    "status": "OPEN ⏳",
-    "exit_price": null,
-    "net_pnl": 0.0,
+    "status": "WIN 🟢",
+    "exit_price": 4751.57,
+    "net_pnl": 46.59,
     "rationale": "BULL: Entry 4776.6 is below VWAP (4783.34) and RSI 39.7 indicates oversold; price has made four consecutive lower closes and ATR 16.98 gives a reasonable stop‑risk (~0.5%); target 4712.9 is within expected travel (63.7 pts vs 122.7 pts) offering ~1.3% reward. BEAR: Target lies 34 pts below the session low (4747), requiring a new low; stop at 4802.07 is close to recent highs (4791.9) and could be hit on a bounce; the remaining session may not produce enough downside to breach the low. VERDICT: AP",
     "events": [
       {
         "time": "2026-12-22T11:33:17+05:30",
         "type": "ENTRY",
         "text": "PAPER SELL 4 @ ₹4776.70"
+      },
+      {
+        "time": "2026-12-22T15:10:07+05:30",
+        "type": "EXIT",
+        "text": "15:10 square-off: 4 @ ₹4751.57, net ₹46.59"
       }
     ],
     "mode": "PAPER",
-    "last_price": 4748.4,
+    "last_price": 4751.57,
     "atr": 16.9817,
     "target_booked": false,
     "breakeven_set": false,
@@ -3607,11 +3612,22 @@
     "stop_atr_mult": 1.5,
     "rvol": 2.13,
     "rule_version": "v14",
-    "entry_brokerage_remaining": 20.0,
-    "charges": {},
-    "pnl_by_date": {},
+    "entry_brokerage_remaining": 0.0,
+    "charges": {
+      "brokerage": 40.0,
+      "exchange": 1.13,
+      "sebi": 0.04,
+      "stt": 4.78,
+      "stamp": 0.57,
+      "gst": 7.41,
+      "total": 53.93
+    },
+    "pnl_by_date": {
+      "2026-12-22": 46.59
+    },
     "orders": {},
-    "breakeven_price": 4757.32
+    "breakeven_price": 4757.32,
+    "exit_time": "2026-12-22T15:10:07+05:30"
   },
   {
     "trade_id": "20261222114047-HINDALCO",
