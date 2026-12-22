@@ -1,14 +1,14 @@
 {
-  "signal_id": "20261222-110205-KOTAKBANK",
-  "generated_at": "2026-12-22T11:02:05.450520+05:30",
-  "nifty_ltp": 25452.05,
+  "signal_id": "20261222-110409-KOTAKBANK",
+  "generated_at": "2026-12-22T11:04:09.502449+05:30",
+  "nifty_ltp": 25441.75,
   "candidates": [
     {
       "ticker": "KOTAKBANK",
       "signal": "SELL",
-      "ltp": 516.85,
-      "stop": 519.43,
-      "target": 510.41,
+      "ltp": 516.65,
+      "stop": 519.23,
+      "target": 510.21,
       "qty": 74,
       "indicators": {
         "rsi": 44.92,
@@ -176,14 +176,14 @@
           516.4,
           517.0,
           516.35,
-          516.6,
-          78037
+          516.55,
+          86778
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
-      "outcome_reason": "EXHAUSTION: 4 consecutive 5‑min closes (09:25‑09:40) below entry 516.85 with no pullback; DISTRIBUTION: highest volume bar in last 6 candles at 10:50 (vol 363146) was an up candle (close 517.2 > open ",
-      "outcome_at": "2026-12-22T11:02:10.015210+05:30"
+      "outcome_reason": "DISTRIBUTION: heaviest volume bar (363146) at 10:50 showed price moving up to 517.2 and closing at 517.2, opposite to SELL direction",
+      "outcome_at": "2026-12-22T11:04:12.739104+05:30"
     }
   ]
 }
