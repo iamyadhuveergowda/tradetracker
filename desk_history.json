@@ -7389,5 +7389,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261222-133902-BHARTIARTL",
+    "signal_time": "2026-12-22T13:39:02+05:30",
+    "judged_at": "2026-12-22T13:39:27+05:30",
+    "age_min": 0.4,
+    "ticker": "BHARTIARTL",
+    "action": "SELL",
+    "entry": 1972.1,
+    "stop": 1980.88,
+    "target": 1950.16,
+    "qty": 9,
+    "verdict": "SKIP",
+    "confidence": 80,
+    "trigger": "Valid only on a break below 1966.90",
+    "setup_hash": "40afcd23c66184f603f33bcdfd04ce371e484e66",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.93,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "Micro-structure is bouncing rather than breaking down; price rallied from 1966.90 (13:10) to 1977.30 (13:30) before a modest pause at 1972.70. RSI is neutral at 47.66 and selling here front-runs breakdown support.",
+      "sentiment": "No news feed is available; judging purely from the tape, buying volume surged between 13:20 and 13:30 (over 600k aggregate volume across three bars) lifting price higher, indicating active local bid support.",
+      "macro": "While NIFTY is weak (-0.92%), the scout notes the index is intraday oversold, increasing the risk of an index mean-reversion squeeze with 111 minutes left in the session.",
+      "risk": "Target of 1950.16 demands a 3.75 ATR (21.94 points) expansion downward in just 111 minutes against recent buying interest, making the 2.5 R:R largely theoretical despite the 1.5 ATR stop at 1980.88. No results risk indicated."
+    },
+    "rationale": "SKIP. BHARTIARTL staged a volume-backed micro-reversal from 1966.90 up to 1977.30, and asking for a 3.75 ATR flush to 1950.16 into an oversold broader market with only 111 minutes remaining is an unfavorable risk-reward proposition.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
