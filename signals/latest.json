@@ -1,40 +1,24 @@
 {
-  "signal_id": "20261222-110409-KOTAKBANK",
-  "generated_at": "2026-12-22T11:04:09.502449+05:30",
-  "nifty_ltp": 25441.75,
+  "signal_id": "20261222-111144-KOTAKBANK",
+  "generated_at": "2026-12-22T11:11:44.329446+05:30",
+  "nifty_ltp": 25416.3,
   "candidates": [
     {
       "ticker": "KOTAKBANK",
       "signal": "SELL",
-      "ltp": 516.65,
-      "stop": 519.23,
-      "target": 510.21,
+      "ltp": 516.4,
+      "stop": 518.92,
+      "target": 510.11,
       "qty": 74,
       "indicators": {
-        "rsi": 44.92,
-        "atr": 1.7176,
-        "atr_5m": 0.9244,
-        "vwap": 516.69,
-        "vol_ratio": 1.63
+        "rsi": 42.75,
+        "atr": 1.677,
+        "atr_5m": 0.9116,
+        "vwap": 516.66,
+        "vol_ratio": 1.57
       },
       "scout_reason": "NIFTY BEARISH, sector BANK BEARISH",
       "candles_5m": [
-        [
-          "09:25",
-          516.35,
-          516.9,
-          515.85,
-          516.2,
-          92303
-        ],
-        [
-          "09:30",
-          516.3,
-          516.6,
-          515.2,
-          516.3,
-          116845
-        ],
         [
           "09:35",
           516.3,
@@ -176,14 +160,30 @@
           516.4,
           517.0,
           516.35,
-          516.55,
-          86778
+          516.5,
+          93802
+        ],
+        [
+          "11:05",
+          516.5,
+          517.2,
+          516.2,
+          516.35,
+          206696
+        ],
+        [
+          "11:10",
+          516.35,
+          516.4,
+          515.95,
+          516.05,
+          40695
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
-      "outcome_reason": "DISTRIBUTION: heaviest volume bar (363146) at 10:50 showed price moving up to 517.2 and closing at 517.2, opposite to SELL direction",
-      "outcome_at": "2026-12-22T11:04:12.739104+05:30"
+      "outcome_reason": "scout: omitted from LLM output",
+      "outcome_at": "2026-12-22T11:11:45.364733+05:30"
     }
   ]
 }
