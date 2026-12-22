@@ -15140,5 +15140,35 @@
     "outcome": "CLOSE",
     "outcome_r": -0.74,
     "outcome_at": "2026-12-22T01:28:05+05:30"
+  },
+  {
+    "signal_id": "20261222-110205-KOTAKBANK",
+    "signal_time": "2026-12-22T11:02:05+05:30",
+    "judged_at": "2026-12-22T11:02:32+05:30",
+    "age_min": 0.5,
+    "ticker": "KOTAKBANK",
+    "action": "SELL",
+    "entry": 516.85,
+    "stop": 519.43,
+    "target": 510.41,
+    "qty": 74,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "ef450dddddfe7af1de5aa2d3715e623570762d82",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.41,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 44.92 suggests neither overbought nor oversold conditions. The last 5-minute candle (11:00) closed near its low, but the structure lacks a clear breakout or breakdown signal. The stop distance (1.5 ATR) is tight, and the target (510.41) is 3.75 ATR away, which is a 2.5:1 reward-to-risk ratio. However, the recent candles show indecision with no decisive follow-through on momentum. The 10:50 candle (high of 517.2) failed to sustain above 517, indicating weak bullish conviction. The 11:00 candle closed lower with minimal volume (78,037), suggesting lack of conviction in the sell thesis.",
+      "sentiment": "No headline information available. Volume behavior shows elevated prints in the 10:30-10:55 range (225,565 to 363,146), but the follow-through is weak. Sector-wide (BANK) prints are not visible in the provided data, but the NIFTY tape is bearish as per the scout reason. The sell action aligns with the broader market sentiment, but the lack of volume on the 11:00 candle raises skepticism about the trade's validity.",
+      "macro": "The trade direction (SELL) aligns with the NIFTY tape being bearish, as stated in the scout reason. However, with 268 minutes remaining to the close, late-session entries require exceptional structure. The current setup lacks a clear breakout or breakdown, and the time frame is too close to the close for a high-conviction trade. Late-session entries in a bearish NIFTY are risky unless there is a strong catalyst or clear technical breakdown.",
+      "risk": "The reward-to-risk ratio of 2.5:1 is mathematically appealing, but the stop distance (1.5 ATR) is tight, and the target (510.41) may not be reachable in the remaining 268 minutes (4.5 hours) without a strong catalyst. No results risk is present. The feasibility is not marked as infeasible or tight, but the lack of a clear trigger and weak follow-through make this a high-risk setup. The trade would require a decisive breakdown below 516.35 (11:00 low) to gain validity, which is not yet observed."
+    },
+    "rationale": "The KOTAKBANK SELL setup lacks a clean technical breakdown, weak follow-through on momentum, and insufficient volume conviction. While the macro backdrop aligns with the trade direction, the time-to-close (268 minutes) and absence of a decisive signal make this a high-risk proposition. Default to SKIP unless a clear breakdown below 516.35 occurs with volume confirmation.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
