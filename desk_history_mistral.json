@@ -15380,5 +15380,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261222-114043-HINDALCO",
+    "signal_time": "2026-12-22T11:40:43+05:30",
+    "judged_at": "2026-12-22T11:41:10+05:30",
+    "age_min": 0.5,
+    "ticker": "HINDALCO",
+    "action": "SELL",
+    "entry": 917.05,
+    "stop": 921.9,
+    "target": 904.92,
+    "qty": 20,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "38e8bfcc56dfe39f3ad8224918e84c3b5a4a53c4",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.68,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 44.53 is neutral, not extreme. The last 5-minute candle (11:40) is a doji-like structure with minimal range (916.25-917.05), suggesting indecision. The 11:35 candle shows a spike in volume (107336) but failed to close below 917.0, indicating weak follow-through on the downside. ATR buffer (3.2338) is not violated by the stop (1.5 ATR away), but the target (3.75 ATR away) is tight for a late-session short. No clear momentum or breakout structure; appears to be chasing.",
+      "sentiment": "No headline information available. Volume spike at 11:35 (107336) suggests some distribution, but the lack of follow-through (close at 917.05 vs. low of 916.25) implies weak conviction. Sector-wide prints are not visible in the data, so sentiment remains ambiguous.",
+      "macro": "NIFTY is down -0.69% at 25387.0, but the time (11:40) is not ideal for late-session shorts. The index is already in a weak state, and this trade direction (short) aligns with the tape, but the lack of a clear breakout or momentum makes it risky. Late-session entries require exceptional structure, which is absent here.",
+      "risk": "Reward:risk is 2.5:1, which is decent, but the target (904.92) is only 3.75 ATR away, making it TIGHT. Stop is 1.5 ATR away (921.9), which is reasonable but not aggressive. No results risk (empty field). Feasibility is empty, but with 230 minutes left, the target is theoretically reachable if momentum picks up, though the structure does not support this expectation."
+    },
+    "rationale": "HINDALCO lacks a clean short setup at 11:40 IST. The technical structure is weak (doji-like candle, no follow-through), sentiment is ambiguous (volume spike without conviction), and the macro environment (late-session short) is not ideal. While the reward:risk is favorable, the tight target and lack of momentum make this a high-risk, low-reward proposition. Default to SKIP.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
