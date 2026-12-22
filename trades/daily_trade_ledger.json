@@ -3581,7 +3581,7 @@
     "open": 4780.4,
     "high": 4784.7,
     "low": 4771.5,
-    "close": 4761.5,
+    "close": 4763.8,
     "time": "11:33:17",
     "status": "OPEN ⏳",
     "exit_price": null,
@@ -3595,7 +3595,7 @@
       }
     ],
     "mode": "PAPER",
-    "last_price": 4761.5,
+    "last_price": 4763.8,
     "atr": 16.9817,
     "target_booked": false,
     "breakeven_set": false,
@@ -3619,7 +3619,7 @@
     "ticker": "HINDALCO",
     "action": "SELL",
     "qty": 20,
-    "remaining_qty": 20,
+    "remaining_qty": 0,
     "requested_qty": 20,
     "locked_margin_per_share": 183.44,
     "partial_booked": false,
@@ -3630,36 +3630,52 @@
     "open": 917.85,
     "high": 918.0,
     "low": 916.8,
-    "close": 921.65,
+    "close": 922.1,
     "time": "11:40:47",
-    "status": "OPEN ⏳",
-    "exit_price": null,
-    "net_pnl": 0.0,
+    "status": "LOSS 🔴",
+    "exit_price": 923.02,
+    "net_pnl": -170.07,
     "rationale": "BULL: Entry 917.05 is below VWAP (918.55) and near the session low (913.8), with RSI 44.5 indicating room to fall, heavy volume at 11:35 (107,336) suggesting absorption, and target distance 12.13 pts is well within expected travel (1.5×22.56 ≈ 33.8 pts). BEAR: Target 904.92 sits 8.9 pts below the session low, requiring a break of the low and further decline despite recent highs up to 921.6 and neutral RSI, making the move uncertain. VERDICT: APPROVED",
     "events": [
       {
         "time": "2026-12-22T11:40:47+05:30",
         "type": "ENTRY",
         "text": "PAPER SELL 20 @ ₹917.20"
+      },
+      {
+        "time": "2026-12-22T14:45:21+05:30",
+        "type": "EXIT",
+        "text": "Stop hit: 20 @ ₹923.02, net ₹-170.07"
       }
     ],
     "mode": "PAPER",
-    "last_price": 921.65,
+    "last_price": 923.02,
     "atr": 3.2338,
     "target_booked": false,
     "breakeven_set": false,
     "mfe_r": 0.773,
-    "mae_r": -0.918,
+    "mae_r": -1.01,
     "size_tag": "short_halfsize_ab",
     "size_reason": "short_halfsize",
     "vol_ratio": 2.22,
     "stop_atr_mult": 1.5,
     "rvol": 0.7,
     "rule_version": "v14",
-    "entry_brokerage_remaining": 20.0,
-    "charges": {},
-    "pnl_by_date": {},
+    "entry_brokerage_remaining": 0.0,
+    "charges": {
+      "brokerage": 40.0,
+      "exchange": 1.09,
+      "sebi": 0.04,
+      "stt": 4.59,
+      "stamp": 0.55,
+      "gst": 7.4,
+      "total": 53.67
+    },
+    "pnl_by_date": {
+      "2026-12-22": -170.07
+    },
     "orders": {},
-    "breakeven_price": 913.34
+    "breakeven_price": 913.34,
+    "exit_time": "2026-12-22T14:45:21+05:30"
   }
 ]
