@@ -7206,9 +7206,9 @@
       "risk": "Stop at 317.45 is 1.50 ATR away, while target at 312.71 requires a 3.75 ATR (3.39 pts) drop. Given NTPC's tight intraday ATR of 0.903, reaching 312.71 without first taking out 315.70 support is unfavorable."
     },
     "rationale": "NTPC shows tape selling off 317.90 highs, but the 11:15 bar rebounded off 315.70. Selling at 316.10 risks bouncing off support; skip until 315.70 breaks cleanly.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": -0.07,
+    "outcome_at": "2026-12-22T23:04:48+05:30"
   },
   {
     "signal_id": "20261222-112144-NTPC",
@@ -7236,9 +7236,9 @@
       "risk": "Stop at 266.20 is 1.51 ATR (1.25 pts) and target at 270.56 sits 3.75 ATR away. Buying into immediate overhead resistance against index headwind poses poor odds."
     },
     "rationale": "Despite heavy buy volumes, POWERGRID failed to clear 268.05 resistance and faces macro headwinds with NIFTY -0.67%. Skip unless 268.10 clears with conviction.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-22T23:04:48+05:30"
   },
   {
     "signal_id": "20261222-112144-NTPC",
@@ -7266,9 +7266,9 @@
       "risk": "Stop of 8387.31 (1.50 ATR) covers the high, but the 8235.72 target demands a 3.75 ATR (108.28 pts) move through firm 8330.00 support."
     },
     "rationale": "EICHERMOT is bound between 8330.00 support and 8387.50 resistance. Entering short at 8344.00 risks entering mid-range; skip until 8330.00 is breached.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-22T23:04:48+05:30"
   },
   {
     "signal_id": "20261222-113307-SBIN",
@@ -7296,9 +7296,9 @@
       "risk": "Target of 1058.33 sits 3.75 ATR (15.67 pts) away. With 237 minutes remaining and price failing to breach 1071.50 support, demanding a 3.75 ATR extension from inside the range is poor risk positioning."
     },
     "rationale": "SBIN SELL is a SKIP (confidence 75). Despite NIFTY down -0.61%, the stock is stuck in a 1071.50-1076.50 range with strong bids near 1072.00; shorting inside support without a break is unjustified.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-22T23:04:48+05:30"
   },
   {
     "signal_id": "20261222-113307-SBIN",
@@ -7326,9 +7326,9 @@
       "risk": "Target of 11948.88 requires a 3.75 ATR (148.88 pts) rally into market headwinds across 237 minutes. The 1.5 ATR stop at 11740.45 is vulnerable if index selling accelerates."
     },
     "rationale": "ULTRACEMCO BUY is a SKIP (confidence 80). Chasing a counter-trend long below resistance at 11815.00 against a weak NIFTY (-0.61%) offers unfavorable odds for a 3.75 ATR target.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-22T23:04:48+05:30"
   },
   {
     "signal_id": "20261222-113307-SBIN",
@@ -7356,9 +7356,9 @@
       "risk": "Target at 4712.92 is 3.75 ATR (63.68 pts) away. Expecting a massive 63-point expansion in 237 minutes from an asset currently printing 400-share bars is statistically low probability."
     },
     "rationale": "BRITANNIA SELL is a SKIP (confidence 85). Volume has entirely evaporated (431 shares at 11:30) within a tight 13-point channel; the 3.75 ATR downside target is unreachable without a catalyst.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.65,
+    "outcome_at": "2026-12-22T23:04:48+05:30"
   },
   {
     "signal_id": "20261222-113307-SBIN",
@@ -7386,9 +7386,9 @@
       "risk": "Entering at 538.05 places the entry directly into the 537.00 support shelf. The 3.75 ATR target (529.96, an 8.09 pt drop) is blocked by strong local support with 237 minutes remaining."
     },
     "rationale": "SBICARD SELL is a SKIP (confidence 80). High volume at 11:20-11:25 failed to break the 536.75 support floor, making a short entry at 538.05 poor location with severe absorption risk.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 1.06,
+    "outcome_at": "2026-12-22T23:04:48+05:30"
   },
   {
     "signal_id": "20261222-133902-BHARTIARTL",
@@ -7416,8 +7416,8 @@
       "risk": "Target of 1950.16 demands a 3.75 ATR (21.94 points) expansion downward in just 111 minutes against recent buying interest, making the 2.5 R:R largely theoretical despite the 1.5 ATR stop at 1980.88. No results risk indicated."
     },
     "rationale": "SKIP. BHARTIARTL staged a volume-backed micro-reversal from 1966.90 up to 1977.30, and asking for a 3.75 ATR flush to 1950.16 into an oversold broader market with only 111 minutes remaining is an unfavorable risk-reward proposition.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-22T23:04:48+05:30"
   }
 ]
