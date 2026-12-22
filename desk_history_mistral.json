@@ -15410,5 +15410,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261222-120428-ADANIENT",
+    "signal_time": "2026-12-22T12:04:28+05:30",
+    "judged_at": "2026-12-22T12:04:52+05:30",
+    "age_min": 0.4,
+    "ticker": "ADANIENT",
+    "action": "BUY",
+    "entry": 2266.5,
+    "stop": 2247.8,
+    "target": 2313.25,
+    "qty": 8,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break above 2275.40 with volume > 100k and RSI > 60",
+    "setup_hash": "5cf8f9e1e50b57771e6e946ff00d15150bc1c59b",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.79,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "Candle structure shows indecision: last 12 candles form a tight range (2261.5–2275.4), with no clear breakout. RSI (51.56) is neutral, and the 12:00 candle closed at its low (2265.0) with minimal follow-through. ATR buffer (12.47) suggests a 3.75 ATR target (2313.25) is ambitious in 206 minutes (~3.4 hours). Stop at 2247.8 (1.5 ATR) is reasonable but lacks conviction given the lack of momentum.",
+      "sentiment": "No headline information available. Volume spike at 11:30 (158,868) and 11:35 (102,609) suggests prior interest, but the 12:00 candle’s low-volume close (38,258) and lack of follow-through on the 11:55 breakout (2273.0 high) imply weak conviction. Sector-wide prints are not visible in the data.",
+      "macro": "NIFTY is -0.78% intraday, trending lower, and the time (12:04 IST) is not ideal for late-session entries. The trade direction (BUY) is counter to the index tape, and the remaining 206 minutes are insufficient for a meaningful reversal unless exceptional structure emerges.",
+      "risk": "Reward:risk (2.5) is mathematically attractive, but the target (2313.25) is 3.75 ATR away, requiring a 1.6% move in 206 minutes (~0.078% per 5m candle). Stop distance (1.5 ATR) is tight, and the lack of momentum or volume follow-through increases the risk of a false breakout. No results risk identified."
+    },
+    "rationale": "ADANIENT lacks a clean setup for a BUY at 2266.50. The candle structure is choppy, sentiment is weak (no volume follow-through), and the trade direction is counter to the NIFTY tape. The target is ambitious for the remaining time, and the stop lacks conviction. SKIP unless a break above 2275.40 with volume > 100k and RSI > 60 materializes, signaling renewed momentum.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
