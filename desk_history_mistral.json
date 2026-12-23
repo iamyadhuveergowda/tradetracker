@@ -15860,5 +15860,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261223-122105-TATACONSUM",
+    "signal_time": "2026-12-23T12:21:05+05:30",
+    "judged_at": "2026-12-23T12:21:27+05:30",
+    "age_min": 0.4,
+    "ticker": "TATACONSUM",
+    "action": "BUY",
+    "entry": 1136.9,
+    "stop": 1131.08,
+    "target": 1151.44,
+    "qty": 16,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break above 1138.30 with volume > 10k and RSI > 70",
+    "setup_hash": "4ac5485a7100ec16423104e8708b0bdb97139ba4",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.34,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI (63.95) is neutral, not overbought. The last 5m candle (12:20) closed at 1138.30, the high of the session, but lacks follow-through momentum. The 12:15 candle shows a bullish engulfing pattern, but the 12:20 candle is a doji with no clear breakout. ATR buffer (3.878) suggests a tight stop (1.5 ATR = 1131.08), but the target (1151.44) is 3.75 ATR away—unrealistic in 189 minutes (3.15 hours). Volume spike at 12:05 (11987) was a one-off and did not sustain momentum.",
+      "sentiment": "No headline information available. Volume behavior shows a late-session spike (12:05) but no sector-wide follow-through. The NIFTY is trending down (-0.33%), and TATACONSUM is not leading the tape; it is merely participating in a weak rally.",
+      "macro": "Trade direction (BUY) is counter to the NIFTY's intraday trend (-0.33%). Late-session entries require exceptional structure, which is absent here. The time remaining (189 minutes) is insufficient for a 3.75 ATR move (target) unless a strong catalyst emerges.",
+      "risk": "Stop distance (1.5 ATR) is reasonable, but the target is infeasible (3.75 ATR in 189 minutes). No results risk, but the lack of follow-through and weak tape alignment increase risk. Reward:risk (2.5) is misleading due to target unreachability."
+    },
+    "rationale": "SKIP: Weak late-session structure, no tape alignment, and infeasible target (3.75 ATR in 189 minutes). Requires a break above 1138.30 with volume > 10k and RSI > 70 to reconsider, but even then, the macro backdrop is unfavorable.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
