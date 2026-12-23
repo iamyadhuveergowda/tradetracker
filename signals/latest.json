@@ -1,7 +1,7 @@
 {
-  "signal_id": "20261223-132235-APOLLOHOSP",
-  "generated_at": "2026-12-23T13:22:35.894747+05:30",
-  "nifty_ltp": 25452.3,
+  "signal_id": "20261223-132438-APOLLOHOSP",
+  "generated_at": "2026-12-23T13:24:38.801844+05:30",
+  "nifty_ltp": 25452.8,
   "candidates": [
     {
       "ticker": "APOLLOHOSP",
@@ -14,7 +14,7 @@
         "rsi": 47.58,
         "atr": 32.4731,
         "atr_5m": 18.8559,
-        "vwap": 9515.24,
+        "vwap": 9515.19,
         "vol_ratio": 3.01
       },
       "scout_reason": "NIFTY NEUTRAL, sector HEALTHCARE NEUTRAL",
@@ -176,14 +176,14 @@
           9470.5,
           9485.0,
           9470.5,
-          9479.5,
-          3367
+          9482.5,
+          4126
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
-      "outcome_reason": "DISTRIBUTION: heaviest volume bar in last 6 candles at 13:05 with volume 18313 showed strong bullish price action (high 9512.5, close 9507) against the SELL direction",
-      "outcome_at": "2026-12-23T13:22:39.377243+05:30"
+      "outcome_reason": "DEBATE: BULL: Entry near recent swing low with decent 2.5:1 RR, recent down move and ATR‑based target within 4.5 ATR, no contradictory news. BEAR: Target 9357.73 lies ~69 pts below session low (9427),",
+      "outcome_at": "2026-12-23T13:24:43.445379+05:30"
     }
   ]
 }
