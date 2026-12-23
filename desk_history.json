@@ -7419,5 +7419,35 @@
     "outcome": "STOP",
     "outcome_r": -1.0,
     "outcome_at": "2026-12-22T23:04:48+05:30"
+  },
+  {
+    "signal_id": "20261223-110209-BAJAJ-AUTO",
+    "signal_time": "2026-12-23T11:02:09+05:30",
+    "judged_at": "2026-12-23T11:02:36+05:30",
+    "age_min": 0.5,
+    "ticker": "BAJAJ-AUTO",
+    "action": "BUY",
+    "entry": 10377.0,
+    "stop": 10316.8,
+    "target": 10527.51,
+    "qty": 1,
+    "verdict": "SKIP",
+    "confidence": 75,
+    "trigger": "Valid only on a confirmed breakout above 10390 with volume exceeding 8000",
+    "setup_hash": "11865e4881892eff90f20b9852129805c220e6a6",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.42,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "Price suffered a sharp selloff between 10:20 and 10:25 down to 10321 on high volume (11,488 and 8,552). While 10:55 rebounded strongly to 10376, the 11:00 candle stalled right under the 10390 morning high with volume collapsing drastically to 590. Buying here at 10377 is chasing directly into overhead supply.",
+      "sentiment": "Tape-only reading: no headline information is available. Heavy supply dumped at 10:20-10:25, and although a responsive bounce occurred at 10:55, the immediate drying up of volume on the 11:00 print indicates lack of broad buyers at current highs.",
+      "macro": "NIFTY is down -0.42% and trending lower at 25359.05. Initiating an aggressive long requiring 3.75 ATR of expansion directly opposes broad market direction.",
+      "risk": "Target distance is 3.75 ATR (150.51 points) to 10527.51, which is a massive expansion demand in 268 minutes on a counter-trend day. Stop is 1.5 ATR (10316.8), just below the swing low of 10321. Results risk is empty."
+    },
+    "rationale": "SKIP BAJAJ-AUTO at 10377. Rebound into the 10380-10390 resistance zone saw volume evaporate to 590 on the 11:00 candle, and demanding a 3.75 ATR upside move against a -0.42% falling NIFTY tape offers poor odds.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
