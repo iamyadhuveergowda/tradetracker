@@ -15710,5 +15710,35 @@
     "outcome": "STOP",
     "outcome_r": -1.0,
     "outcome_at": "2026-12-22T23:11:46+05:30"
+  },
+  {
+    "signal_id": "20261223-110209-BAJAJ-AUTO",
+    "signal_time": "2026-12-23T11:02:09+05:30",
+    "judged_at": "2026-12-23T11:02:37+05:30",
+    "age_min": 0.5,
+    "ticker": "BAJAJ-AUTO",
+    "action": "BUY",
+    "entry": 10377.0,
+    "stop": 10316.8,
+    "target": 10527.51,
+    "qty": 1,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break above 10381.0 with follow-through volume > 8000",
+    "setup_hash": "11865e4881892eff90f20b9852129805c220e6a6",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.42,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 61.87 suggests moderate bullish momentum but not overbought. The last 5m candle (11:00) closed at 10380.0, forming a bullish engulfing pattern after a consolidation phase. However, the 10377.0 entry is above the recent high of 10381.0 (11:00 candle), indicating a potential chase. ATR buffer (1.5x) is tight, and the stop (10316.8) is 1.5 ATR (~60.2 points) away, which is reasonable but leaves little room for error. The target (10527.51) is 3.75 ATR (~150.5 points) away, which is aggressive for the remaining 268 minutes (4.5 hours).",
+      "sentiment": "No headline information available. Volume behavior shows a spike in the 10:20-10:25 range (11488) but has since tapered off, with the last 5m volume (590) being unusually low. The stock is not showing strong sector-wide follow-through; the NIFTY is trending down (-0.42%), and BAJAJ-AUTO is not leading the tape.",
+      "macro": "The trade direction (BUY) is counter to the NIFTY's current trend (-0.42%). Late-session entries require exceptional structure, and this setup lacks it. The time remaining (268 minutes) is insufficient to justify a long trade in a weakening index, especially without a clear catalyst or breakout.",
+      "risk": "Reward:risk is 2.5, which is mathematically appealing but risky given the tight stop and aggressive target. The stock is not in a results period (results_risk is empty), but the lack of volume follow-through and weak macro context increase risk. Feasibility is not marked as infeasible, but the target distance (3.75 ATR) in the remaining time is tight and speculative."
+    },
+    "rationale": "BAJAJ-AUTO lacks a clean setup for a late-session BUY in a weakening NIFTY (-0.42%). The entry at 10377.0 is above recent highs and lacks volume follow-through, making it a chase. The aggressive target (10527.51) is 3.75 ATR away with only 268 minutes left, and the stop is tight (1.5 ATR). The trade direction is counter to the index trend, and the low volume in the last candle (590) signals weak participation. SKIP unless a break above 10381.0 with volume > 8000 occurs.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
