@@ -1,20 +1,20 @@
 {
-  "signal_id": "20261223-133131-SBILIFE",
-  "generated_at": "2026-12-23T13:31:31.813706+05:30",
-  "nifty_ltp": 25422.1,
+  "signal_id": "20261223-133332-SBILIFE",
+  "generated_at": "2026-12-23T13:33:32.304134+05:30",
+  "nifty_ltp": 25409.25,
   "candidates": [
     {
       "ticker": "SBILIFE",
       "signal": "SELL",
-      "ltp": 1740.0,
-      "stop": 1747.82,
-      "target": 1720.46,
+      "ltp": 1739.9,
+      "stop": 1747.72,
+      "target": 1720.36,
       "qty": 22,
       "indicators": {
         "rsi": 41.99,
         "atr": 5.2104,
         "atr_5m": 2.9973,
-        "vwap": 1744.64,
+        "vwap": 1744.62,
         "vol_ratio": 1.99
       },
       "scout_reason": "NIFTY NEUTRAL, sector LIFE INSURANCE NEUTRAL",
@@ -175,15 +175,15 @@
           "13:30",
           1740.6,
           1740.6,
-          1739.9,
-          1740.0,
-          1327
+          1739.1,
+          1739.1,
+          3117
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-23T13:31:32.532118+05:30"
+      "outcome_at": "2026-12-23T13:33:33.200866+05:30"
     }
   ]
 }
