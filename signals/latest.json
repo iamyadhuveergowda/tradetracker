@@ -1,20 +1,20 @@
 {
-  "signal_id": "20261223-110700-TCS",
-  "generated_at": "2026-12-23T11:07:00.486147+05:30",
-  "nifty_ltp": 25359.35,
+  "signal_id": "20261223-110904-TCS",
+  "generated_at": "2026-12-23T11:09:04.437436+05:30",
+  "nifty_ltp": 25366.7,
   "candidates": [
     {
       "ticker": "TCS",
       "signal": "SELL",
-      "ltp": 2507.7,
-      "stop": 2524.44,
-      "target": 2465.84,
+      "ltp": 2507.3,
+      "stop": 2524.04,
+      "target": 2465.44,
       "qty": 15,
       "indicators": {
         "rsi": 38.94,
         "atr": 11.1622,
         "atr_5m": 6.1166,
-        "vwap": 2515.07,
+        "vwap": 2515.03,
         "vol_ratio": 4.08
       },
       "scout_reason": "NIFTY BEARISH, sector IT BEARISH",
@@ -174,16 +174,16 @@
         [
           "11:05",
           2506.2,
-          2508.0,
+          2508.2,
           2505.7,
-          2507.7,
-          3052
+          2507.0,
+          6415
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-23T11:07:01.543950+05:30"
+      "outcome_at": "2026-12-23T11:09:05.406977+05:30"
     }
   ]
 }
