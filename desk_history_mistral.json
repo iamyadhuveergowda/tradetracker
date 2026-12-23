@@ -15770,5 +15770,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261223-111106-HDFCBANK",
+    "signal_time": "2026-12-23T11:11:06+05:30",
+    "judged_at": "2026-12-23T11:11:30+05:30",
+    "age_min": 0.4,
+    "ticker": "HDFCBANK",
+    "action": "SELL",
+    "entry": 856.15,
+    "stop": 861.2,
+    "target": 843.53,
+    "qty": 44,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break below 853.50 with follow-through volume > 500K",
+    "setup_hash": "13b14c4980a2394c050347b0bcea99fe69fb26d9",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.38,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 39.15 suggests oversold but not extreme. ATR buffer (3.3663) is tight; stop at 861.2 (1.5 ATR) is reasonable, but target (843.53) is 3.75 ATR away, requiring a sharp move. Last 5m candle (11:10) shows weak follow-through (close at 856.25, high 856.35) despite prior volume spikes (e.g., 10:25 spike of 641K). No clear breakout or breakdown structure; appears to be chasing.",
+      "sentiment": "No headline information available. Volume behavior shows sector-wide weakness in banks (e.g., HDFCBANK volume spikes at 10:25, 11:00), but no clear directional follow-through. Tape lacks conviction for a short entry at this juncture.",
+      "macro": "NIFTY spot at 25364.5 is bearish per scout, but late-session entries (259 mins left) require exceptional structure. Sector (BANK) is bearish, but HDFCBANK’s lack of momentum relative to broader index tape raises skepticism.",
+      "risk": "Reward:risk of 2.5 is attractive, but target feasibility is questionable: 3.75 ATR in 259 mins (≈4.3 hours) is aggressive. Stop distance (1.5 ATR) is tight, and no results risk. However, late-session shorts lack tape confirmation."
+    },
+    "rationale": "HDFCBANK short lacks clean technical structure (chasing), weak follow-through, and no tape confirmation for a late-session entry. Requires a sharper breakdown below 853.50 with volume to validate. Feasibility is TIGHT (3.75 ATR in 259 mins), and macro alignment is weak without broader index follow-through.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
