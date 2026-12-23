@@ -1,20 +1,20 @@
 {
-  "signal_id": "20261223-125110-MARUTI",
-  "generated_at": "2026-12-23T12:51:10.025197+05:30",
-  "nifty_ltp": 25439.75,
+  "signal_id": "20261223-125316-MARUTI",
+  "generated_at": "2026-12-23T12:53:16.990910+05:30",
+  "nifty_ltp": 25441.85,
   "candidates": [
     {
       "ticker": "MARUTI",
       "signal": "SELL",
-      "ltp": 13360.0,
-      "stop": 13428.93,
-      "target": 13187.67,
+      "ltp": 13362.0,
+      "stop": 13430.93,
+      "target": 13189.67,
       "qty": 2,
       "indicators": {
         "rsi": 38.43,
         "atr": 45.9535,
         "atr_5m": 20.9989,
-        "vwap": 13393.19,
+        "vwap": 13392.99,
         "vol_ratio": 2.72
       },
       "scout_reason": "NIFTY NEUTRAL, sector AUTO NEUTRAL",
@@ -174,29 +174,29 @@
         [
           "12:50",
           13348.0,
-          13360.0,
+          13362.0,
           13344.0,
           13360.0,
-          1593
+          3692
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-23T12:51:14.424609+05:30"
+      "outcome_at": "2026-12-23T12:53:20.940358+05:30"
     },
     {
       "ticker": "HEROMOTOCO",
       "signal": "SELL",
-      "ltp": 5250.0,
-      "stop": 5277.36,
-      "target": 5181.61,
+      "ltp": 5257.5,
+      "stop": 5284.86,
+      "target": 5189.11,
       "qty": 7,
       "indicators": {
         "rsi": 44.85,
         "atr": 18.2385,
         "atr_5m": 8.3212,
-        "vwap": 5260.69,
+        "vwap": 5260.51,
         "vol_ratio": 2.33
       },
       "scout_reason": "NIFTY NEUTRAL, sector AUTO NEUTRAL",
@@ -356,16 +356,16 @@
         [
           "12:50",
           5247.5,
-          5250.0,
+          5259.0,
           5247.5,
-          5249.5,
-          213
+          5255.0,
+          9175
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-23T12:51:14.424629+05:30"
+      "outcome_at": "2026-12-23T12:53:20.940377+05:30"
     }
   ]
 }
