@@ -1,20 +1,20 @@
 {
-  "signal_id": "20261223-122548-KOTAKBANK",
-  "generated_at": "2026-12-23T12:25:48.250666+05:30",
-  "nifty_ltp": 25409.85,
+  "signal_id": "20261223-122758-KOTAKBANK",
+  "generated_at": "2026-12-23T12:27:58.192730+05:30",
+  "nifty_ltp": 25409.6,
   "candidates": [
     {
       "ticker": "KOTAKBANK",
       "signal": "SELL",
-      "ltp": 509.55,
-      "stop": 512.08,
-      "target": 503.21,
+      "ltp": 509.6,
+      "stop": 512.13,
+      "target": 503.26,
       "qty": 75,
       "indicators": {
         "rsi": 43.31,
         "atr": 1.6898,
         "atr_5m": 0.922,
-        "vwap": 510.95,
+        "vwap": 510.94,
         "vol_ratio": 2.36
       },
       "scout_reason": "NIFTY NEUTRAL, sector BANK NEUTRAL",
@@ -177,13 +177,13 @@
           509.9,
           509.45,
           509.55,
-          138482
+          246649
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-23T12:25:55.196387+05:30"
+      "outcome_at": "2026-12-23T12:28:06.809981+05:30"
     },
     {
       "ticker": "AXISBANK",
@@ -196,7 +196,7 @@
         "rsi": 57.59,
         "atr": 4.4313,
         "atr_5m": 2.3541,
-        "vwap": 1401.89,
+        "vwap": 1401.91,
         "vol_ratio": 6.1
       },
       "scout_reason": "NIFTY NEUTRAL, sector BANK NEUTRAL",
@@ -357,28 +357,28 @@
           "12:25",
           1403.9,
           1404.2,
-          1403.2,
-          1403.6,
-          3828
+          1402.7,
+          1403.4,
+          25547
         ]
       ],
       "stop_floor_bound": false,
-      "outcome": "dropped_other",
-      "outcome_reason": "DISTRIBUTION: heavy volume bar at 12:20 with vol 178670 printed at high 1404.5, close 1404.0 against BUY direction.",
-      "outcome_at": "2026-12-23T12:25:55.196410+05:30"
+      "outcome": "executed",
+      "outcome_reason": "",
+      "outcome_at": "2026-12-23T12:28:06.810003+05:30"
     },
     {
       "ticker": "BAJFINANCE",
       "signal": "BUY",
-      "ltp": 1074.3,
-      "stop": 1068.45,
-      "target": 1088.93,
+      "ltp": 1074.2,
+      "stop": 1068.35,
+      "target": 1088.83,
       "qty": 35,
       "indicators": {
         "rsi": 58.66,
         "atr": 3.9008,
         "atr_5m": 2.2857,
-        "vwap": 1070.89,
+        "vwap": 1070.98,
         "vol_ratio": 3.01
       },
       "scout_reason": "NIFTY NEUTRAL, sector FINANCIAL SERVICES NEUTRAL",
@@ -538,16 +538,16 @@
         [
           "12:25",
           1074.3,
-          1074.7,
-          1073.9,
+          1074.9,
+          1073.8,
           1074.3,
-          35607
+          98221
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-23T12:25:55.196432+05:30"
+      "outcome_at": "2026-12-23T12:28:06.810012+05:30"
     }
   ]
 }
