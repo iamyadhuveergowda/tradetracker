@@ -16078,5 +16078,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261223-131830-DRREDDY",
+    "signal_time": "2026-12-23T13:18:30+05:30",
+    "judged_at": "2026-12-23T13:19:09+05:30",
+    "age_min": 0.6,
+    "ticker": "DRREDDY",
+    "action": "BUY",
+    "entry": 1338.7,
+    "stop": 1330.46,
+    "target": 1359.31,
+    "qty": 28,
+    "verdict": "SKIP",
+    "confidence": 80,
+    "trigger": "",
+    "setup_hash": "872c7a125b04249be746a027ddf1ec4ae877b45f",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.01,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 50.03 suggests neutral momentum; recent candle structure (13:10) shows a bullish engulfing pattern but lacks follow-through (13:15 candle closed flat). ATR buffer (5.4957) is tight, and the stop (1330.46) is only 1.5 ATR away, leaving minimal room for error. Volume spike at 13:10 (183822) was not sustained, indicating potential exhaustion.",
+      "sentiment": "No headline information available. Volume behavior shows sector-wide prints in PHARMA are not strongly bullish; the 13:15 candle’s lack of follow-through suggests weak conviction. Volatility ratio (3.31) is elevated but not exceptional.",
+      "macro": "NIFTY is neutral, and late-session entries (132 minutes left) require exceptional structure. The trade direction (BUY) aligns with sector sentiment but lacks alignment with the broader index tape, which is not showing clear momentum.",
+      "risk": "Reward:risk of 2.5 is mathematically appealing, but the target (1359.31) is 3.75 ATR away, which is aggressive given the time remaining (132 minutes). No results risk, but the stop distance (1.5 ATR) is too tight for intraday trading. Feasibility is not flagged, but the target is unlikely to be reached in the remaining time without a catalyst."
+    },
+    "rationale": "DRREDDY lacks a clean technical setup for a late-session BUY, with weak follow-through and tight stop placement. While the reward:risk ratio is favorable, the target is unreachable in the remaining time without a catalyst, and the trade does not align with the neutral NIFTY tape. Default to SKIP.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
