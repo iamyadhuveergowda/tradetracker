@@ -3700,7 +3700,7 @@
     "ticker": "AXISBANK",
     "action": "BUY",
     "qty": 27,
-    "remaining_qty": 27,
+    "remaining_qty": 0,
     "requested_qty": 27,
     "locked_margin_per_share": 280.74,
     "partial_booked": false,
@@ -3711,21 +3711,26 @@
     "open": 1403.0,
     "high": 1404.5,
     "low": 1402.7,
-    "close": 1402.4,
+    "close": 1401.8,
     "time": "12:28:06",
-    "status": "OPEN ⏳",
-    "exit_price": null,
-    "net_pnl": 0.0,
+    "status": "LOSS 🔴",
+    "exit_price": 1401.1,
+    "net_pnl": -130.74,
     "rationale": "BULL: entry near VWAP (1401.91) with recent upward candles (e.g., 11:40 close 1404.0) and target 16.62 points is within expected travel 23.93; BEAR: target 1420.02 sits ~12 pts above session high 1408.1 and faces resistance around 1404‑1405, making upside uncertain; VERDICT: APPROVE",
     "events": [
       {
         "time": "2026-12-23T12:28:06+05:30",
         "type": "ENTRY",
         "text": "PAPER BUY 27 @ ₹1403.70"
+      },
+      {
+        "time": "2026-12-23T15:10:16+05:30",
+        "type": "EXIT",
+        "text": "15:10 square-off: 27 @ ₹1401.10, net ₹-130.74"
       }
     ],
     "mode": "PAPER",
-    "last_price": 1402.4,
+    "last_price": 1401.1,
     "atr": 4.4313,
     "target_booked": false,
     "breakeven_set": false,
@@ -3737,11 +3742,22 @@
     "stop_atr_mult": 1.5,
     "rvol": 0.77,
     "rule_version": "v14",
-    "entry_brokerage_remaining": 20.0,
-    "charges": {},
-    "pnl_by_date": {},
+    "entry_brokerage_remaining": 0.0,
+    "charges": {
+      "brokerage": 40.0,
+      "exchange": 2.25,
+      "sebi": 0.08,
+      "stt": 9.46,
+      "stamp": 1.14,
+      "gst": 7.62,
+      "total": 60.54
+    },
+    "pnl_by_date": {
+      "2026-12-23": -130.74
+    },
     "orders": {},
-    "breakeven_price": 1406.88
+    "breakeven_price": 1406.88,
+    "exit_time": "2026-12-23T15:10:16+05:30"
   },
   {
     "trade_id": "20261223131624-JSWSTEEL",
@@ -3749,7 +3765,7 @@
     "ticker": "JSWSTEEL",
     "action": "SELL",
     "qty": 14,
-    "remaining_qty": 14,
+    "remaining_qty": 0,
     "requested_qty": 14,
     "locked_margin_per_share": 260.1,
     "partial_booked": false,
@@ -3760,21 +3776,26 @@
     "open": 1302.6,
     "high": 1303.5,
     "low": 1299.4,
-    "close": 1298.9,
+    "close": 1299.6,
     "time": "13:16:24",
-    "status": "OPEN ⏳",
-    "exit_price": null,
-    "net_pnl": 0.0,
+    "status": "LOSS 🔴",
+    "exit_price": 1300.25,
+    "net_pnl": -50.12,
     "rationale": "BULL: Entry just below VWAP (1300.3 < 1301.05) with recent bearish 5‑min candles (e.g., 13:10 close 1299.9 < open 1302.6) and ATR‑based stop 6.23 points above entry gives ~3.8R. / BEAR: Target 1284.73 is below the session low (1293.2), needing a break of strong support; remaining 113.6 min yields expected travel 15.72, barely covering the 15.57 move, and neutral RSI adds doubt. / VERDICT: APPROVE",
     "events": [
       {
         "time": "2026-12-23T13:16:24+05:30",
         "type": "ENTRY",
         "text": "PAPER SELL 14 @ ₹1300.50"
+      },
+      {
+        "time": "2026-12-23T15:10:17+05:30",
+        "type": "EXIT",
+        "text": "15:10 square-off: 14 @ ₹1300.25, net ₹-50.12"
       }
     ],
     "mode": "PAPER",
-    "last_price": 1298.9,
+    "last_price": 1300.25,
     "atr": 4.151,
     "target_booked": false,
     "breakeven_set": false,
@@ -3786,10 +3807,21 @@
     "stop_atr_mult": 1.5,
     "rvol": 0.73,
     "rule_version": "v14",
-    "entry_brokerage_remaining": 20.0,
-    "charges": {},
-    "pnl_by_date": {},
+    "entry_brokerage_remaining": 0.0,
+    "charges": {
+      "brokerage": 40.0,
+      "exchange": 1.08,
+      "sebi": 0.04,
+      "stt": 4.55,
+      "stamp": 0.55,
+      "gst": 7.4,
+      "total": 53.62
+    },
+    "pnl_by_date": {
+      "2026-12-23": -50.12
+    },
     "orders": {},
-    "breakeven_price": 1294.99
+    "breakeven_price": 1294.99,
+    "exit_time": "2026-12-23T15:10:17+05:30"
   }
 ]
