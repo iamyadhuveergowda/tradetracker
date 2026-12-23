@@ -1,20 +1,20 @@
 {
-  "signal_id": "20261223-132032-APOLLOHOSP",
-  "generated_at": "2026-12-23T13:20:32.137475+05:30",
-  "nifty_ltp": 25459.25,
+  "signal_id": "20261223-132235-APOLLOHOSP",
+  "generated_at": "2026-12-23T13:22:35.894747+05:30",
+  "nifty_ltp": 25452.3,
   "candidates": [
     {
       "ticker": "APOLLOHOSP",
       "signal": "SELL",
-      "ltp": 9473.5,
-      "stop": 9522.21,
-      "target": 9351.73,
+      "ltp": 9479.5,
+      "stop": 9528.21,
+      "target": 9357.73,
       "qty": 4,
       "indicators": {
         "rsi": 47.58,
         "atr": 32.4731,
         "atr_5m": 18.8559,
-        "vwap": 9515.59,
+        "vwap": 9515.24,
         "vol_ratio": 3.01
       },
       "scout_reason": "NIFTY NEUTRAL, sector HEALTHCARE NEUTRAL",
@@ -174,16 +174,16 @@
         [
           "13:20",
           9470.5,
-          9477.0,
+          9485.0,
           9470.5,
-          9475.5,
-          319
+          9479.5,
+          3367
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
-      "outcome_reason": "DISTRIBUTION: heaviest volume bar at 13:05 with volume 18313 showed price moving up (high 9512.5, close 9507) against the SELL direction",
-      "outcome_at": "2026-12-23T13:20:35.586777+05:30"
+      "outcome_reason": "DISTRIBUTION: heaviest volume bar in last 6 candles at 13:05 with volume 18313 showed strong bullish price action (high 9512.5, close 9507) against the SELL direction",
+      "outcome_at": "2026-12-23T13:22:39.377243+05:30"
     }
   ]
 }
