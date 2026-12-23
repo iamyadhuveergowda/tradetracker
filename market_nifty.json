@@ -1,35 +1,35 @@
 {
-  "fetched_at_ist": "2026-12-23 11:00 IST",
+  "fetched_at_ist": "2026-12-23 11:02 IST",
   "indices": [
     {
       "name": "NIFTY 50",
-      "price": 25371.45,
+      "price": 25358.45,
       "label": "BEARISH",
-      "percent": -0.37
+      "percent": -0.42
     },
     {
       "name": "NIFTY BANK",
-      "price": 62457.25,
+      "price": 62425.8,
       "label": "BEARISH",
-      "percent": -0.45
+      "percent": -0.5
     },
     {
       "name": "INDIA VIX",
-      "price": 13.34,
+      "price": 13.33,
       "label": "BEARISH",
-      "percent": -0.3
+      "percent": -0.34
     },
     {
       "name": "NIFTY IT",
-      "price": 32385.6,
+      "price": 32321.65,
       "label": "BEARISH",
-      "percent": -1.18
+      "percent": -1.37
     },
     {
       "name": "NIFTY AUTO",
-      "price": 28136.0,
+      "price": 28150.45,
       "label": "NEUTRAL",
-      "percent": 0.09
+      "percent": 0.14
     }
   ]
 }
