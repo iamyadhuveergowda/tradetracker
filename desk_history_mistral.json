@@ -16632,5 +16632,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261224-114051-ULTRACEMCO",
+    "signal_time": "2026-12-24T11:40:51+05:30",
+    "judged_at": "2026-12-24T11:41:16+05:30",
+    "age_min": 0.4,
+    "ticker": "ULTRACEMCO",
+    "action": "SELL",
+    "entry": 11727.0,
+    "stop": 11793.16,
+    "target": 11561.6,
+    "qty": 1,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "7da9c735d82b0a3fafdf1a1ea5e4b4dcde547721",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.74,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 39.18 suggests oversold conditions, but the candle structure at 11:40 (11734-11737) shows a tight range with no clear follow-through momentum. The last 5-minute candle closed near its high, but the volume spike at 11:35 (10750) lacks confirmation in the subsequent candle. ATR buffer (1.5x stop distance) is tight, and the target (11561.6) requires a 1.5% move in 230 minutes (~3.8 ATRs), which is aggressive for late-session intraday. No clean breakout or breakdown structure is visible.",
+      "sentiment": "No headline information available. Volume behavior shows a late-session spike at 11:35, but the follow-through is weak, with volume dropping to 289 in the 11:40 candle. Sector-wide prints are not visible in the data, and the tape lacks clear directional conviction.",
+      "macro": "NIFTY is down -0.74% at 25337.1, but the time of day (230 minutes to close) is late for a SELL entry. Late-session entries require exceptional structure, and this setup lacks it. The trade direction (SELL) aligns with the index tape, but the lack of momentum and weak follow-through make it risky.",
+      "risk": "Reward:risk is 2.5:1, but the target distance (3.75 ATRs) is tight for the remaining time (230 minutes). Stop distance (1.5 ATR) is reasonable, but the lack of clear momentum and weak volume follow-through increases the risk of a false breakdown. No results risk identified, but the late-session timing and weak structure weigh heavily against the trade."
+    },
+    "rationale": "SKIP: Weak late-session structure with no clear momentum or follow-through despite oversold RSI. Volume spike at 11:35 lacks confirmation, and the target requires an aggressive move in limited time. Late-session entries demand exceptional structure, which is absent here.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
