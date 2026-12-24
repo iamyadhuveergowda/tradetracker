@@ -16692,5 +16692,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261224-120222-AXISBANK",
+    "signal_time": "2026-12-24T12:02:22+05:30",
+    "judged_at": "2026-12-24T12:03:04+05:30",
+    "age_min": 0.7,
+    "ticker": "AXISBANK",
+    "action": "SELL",
+    "entry": 1394.4,
+    "stop": 1400.62,
+    "target": 1378.85,
+    "qty": 13,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "4e9f5a96f2a3b3f0603e4bc4589c1e9e854e3c47",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.83,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 46.95 suggests neither extreme overbought nor oversold conditions. The last 5-minute candle (12:00) closed near its high (1394.7), but the move from 11:45 (1394.7 open) to 12:00 (1394.7 close) lacks follow-through momentum. Volume surged at 11:55 (175711) but failed to sustain a breakout above 1397.2. ATR buffer (stop at 1400.62, ~1.5 ATR) is tight, and the target (1378.85) is 3.75 ATR away—requiring a clean breakdown for validity. Candle structure shows hesitation near recent highs, not a clean setup.",
+      "sentiment": "No headline information available. Volume behavior shows a late-morning spike (11:35-11:55) but no clear follow-through into the 12:02 signal. Sector-wide prints are not visible in the data, but the lack of sustained momentum raises skepticism about a short setup.",
+      "macro": "NIFTY is down -0.81% at 25318.0, but late-session entries (208 minutes left) require exceptional structure. A short on AXISBANK at this juncture aligns with index weakness, but the tape lacks conviction for a directional trade.",
+      "risk": "Reward:risk of 2.5 is mathematically appealing, but the stop distance (1.5 ATR) is too tight for a short in a choppy tape. Target feasibility (3.75 ATR in 208 minutes) is borderline, but the lack of follow-through momentum makes it untrustworthy. No results risk, but the trade would need a clear breakdown below 1394.4 to justify."
+    },
+    "rationale": "SKIP: AXISBANK lacks a clean short setup at 12:02 IST. The tape shows hesitation near recent highs, weak follow-through momentum, and a tight stop distance (1.5 ATR). While the reward:risk is mathematically favorable, the absence of conviction in the candle structure and volume behavior makes this a high-risk, low-probability trade. No results risk, but the late-session timing and lack of clarity in the tape outweigh the mechanics.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
