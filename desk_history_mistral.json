@@ -16362,5 +16362,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261224-111443-ITC",
+    "signal_time": "2026-12-24T11:14:43+05:30",
+    "judged_at": "2026-12-24T11:15:06+05:30",
+    "age_min": 0.4,
+    "ticker": "ITC",
+    "action": "SELL",
+    "entry": 299.4,
+    "stop": 301.14,
+    "target": 295.04,
+    "qty": 64,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "aad60dab6b91c50eee0b5e848fe1599f6a1d437e",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.68,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 42.8 suggests mild oversold conditions, but the candle structure lacks conviction for a SELL setup. The last 12 candles show a tight range (298.75-300.25) with no clear breakout or breakdown. The 11:05 candle (300.1-299.45) is a bearish candle but lacks volume follow-through (690864 vs. earlier candles like 10:15 at 249137). ATR buffer (1.1615) is tight, and the stop (301.14) is only 1.5 ATR away, making it vulnerable to a quick reversal. No clear momentum or structure for a short entry at 299.4.",
+      "sentiment": "No headline information available. Volume behavior shows a spike at 11:05 (690864) but no sustained follow-through. The tape lacks sector-wide prints or clear directional sentiment for ITC specifically.",
+      "macro": "NIFTY is down -0.70%, but the time of day (11:14, 256 minutes to close) is not ideal for late-session shorts. The index is already in a weak position, and late-session entries require exceptional structure, which is absent here.",
+      "risk": "Reward:risk is 2.51 (target 295.04, stop 301.14), but the target distance (3.75 ATR) is aggressive for the remaining time (256 minutes). Stop distance is tight (1.5 ATR), and the trade lacks a clear catalyst. No results risk, but the lack of structure makes this a high-risk setup. Feasibility is not flagged, but the trade is TIGHT given the time left."
+    },
+    "rationale": "ITC lacks a clean technical setup for a SELL at 299.4, with no momentum, weak candle structure, and no sector-wide sentiment. The macro environment (late-session, weak NIFTY) and tight stop distance further discourage the trade. SKIP despite the oversold RSI due to lack of conviction.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
