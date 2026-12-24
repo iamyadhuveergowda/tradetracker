@@ -16812,5 +16812,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261224-124408-BAJFINANCE",
+    "signal_time": "2026-12-24T12:44:08+05:30",
+    "judged_at": "2026-12-24T12:45:01+05:30",
+    "age_min": 0.9,
+    "ticker": "BAJFINANCE",
+    "action": "SELL",
+    "entry": 1076.4,
+    "stop": 1082.11,
+    "target": 1062.13,
+    "qty": 17,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break below 1075.10 with RSI < 35 and volume spike > 2x avg",
+    "setup_hash": "e2dd36e77f6d54b7f6cc16129f30fa5e0541c1e4",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.83,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI (43.34) is neutral, not oversold. Candle structure shows choppy consolidation with no clear breakout/breakdown. Last 5m candle (12:40) closed near low, but no follow-through. ATR buffer (3.8063) suggests tight stop (1.5 ATR) and target (3.75 ATR) is achievable in time, but structure lacks conviction. No momentum spike or clean setup.",
+      "sentiment": "No headline information available. Volume ratio (2.04) is elevated but not exceptional; no sector-wide prints visible in tape. Follow-through on sell signal is weak—no clear panic or forced selling.",
+      "macro": "NIFTY is -0.87% but lacks late-session urgency (166 mins left). SELL aligns with index direction, but time-of-day is poor for short entries—late-session shorts require stronger structure or catalyst.",
+      "risk": "Reward:risk (2.5) is decent, but stop distance (1.5 ATR) is tight for a short. No results risk. Feasibility is empty, but target (1062.13) is reachable in time if triggered. High false-positive risk without clearer breakdown."
+    },
+    "rationale": "BAJFINANCE SELL lacks a clean technical setup (RSI neutral, no momentum), weak follow-through on tape, and poor macro timing for a late-session short. Requires a sharper breakdown (below 1075.10) with RSI < 35 and volume spike to justify. Default to SKIP.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
