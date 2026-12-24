@@ -16332,5 +16332,35 @@
     "outcome": "CLOSE",
     "outcome_r": -0.08,
     "outcome_at": "2026-12-23T23:05:41+05:30"
+  },
+  {
+    "signal_id": "20261224-110715-NTPC",
+    "signal_time": "2026-12-24T11:07:15+05:30",
+    "judged_at": "2026-12-24T11:07:40+05:30",
+    "age_min": 0.4,
+    "ticker": "NTPC",
+    "action": "BUY",
+    "entry": 319.3,
+    "stop": 317.16,
+    "target": 324.64,
+    "qty": 60,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "aba9048b8cc537b7043a0e9b6bf5e986be14e386",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.81,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI (52.58) is neutral, not extreme. Candle structure shows choppy action with no clear breakout: last 12 candles (10:10-11:05) lack follow-through momentum. Highest close in this window was 319.85 (10:20), but price has since drifted lower. ATR buffer (1.4247) suggests tight stops, and the target (324.64) is 3.75 ATR away—unlikely to be reached in 263 minutes (4.4 hours) without a catalyst. Volume spike at 10:25 (157,024) was a dead-cat bounce; no sustained follow-through.",
+      "sentiment": "No headline information available. Volume behavior shows erratic prints with no sector-wide leadership; NTPC’s relative volume (2.05x avg) lacks conviction. Tape suggests indecision, not a structured short squeeze or breakout.",
+      "macro": "NIFTY is -0.81% intraday, but late-session entries (263 mins to close) require exceptional structure. NTPC’s action is detached from the index tape; no alignment with broader market momentum or time-of-day dynamics (e.g., no pre-close rally or breakdown).",
+      "risk": "Stop distance (1.5 ATR) is tight for a 2.5:1 reward:risk setup, especially with 3.75 ATR to target. **Feasibility: TIGHT**—target distance (324.64) is aggressive for remaining time (263 mins). No results risk, but pre-open/earnings volatility is unknowable. Late-session moves are high-risk without a clear trigger."
+    },
+    "rationale": "NTPC lacks a clean technical setup, macro alignment, or conviction in volume/sentiment. The target is **TIGHT** for 263 minutes left, and the RSI/structure suggest a choppy, non-trend environment. Default to SKIP unless a breakout above 319.85 (10:20 high) with volume confirmation materializes—even then, macro alignment is missing.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
