@@ -16902,5 +16902,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261224-125121-HINDALCO",
+    "signal_time": "2026-12-24T12:51:21+05:30",
+    "judged_at": "2026-12-24T12:51:47+05:30",
+    "age_min": 0.4,
+    "ticker": "HINDALCO",
+    "action": "BUY",
+    "entry": 920.45,
+    "stop": 916.77,
+    "target": 929.65,
+    "qty": 20,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "3d7f444145f8b7811c204f2952b08c469be45c43",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.88,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 50.43 suggests neutral momentum; ATR buffer (1.53) is tight for a late-session entry. The last 5-minute candle (12:50) is a small-bodied doji with low volume (2684), indicating indecision. No clear breakout or breakdown structure; the 920.45 entry is near the 12:50 high, suggesting a potential chase. Stop at 916.77 (3.7 ATRs away) is too far for the time remaining (159 minutes) and reward (2.5x) is not compelling given the lack of conviction in the setup.",
+      "sentiment": "No headline information available. Volume spike at 12:40 (58743) and 12:45 (76741) suggests some late-session interest, but the follow-through is weak (close at 920.0 vs. high of 920.8). Sector-wide prints are not visible in the data, and the lack of volume on the 12:50 candle (2684) implies low conviction.",
+      "macro": "NIFTY is down -0.87% at 25303.0, and the trade direction (BUY) is counterintuitive for a late-session entry in a weakening index. Late-session entries require exceptional structure, which is absent here. The time-to-close (159 minutes) is insufficient to justify a long bias in a declining tape.",
+      "risk": "Reward:risk of 2.5x is mathematically appealing, but the stop distance (1.53 ATR) is too wide for the time remaining, and the target (929.65) is not reachable in 159 minutes given the current momentum. No results risk, but the lack of follow-through and weak candle structure elevate risk. Feasibility is TIGHT due to target_distance_atr (3.83) and time constraints."
+    },
+    "rationale": "SKIP HINDALCO due to weak late-session structure, lack of follow-through, and counterintuitive index tape. The entry near the 12:50 high suggests a chase, and the reward:risk profile is not compelling given the time remaining and momentum.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
