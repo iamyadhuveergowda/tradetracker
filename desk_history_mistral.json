@@ -16512,5 +16512,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261224-112909-BRITANNIA",
+    "signal_time": "2026-12-24T11:29:09+05:30",
+    "judged_at": "2026-12-24T11:29:32+05:30",
+    "age_min": 0.4,
+    "ticker": "BRITANNIA",
+    "action": "SELL",
+    "entry": 4697.0,
+    "stop": 4720.34,
+    "target": 4638.66,
+    "qty": 4,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break below 4690.9 with follow-through volume > 15k",
+    "setup_hash": "27e80be63b8570640b8a738ba3fb5b7b209c0c26",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.7,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 35.07 suggests oversold conditions, but the last 5m candle (11:20-11:25) shows a sharp drop to 4690.9 with high volume (17553) but no clear follow-through. The 11:25 candle closed at 4697.1, failing to hold below the 4690.9 low. ATR buffer (1.5x) stop at 4720.34 is too tight for a late-session SELL; the target (4638.66) requires a 1.3% move in 241 minutes (~4 ATRs), which is aggressive for a fading structure. Candle structure lacks conviction: no lower lows or higher highs to confirm momentum.",
+      "sentiment": "No headline information available. Volume spike at 11:20-11:25 (17553) suggests forced selling, but the lack of follow-through (close at 4697.1 vs. low of 4690.9) indicates weak participation. Sector-wide prints are not visible in the data, but the NIFTY's -0.71% oversold condition aligns with the SELL thesis. However, the tape shows hesitation rather than conviction.",
+      "macro": "Late-session SELL entries require exceptional structure, especially with 241 minutes left. The NIFTY is oversold, but the time of day (11:29) is not ideal for fading moves; late-session fades (post-14:00) are higher-probability. The trade direction (SELL) aligns with the index tape, but the lack of momentum and weak follow-through reduces macro alignment.",
+      "risk": "Reward:risk of 2.5 is mathematically appealing, but the stop distance (1.5 ATR) is too tight for a SELL in this liquidity regime. Target feasibility is TIGHT: 3.75 ATR in 241 minutes (~4 ATRs) is aggressive, especially without a clear catalyst. No results risk, but the lack of follow-through increases slippage risk. Late-session fades are higher-risk due to short-covering potential."
+    },
+    "rationale": "SKIP BRITANNIA SELL due to weak follow-through on the 11:20-11:25 breakdown, lack of momentum in the last 5m candles, and aggressive target feasibility (3.75 ATR in 241 minutes). The trade requires a break below 4690.9 with sustained volume (>15k) to validate, but the current structure lacks conviction. Late-session SELLs demand exceptional tape alignment, which is absent here. Confidence in SKIP is high (85) due to the combination of technical hesitation, weak sentiment, and macro timing risks.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
