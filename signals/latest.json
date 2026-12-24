@@ -1,23 +1,23 @@
 {
-  "signal_id": "20261224-124637-DIVISLAB",
-  "generated_at": "2026-12-24T12:46:37.137536+05:30",
-  "nifty_ltp": 25333.65,
+  "signal_id": "20261224-124854-DIVISLAB",
+  "generated_at": "2026-12-24T12:48:54.110232+05:30",
+  "nifty_ltp": 25323.1,
   "candidates": [
     {
       "ticker": "DIVISLAB",
       "signal": "SELL",
-      "ltp": 12833.0,
-      "stop": 12891.61,
-      "target": 12686.49,
+      "ltp": 12835.0,
+      "stop": 12893.61,
+      "target": 12688.49,
       "qty": 1,
       "indicators": {
         "rsi": 47.6,
         "atr": 39.0701,
         "atr_5m": 18.549,
-        "vwap": 12845.01,
+        "vwap": 12844.99,
         "vol_ratio": 2.43
       },
-      "scout_reason": "NIFTY 50 -0.75% oversold for SELL; size cut 50%",
+      "scout_reason": "NIFTY 50 -0.79% oversold for SELL; size cut 50%",
       "candles_5m": [
         [
           "11:10",
@@ -174,32 +174,32 @@
         [
           "12:45",
           12828.0,
-          12840.0,
+          12841.0,
           12824.0,
-          12838.0,
-          800
+          12841.0,
+          2090
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-24T12:46:40.345236+05:30"
+      "outcome_at": "2026-12-24T12:48:57.881431+05:30"
     },
     {
       "ticker": "BAJAJ-AUTO",
       "signal": "BUY",
-      "ltp": 10383.0,
-      "stop": 10334.09,
-      "target": 10505.28,
+      "ltp": 10386.0,
+      "stop": 10337.09,
+      "target": 10508.28,
       "qty": 1,
       "indicators": {
         "rsi": 55.14,
         "atr": 32.6072,
         "atr_5m": 16.9304,
-        "vwap": 10363.04,
+        "vwap": 10363.14,
         "vol_ratio": 2.02
       },
-      "scout_reason": "NIFTY 50 -0.75% trending; BUY size cut 50%",
+      "scout_reason": "NIFTY 50 -0.79% trending; BUY size cut 50%",
       "candles_5m": [
         [
           "11:10",
@@ -358,14 +358,14 @@
           10376.0,
           10395.0,
           10370.0,
-          10395.0,
-          712
+          10386.0,
+          1501
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-24T12:46:40.345255+05:30"
+      "outcome_at": "2026-12-24T12:48:57.881451+05:30"
     }
   ]
 }
