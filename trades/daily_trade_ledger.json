@@ -3830,7 +3830,7 @@
     "ticker": "MARUTI",
     "action": "SELL",
     "qty": 1,
-    "remaining_qty": 1,
+    "remaining_qty": 0,
     "requested_qty": 1,
     "locked_margin_per_share": 2671.4,
     "partial_booked": false,
@@ -3843,19 +3843,24 @@
     "low": 13326.0,
     "close": 13220.0,
     "time": "11:27:04",
-    "status": "OPEN ⏳",
-    "exit_price": null,
-    "net_pnl": 0.0,
+    "status": "WIN 🟢",
+    "exit_price": 13226.61,
+    "net_pnl": 78.49,
     "rationale": "BULL: entry 13355 is below VWAP (13370.81) and below recent swing high (13394), RSI 44.73 shows bearish bias, and target 13189.73 is ~3.75 ATR below entry and only 56 pts above the session low (13299), making the move plausible. BEAR: target lies 109 pts below the session low and requires breaking beyond the day’s low, which is difficult; with 223 min left expected travel 327 pts, the 165 pt move is ~0.5× expected travel and the stop is only 66 pts above entry, giving a modest ~2.5:1 RR. VERDICT",
     "events": [
       {
         "time": "2026-12-24T11:27:04+05:30",
         "type": "ENTRY",
         "text": "PAPER SELL 1 @ ₹13357.00"
+      },
+      {
+        "time": "2026-12-24T15:10:50+05:30",
+        "type": "EXIT",
+        "text": "15:10 square-off: 1 @ ₹13226.61, net ₹78.49"
       }
     ],
     "mode": "PAPER",
-    "last_price": 13220.0,
+    "last_price": 13226.61,
     "atr": 44.0732,
     "target_booked": false,
     "breakeven_set": false,
@@ -3867,11 +3872,22 @@
     "stop_atr_mult": 1.5,
     "rvol": 0.76,
     "rule_version": "v14",
-    "entry_brokerage_remaining": 20.0,
-    "charges": {},
-    "pnl_by_date": {},
+    "entry_brokerage_remaining": 0.0,
+    "charges": {
+      "brokerage": 40.0,
+      "exchange": 0.79,
+      "sebi": 0.03,
+      "stt": 3.34,
+      "stamp": 0.4,
+      "gst": 7.35,
+      "total": 51.9
+    },
+    "pnl_by_date": {
+      "2026-12-24": 78.49
+    },
     "orders": {},
-    "breakeven_price": 13305.1
+    "breakeven_price": 13305.1,
+    "exit_time": "2026-12-24T15:10:50+05:30"
   },
   {
     "trade_id": "20261224113114-TCS",
@@ -3879,7 +3895,7 @@
     "ticker": "TCS",
     "action": "SELL",
     "qty": 7,
-    "remaining_qty": 7,
+    "remaining_qty": 0,
     "requested_qty": 7,
     "locked_margin_per_share": 496.64,
     "partial_booked": false,
@@ -3890,21 +3906,26 @@
     "open": 2490.0,
     "high": 2491.0,
     "low": 2484.0,
-    "close": 2475.2,
+    "close": 2473.5,
     "time": "11:31:14",
-    "status": "OPEN ⏳",
-    "exit_price": null,
-    "net_pnl": 0.0,
+    "status": "WIN 🟢",
+    "exit_price": 2474.74,
+    "net_pnl": 5.9,
     "rationale": "BULL: entry 2483.2 is below VWAP (2489.45) and near the session low, aligning with a down‑trend in a -0.74% Nifty environment; target 33.5 pts down is within the expected travel of 65.2 pts. BEAR: target 2449.68 sits ~27 pts below the day low (2476.4) with no strong negative catalyst, risking a stall before breaking this support. VERDICT: APPROVE",
     "events": [
       {
         "time": "2026-12-24T11:31:14+05:30",
         "type": "ENTRY",
         "text": "PAPER SELL 7 @ ₹2483.20"
+      },
+      {
+        "time": "2026-12-24T15:10:50+05:30",
+        "type": "EXIT",
+        "text": "15:10 square-off: 7 @ ₹2474.74, net ₹5.90"
       }
     ],
     "mode": "PAPER",
-    "last_price": 2475.2,
+    "last_price": 2474.74,
     "atr": 8.9395,
     "target_booked": false,
     "breakeven_set": false,
@@ -3916,10 +3937,21 @@
     "stop_atr_mult": 1.5,
     "rvol": 0.66,
     "rule_version": "v14",
-    "entry_brokerage_remaining": 20.0,
-    "charges": {},
-    "pnl_by_date": {},
+    "entry_brokerage_remaining": 0.0,
+    "charges": {
+      "brokerage": 40.0,
+      "exchange": 1.03,
+      "sebi": 0.03,
+      "stt": 4.35,
+      "stamp": 0.52,
+      "gst": 7.39,
+      "total": 53.32
+    },
+    "pnl_by_date": {
+      "2026-12-24": 5.9
+    },
     "orders": {},
-    "breakeven_price": 2471.09
+    "breakeven_price": 2471.09,
+    "exit_time": "2026-12-24T15:10:50+05:30"
   }
 ]
