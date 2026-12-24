@@ -17112,5 +17112,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261224-134841-HDFCLIFE",
+    "signal_time": "2026-12-24T13:48:41+05:30",
+    "judged_at": "2026-12-24T13:49:04+05:30",
+    "age_min": 0.4,
+    "ticker": "HDFCLIFE",
+    "action": "SELL",
+    "entry": 586.45,
+    "stop": 589.39,
+    "target": 579.09,
+    "qty": 32,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break below 585.00 with volume > 15k and RSI < 35",
+    "setup_hash": "557f85659cf67aec3ff90868b18930a2cf5703bd",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.93,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "Candle structure shows a late-session breakdown with a 13:45 candle closing at 586.20 after a 585.00 low, but the RSI (38.09) is not yet oversold. The 13:40 candle's close (585.35) is near the stop (589.39), and the 13:45 candle's volume (4783) is low compared to the 13:40 spike (12506). The setup lacks a clean momentum reversal; the sell action is chasing the decline without a clear trigger.",
+      "sentiment": "No headline information available. Volume behavior shows a late-session surge in the 13:20-13:40 window, but the 13:45 candle's volume drop suggests fading momentum. Sector-wide prints are not visible in the data, but the NIFTY's -0.94% oversold condition is not reflected in HDFC Life's tape.",
+      "macro": "The SELL direction aligns with the NIFTY's late-session weakness, but the time-to-close (102 minutes) is insufficient for a meaningful move to the target (579.09) without a stronger catalyst. Late-session entries require exceptional structure, which is absent here.",
+      "risk": "Reward:risk is 2.5, but the stop distance (1.5 ATR) is too tight for the current volatility (ATR: 1.9626). The target distance (3.75 ATR) is feasible in time, but the lack of a clean breakdown and low volume on the 13:45 candle increases slippage risk. No results risk is present."
+    },
+    "rationale": "HDFC Life's SELL setup lacks a clean breakdown candle and momentum confirmation. The late-session volume spike is not sustained, and the RSI is not yet oversold. The trade is chasing the decline without a high-probability trigger, and the stop is too close to the current price. SKIP unless a break below 585.00 with volume > 15k and RSI < 35 occurs.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
