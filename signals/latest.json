@@ -1,23 +1,23 @@
 {
-  "signal_id": "20261224-112053-MARUTI",
-  "generated_at": "2026-12-24T11:20:53.206221+05:30",
-  "nifty_ltp": 25339.3,
+  "signal_id": "20261224-112256-MARUTI",
+  "generated_at": "2026-12-24T11:22:56.785623+05:30",
+  "nifty_ltp": 25349.15,
   "candidates": [
     {
       "ticker": "MARUTI",
       "signal": "SELL",
-      "ltp": 13341.0,
-      "stop": 13407.11,
-      "target": 13175.73,
+      "ltp": 13351.0,
+      "stop": 13417.11,
+      "target": 13185.73,
       "qty": 1,
       "indicators": {
         "rsi": 44.73,
         "atr": 44.0732,
         "atr_5m": 23.7522,
-        "vwap": 13371.22,
+        "vwap": 13370.97,
         "vol_ratio": 1.69
       },
-      "scout_reason": "NIFTY 50 -0.73% oversold for SELL; size cut 50%",
+      "scout_reason": "NIFTY 50 -0.69% oversold for SELL; size cut 50%",
       "candles_5m": [
         [
           "09:45",
@@ -174,32 +174,32 @@
         [
           "11:20",
           13339.0,
-          13345.0,
+          13357.0,
           13339.0,
-          13341.0,
-          440
+          13356.0,
+          2406
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-24T11:20:55.908899+05:30"
+      "outcome_at": "2026-12-24T11:23:00.239083+05:30"
     },
     {
       "ticker": "HINDUNILVR",
       "signal": "SELL",
-      "ltp": 2138.6,
-      "stop": 2151.71,
-      "target": 2105.81,
+      "ltp": 2140.1,
+      "stop": 2153.21,
+      "target": 2107.31,
       "qty": 8,
       "indicators": {
         "rsi": 35.22,
         "atr": 8.7433,
         "atr_5m": 4.4975,
-        "vwap": 2144.9,
+        "vwap": 2144.89,
         "vol_ratio": 2.64
       },
-      "scout_reason": "NIFTY 50 -0.73% oversold for SELL; size cut 50%",
+      "scout_reason": "NIFTY 50 -0.69% oversold for SELL; size cut 50%",
       "candles_5m": [
         [
           "09:45",
@@ -356,16 +356,16 @@
         [
           "11:20",
           2136.9,
-          2139.0,
+          2140.9,
           2136.9,
-          2139.0,
-          541
+          2140.9,
+          2822
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-24T11:20:55.908918+05:30"
+      "outcome_at": "2026-12-24T11:23:00.239102+05:30"
     }
   ]
 }
