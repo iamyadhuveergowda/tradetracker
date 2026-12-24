@@ -1,23 +1,23 @@
 {
-  "signal_id": "20261224-135041-HINDALCO",
-  "generated_at": "2026-12-24T13:50:41.791116+05:30",
-  "nifty_ltp": 25282.8,
+  "signal_id": "20261224-135245-HINDALCO",
+  "generated_at": "2026-12-24T13:52:45.712720+05:30",
+  "nifty_ltp": 25281.0,
   "candidates": [
     {
       "ticker": "HINDALCO",
       "signal": "BUY",
-      "ltp": 920.95,
-      "stop": 917.27,
-      "target": 930.16,
+      "ltp": 920.75,
+      "stop": 917.07,
+      "target": 929.96,
       "qty": 20,
       "indicators": {
         "rsi": 50.88,
         "atr": 2.2285,
         "atr_5m": 1.2795,
-        "vwap": 920.11,
+        "vwap": 920.12,
         "vol_ratio": 3.1
       },
-      "scout_reason": "NIFTY 50 -0.95% trending; BUY size cut 50%",
+      "scout_reason": "NIFTY 50 -0.96% trending; BUY size cut 50%",
       "candles_5m": [
         [
           "12:15",
@@ -174,16 +174,16 @@
         [
           "13:50",
           920.8,
-          920.95,
-          920.45,
-          920.5,
-          1091
+          921.2,
+          920.4,
+          920.6,
+          22243
         ]
       ],
       "stop_floor_bound": true,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-24T13:50:46.436034+05:30"
+      "outcome_at": "2026-12-24T13:52:46.777452+05:30"
     }
   ]
 }
