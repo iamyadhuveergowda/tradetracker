@@ -1,15 +1,15 @@
 {
-  "fetched_at_ist": "2026-12-24 15:17 IST",
+  "fetched_at_ist": "2026-12-24 15:20 IST",
   "indices": [
     {
       "name": "NIFTY 50",
-      "price": 25272.75,
+      "price": 25269.5,
       "label": "BEARISH",
-      "percent": -0.99
+      "percent": -1.0
     },
     {
       "name": "NIFTY BANK",
-      "price": 62964.25,
+      "price": 62964.85,
       "label": "NEUTRAL",
       "percent": -0.04
     },
@@ -21,15 +21,15 @@
     },
     {
       "name": "NIFTY IT",
-      "price": 31559.75,
+      "price": 31543.35,
       "label": "BEARISH",
-      "percent": -2.45
+      "percent": -2.5
     },
     {
       "name": "NIFTY AUTO",
-      "price": 27960.75,
+      "price": 27953.7,
       "label": "BEARISH",
-      "percent": -1.49
+      "percent": -1.51
     }
   ]
 }
