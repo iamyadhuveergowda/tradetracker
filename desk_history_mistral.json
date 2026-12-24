@@ -17082,5 +17082,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261224-134343-LT",
+    "signal_time": "2026-12-24T13:43:43+05:30",
+    "judged_at": "2026-12-24T13:44:19+05:30",
+    "age_min": 0.6,
+    "ticker": "DIVISLAB",
+    "action": "BUY",
+    "entry": 12874.0,
+    "stop": 12817.33,
+    "target": 13015.68,
+    "qty": 1,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "1ebf1e17f248e19a28efaca9a7450f9ec25f283c",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.99,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 63.94 suggests moderate overbought conditions, not extreme. Candle structure shows a late-session pullback from 13:10 high (12875.0) to current entry (12874.0), with weak follow-through (13:40 candle closed at 12874.0, barely above entry). Volume spike at 13:10 (7888) suggests a prior short squeeze or profit-taking, but subsequent candles lack conviction (volumes < 5000). ATR buffer (1.5x) stop is tight for a late-session entry, and target (13015.68) requires a 1.1% move in 107 minutes (~1.03%/hour), which is aggressive for a stock with no clear momentum tailwind.",
+      "sentiment": "No headline information available. Volume behavior shows a lack of sustained follow-through post-13:10 spike; sector-wide prints are not visible in the data. The 2.58x volume ratio (vs. 5m avg) at entry is not exceptional and does not confirm a structural breakout.",
+      "macro": "NIFTY is trending lower (-0.99% from open), and late-session entries require exceptional structure to align with index tape. This BUY action is counterintuitive to the broader market direction at this juncture (107 minutes to close).",
+      "risk": "Reward:risk of 2.5 is mathematically appealing but ignores time decay and macro context. Stop distance (1.5x ATR) is too close for a late-session trade, and target feasibility is TIGHT (3.75x ATR in 107 minutes). No results risk, but the lack of follow-through and weak candle structure elevate execution risk. Feasibility is not flagged as INFEASIBLE, but the trade’s alignment with the index tape and time of day is poor."
+    },
+    "rationale": "SKIP: Late-session BUY on DIVISLAB lacks structural conviction despite moderate RSI and a 2.5x reward:risk ratio. Weak candle follow-through, poor macro alignment with NIFTY’s downtrend, and tight stop/target distances in the final 107 minutes make this a high-risk, low-probability setup. No meaningful trigger exists in-session to justify overriding these structural flaws.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
