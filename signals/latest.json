@@ -1,23 +1,23 @@
 {
-  "signal_id": "20261224-133659-RELIANCE",
-  "generated_at": "2026-12-24T13:36:59.565880+05:30",
-  "nifty_ltp": 25282.05,
+  "signal_id": "20261224-133915-RELIANCE",
+  "generated_at": "2026-12-24T13:39:15.476055+05:30",
+  "nifty_ltp": 25277.45,
   "candidates": [
     {
       "ticker": "RELIANCE",
       "signal": "SELL",
-      "ltp": 1225.1,
-      "stop": 1230.0,
-      "target": 1212.85,
+      "ltp": 1225.0,
+      "stop": 1229.9,
+      "target": 1212.75,
       "qty": 15,
       "indicators": {
         "rsi": 42.86,
         "atr": 2.8417,
         "atr_5m": 1.6354,
-        "vwap": 1228.16,
+        "vwap": 1228.12,
         "vol_ratio": 1.83
       },
-      "scout_reason": "NIFTY 50 -0.96% oversold for SELL; size cut 50%",
+      "scout_reason": "NIFTY 50 -0.97% oversold for SELL; size cut 50%",
       "candles_5m": [
         [
           "12:00",
@@ -176,21 +176,21 @@
           1224.8,
           1226.1,
           1224.7,
-          1225.1,
-          85912
+          1225.0,
+          148378
         ]
       ],
       "stop_floor_bound": true,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-24T13:37:05.858002+05:30"
+      "outcome_at": "2026-12-24T13:39:23.435704+05:30"
     },
     {
       "ticker": "TATASTEEL",
       "signal": "SELL",
-      "ltp": 158.46,
-      "stop": 159.09,
-      "target": 156.88,
+      "ltp": 158.55,
+      "stop": 159.18,
+      "target": 156.96,
       "qty": 121,
       "indicators": {
         "rsi": 40.44,
@@ -199,7 +199,7 @@
         "vwap": 159.09,
         "vol_ratio": 1.85
       },
-      "scout_reason": "NIFTY 50 -0.96% oversold for SELL; size cut 50%",
+      "scout_reason": "NIFTY 50 -0.97% oversold for SELL; size cut 50%",
       "candles_5m": [
         [
           "12:00",
@@ -358,30 +358,30 @@
           158.53,
           158.6,
           158.46,
-          158.47,
-          24023
+          158.52,
+          63038
         ]
       ],
       "stop_floor_bound": true,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-24T13:37:05.858022+05:30"
+      "outcome_at": "2026-12-24T13:39:23.435724+05:30"
     },
     {
       "ticker": "BAJAJFINSV",
       "signal": "SELL",
-      "ltp": 1814.5,
-      "stop": 1821.76,
-      "target": 1796.36,
+      "ltp": 1813.5,
+      "stop": 1820.75,
+      "target": 1795.37,
       "qty": 10,
       "indicators": {
         "rsi": 38.83,
         "atr": 4.227,
         "atr_5m": 2.6466,
-        "vwap": 1818.77,
+        "vwap": 1818.58,
         "vol_ratio": 2.41
       },
-      "scout_reason": "NIFTY 50 -0.96% oversold for SELL; size cut 50%",
+      "scout_reason": "NIFTY 50 -0.97% oversold for SELL; size cut 50%",
       "candles_5m": [
         [
           "12:00",
@@ -538,16 +538,16 @@
         [
           "13:35",
           1813.4,
-          1814.9,
-          1812.9,
-          1814.5,
-          776
+          1815.0,
+          1812.8,
+          1813.6,
+          7551
         ]
       ],
       "stop_floor_bound": true,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-24T13:37:05.858030+05:30"
+      "outcome_at": "2026-12-24T13:39:23.435731+05:30"
     }
   ]
 }
