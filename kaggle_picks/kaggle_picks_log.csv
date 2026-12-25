@@ -61,3 +61,5 @@ pick_date,market,ticker,yf_symbol,ref_price,stop,target,watch_level,score,reason
 2026-12-23,NIFTY,BEL,BEL.NS,423.95,410.98,456.39,430.85,6,above 50d MA; 20d return +7.6%; RSI 62 strong; near 20d high; ATR 2.1% alive,8.65,62.2,0.0763,0.0208,LOSS,2026-12-24,-1.0,1
 2026-12-24,NIFTY,CIPLA,CIPLA.NS,1536.6,1479.51,1679.31,1594.9,6,above 50d MA; 20d return +9.2%; RSI 65 strong; near 20d high; ATR 2.4% alive,38.06,64.8,0.0916,0.0242,PENDING,,,1
 2026-12-24,NIFTY,DIVISLAB,DIVISLAB.NS,12929.0,12510.93,13974.18,13040.0,6,above 50d MA; 20d return +10.0%; RSI 68 strong; near 20d high; ATR 2.2% alive,278.71,68.0,0.0999,0.022,PENDING,,,1
+2026-12-25,NIFTY,DIVISLAB,DIVISLAB.NS,12929.0,12510.93,13974.18,13040.0,6,above 50d MA; 20d return +11.2%; RSI 69 strong; near 20d high; ATR 2.2% alive,278.71,68.6,0.1116,0.0216,,,,0
+2026-12-25,NIFTY,SUNPHARMA,SUNPHARMA.NS,2130.5,2062.07,2301.58,2182.2,5,above 50d MA; 20d return +11.2%; RSI 70 strong; ATR 2.1% alive,45.62,69.7,0.1121,0.0214,,,,0
