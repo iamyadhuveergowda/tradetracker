@@ -1,20 +1,20 @@
 {
-  "signal_id": "20261228-131645-DRREDDY",
-  "generated_at": "2026-12-28T13:16:45.759950+05:30",
-  "nifty_ltp": 25305.45,
+  "signal_id": "20261228-131937-DRREDDY",
+  "generated_at": "2026-12-28T13:19:37.542931+05:30",
+  "nifty_ltp": 25306.45,
   "candidates": [
     {
       "ticker": "DRREDDY",
       "signal": "BUY",
-      "ltp": 1352.0,
-      "stop": 1342.28,
-      "target": 1376.29,
+      "ltp": 1352.3,
+      "stop": 1342.58,
+      "target": 1376.59,
       "qty": 28,
       "indicators": {
         "rsi": 52.17,
         "atr": 6.4786,
         "atr_5m": 3.0564,
-        "vwap": 1350.82,
+        "vwap": 1350.83,
         "vol_ratio": 2.66
       },
       "scout_reason": "NIFTY NEUTRAL, sector PHARMA NEUTRAL",
@@ -174,16 +174,16 @@
         [
           "13:15",
           1352.3,
-          1352.5,
-          1351.6,
-          1352.0,
-          4900
+          1353.0,
+          1351.5,
+          1352.3,
+          26433
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-28T13:16:46.647429+05:30"
+      "outcome_at": "2026-12-28T13:19:40.111462+05:30"
     }
   ]
 }
