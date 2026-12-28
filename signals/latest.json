@@ -1,14 +1,14 @@
 {
-  "signal_id": "20261228-115238-APOLLOHOSP",
-  "generated_at": "2026-12-28T11:52:38.277483+05:30",
-  "nifty_ltp": 25339.2,
+  "signal_id": "20261228-115431-APOLLOHOSP",
+  "generated_at": "2026-12-28T11:54:31.968452+05:30",
+  "nifty_ltp": 25333.0,
   "candidates": [
     {
       "ticker": "APOLLOHOSP",
       "signal": "BUY",
-      "ltp": 9515.5,
-      "stop": 9465.88,
-      "target": 9639.56,
+      "ltp": 9514.5,
+      "stop": 9464.88,
+      "target": 9638.56,
       "qty": 4,
       "indicators": {
         "rsi": 54.15,
@@ -183,7 +183,7 @@
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-28T11:52:39.283380+05:30"
+      "outcome_at": "2026-12-28T11:54:33.279439+05:30"
     }
   ]
 }
