@@ -17236,5 +17236,37 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261228-114739-TATACONSUM",
+    "signal_time": "2026-12-28T11:47:39+05:30",
+    "judged_at": "2026-12-28T11:48:06+05:30",
+    "age_min": 0.5,
+    "ticker": "TATACONSUM",
+    "action": "SELL",
+    "entry": 1127.3,
+    "stop": 1133.69,
+    "target": 1111.32,
+    "qty": 34,
+    "verdict": "SKIP",
+    "confidence": null,
+    "filter": "SELL_FILTER_REGIME",
+    "raw_verdict": null,
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.23,
+    "setup_hash": "7703bfac2c41d83e0239f0926bde6c1d75c9c5d5",
+    "trigger": "",
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "",
+      "sentiment": "",
+      "macro": "",
+      "risk": "SELL filtered: NIFTY 50 day +0.23% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
+    },
+    "rationale": "SELL filtered: NIFTY 50 day +0.23% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
