@@ -1,20 +1,20 @@
 {
-  "signal_id": "20261228-133654-TECHM",
-  "generated_at": "2026-12-28T13:36:54.781903+05:30",
-  "nifty_ltp": 25307.0,
+  "signal_id": "20261228-133856-TECHM",
+  "generated_at": "2026-12-28T13:38:56.546739+05:30",
+  "nifty_ltp": 25294.85,
   "candidates": [
     {
       "ticker": "TECHM",
       "signal": "BUY",
-      "ltp": 898.3,
-      "stop": 892.63,
-      "target": 912.48,
+      "ltp": 897.45,
+      "stop": 891.78,
+      "target": 911.63,
       "qty": 42,
       "indicators": {
         "rsi": 58.59,
         "atr": 3.7825,
         "atr_5m": 1.8601,
-        "vwap": 893.91,
+        "vwap": 893.99,
         "vol_ratio": 1.79
       },
       "scout_reason": "NIFTY NEUTRAL, sector IT NEUTRAL",
@@ -175,28 +175,28 @@
           "13:35",
           898.1,
           898.75,
-          897.6,
-          898.3,
-          9888
+          897.25,
+          897.3,
+          78755
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-28T13:36:56.095552+05:30"
+      "outcome_at": "2026-12-28T13:39:00.210450+05:30"
     },
     {
       "ticker": "HEROMOTOCO",
       "signal": "SELL",
-      "ltp": 5196.5,
-      "stop": 5219.41,
-      "target": 5139.22,
+      "ltp": 5195.5,
+      "stop": 5218.41,
+      "target": 5138.22,
       "qty": 7,
       "indicators": {
         "rsi": 45.77,
         "atr": 15.2738,
         "atr_5m": 8.2904,
-        "vwap": 5201.04,
+        "vwap": 5201.03,
         "vol_ratio": 3.39
       },
       "scout_reason": "NIFTY NEUTRAL, sector AUTO NEUTRAL",
@@ -358,14 +358,14 @@
           5195.0,
           5200.0,
           5195.0,
-          5196.0,
-          724
+          5195.5,
+          968
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-28T13:36:56.095590+05:30"
+      "outcome_at": "2026-12-28T13:39:00.210469+05:30"
     }
   ]
 }
