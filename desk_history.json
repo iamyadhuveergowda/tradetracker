@@ -7861,5 +7861,37 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261228-113440-BRITANNIA",
+    "signal_time": "2026-12-28T11:34:40+05:30",
+    "judged_at": "2026-12-28T11:35:02+05:30",
+    "age_min": 0.4,
+    "ticker": "BRITANNIA",
+    "action": "SELL",
+    "entry": 4635.3,
+    "stop": 4659.08,
+    "target": 4575.86,
+    "qty": 4,
+    "verdict": "SKIP",
+    "confidence": null,
+    "filter": "SELL_FILTER_REGIME",
+    "raw_verdict": null,
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.28,
+    "setup_hash": "f5438fa4f34d4bd3c1b1955242a21e480e6bba05",
+    "trigger": "",
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "",
+      "sentiment": "",
+      "macro": "",
+      "risk": "SELL filtered: NIFTY 50 day +0.28% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
+    },
+    "rationale": "SELL filtered: NIFTY 50 day +0.28% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
