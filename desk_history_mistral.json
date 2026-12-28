@@ -17484,5 +17484,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261228-123148-HDFCLIFE",
+    "signal_time": "2026-12-28T12:31:48+05:30",
+    "judged_at": "2026-12-28T12:32:13+05:30",
+    "age_min": 0.4,
+    "ticker": "HDFCLIFE",
+    "action": "BUY",
+    "entry": 586.75,
+    "stop": 583.13,
+    "target": 595.81,
+    "qty": 65,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "49dea5d4e26ef7686e30d2c8ebcd2e05b0f41376",
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.02,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 54.72 is neutral, not extreme. Candle structure shows choppy action with no clear breakout momentum: last 12 candles (11:35-12:30) exhibit tight ranges (584.8-588.9) and lack of follow-through. ATR buffer (2.4165) is not being tested meaningfully; entry at 586.75 is near the 12:30 close (586.85), suggesting a late-session entry without a fresh impulse. Volume spike at 11:40 (122,350) was not followed by sustained momentum.",
+      "sentiment": "No headline information available. Volume behavior shows a brief surge at 11:40 with no sector-wide follow-through; LIFE INSURANCE sector is labeled NEUTRAL, and the tape lacks directional conviction. No clear institutional or retail participation visible in the last 12 candles.",
+      "macro": "NIFTY is labeled NEUTRAL, and the trade direction (BUY) does not align with the late-session context (179 minutes to close). Late-session entries require exceptional structure or a clear index tailwind, neither of which is present here. The trade risks being a 'chase' if NIFTY drifts lower.",
+      "risk": "Reward:risk of 2.5 is mathematically appealing, but the target (595.81) is 3.75 ATR away, requiring a sharp move in 179 minutes (≈2.95 minutes per ATR). Feasibility is TIGHT given the timeframe and lack of momentum. Stop distance (1.5 ATR) is reasonable, but the absence of a clear catalyst or follow-through increases the risk of a false break. No results risk, but the lack of sector/tape alignment is a significant drawback."
+    },
+    "rationale": "HDFCLIFE BUY at 586.75 lacks a clean technical setup, sector conviction, or macro alignment for a late-session entry. The trade is SKIPPED due to choppy tape, no follow-through momentum, and insufficient time-to-target in a NEUTRAL NIFTY environment. Confidence in the SKIP is high (85) given the structural weaknesses.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
