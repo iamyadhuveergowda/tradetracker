@@ -17454,5 +17454,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261228-122123-TECHM",
+    "signal_time": "2026-12-28T12:21:23+05:30",
+    "judged_at": "2026-12-28T12:21:52+05:30",
+    "age_min": 0.5,
+    "ticker": "TECHM",
+    "action": "BUY",
+    "entry": 894.0,
+    "stop": 888.0,
+    "target": 908.99,
+    "qty": 42,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "df80faf27b1876e3f59a8816a0a00d2a60228bb6",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.03,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI (51.97) is neutral, not extreme. Candle structure shows a choppy tape with no clear breakout or breakdown; last 5m candle (12:20) is a small-bodied doji-like candle with low volume (2646), indicating indecision. No momentum spike or ATR buffer violation to justify a late-session entry. The target (908.99) is 3.75 ATR away, but the lack of follow-through volume (vol_ratio: 2.06) and weak candle structure make this a speculative setup.",
+      "sentiment": "No headline information available. Volume behavior is inconsistent: earlier spikes (e.g., 11:30, 12:10) suggest some interest, but the last 12 candles show no sector-wide follow-through or clear directional bias. The IT sector remains neutral per scout reason, and TECHM is not leading the tape.",
+      "macro": "NIFTY is neutral, and the time of day (12:21 IST, 189 minutes to close) is not ideal for late-session entries. The trade direction (BUY) lacks alignment with the broader index tape, which shows no clear trend or momentum. Late-session entries require exceptional structure, which is absent here.",
+      "risk": "Reward:risk is 2.5, which is mathematically attractive, but the stop distance (1.5 ATR) is tight given the lack of conviction in the setup. The target (908.99) is reachable in time (189 minutes), but the feasibility is not explicitly flagged as INFEASIBLE or TIGHT, though the structure weakens the case. No results risk is present, but the absence of a clear catalyst makes this a high-risk trade for minimal edge."
+    },
+    "rationale": "SKIP: TECHM lacks a clean technical setup, sector-wide follow-through, and macro alignment for a late-session BUY. The reward:risk ratio is mathematically favorable, but the absence of momentum, weak candle structure, and neutral tape context make this a speculative trade with no clear edge. Confidence in the SKIP is high (85) due to the lack of conviction in the setup.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
