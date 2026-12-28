@@ -7923,5 +7923,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261228-115929-DIVISLAB",
+    "signal_time": "2026-12-28T11:59:29+05:30",
+    "judged_at": "2026-12-28T12:00:11+05:30",
+    "age_min": 0.7,
+    "ticker": "DIVISLAB",
+    "action": "BUY",
+    "entry": 12908.0,
+    "stop": 12839.78,
+    "target": 13078.54,
+    "qty": 2,
+    "verdict": "SKIP",
+    "confidence": 75,
+    "trigger": "Valid only on a decisive 5-minute close above 12925 with volume confirmation",
+    "setup_hash": "110ab4611494f4d1b776ac3bb543c7a8f75f7fd7",
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.15,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "Price has drifted higher from 12880 to 12908, but is running into strong overhead supply around 12920-12923. The 11:55 candle printed a high of 12922 on elevated volume (8993) but closed back down at 12908, showing upper wick rejection. RSI is moderate at 56.32.",
+      "sentiment": "No headline news available; judging strictly from tape. Volume spiked significantly in the last two bars (8941 and 8993 vs sub-4000 earlier), but lack of upward price progress indicates heavy seller absorption rather than buying follow-through.",
+      "macro": "NIFTY is neutral at 25314.15 and the Pharma sector is neutral. With 211 minutes remaining and no broader market tailwind, strong trending momentum is unlikely.",
+      "risk": "Stop is well-cushioned at 1.5 ATR (12839.78, 68.22 pts), giving a 2.5 R:R, but target requires an ambitious 3.75 ATR run (170.54 pts to 13078.54). Covering 3.75 ATR in 211 minutes in a neutral tape is a low-probability ask. Results risk is empty."
+    },
+    "rationale": "SKIP DIVISLAB. Although R:R is 2.5, demanding a 3.75 ATR expansion (170.54 points) in 211 minutes under neutral sector and index conditions is unrealistic. Furthermore, heavy volume at 11:50-11:55 failed to overcome resistance at 12920-12923, signaling overhead selling pressure.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
