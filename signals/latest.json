@@ -1,20 +1,20 @@
 {
-  "signal_id": "20261228-122123-TECHM",
-  "generated_at": "2026-12-28T12:21:23.789945+05:30",
-  "nifty_ltp": 25284.75,
+  "signal_id": "20261228-122410-TECHM",
+  "generated_at": "2026-12-28T12:24:10.479834+05:30",
+  "nifty_ltp": 25277.7,
   "candidates": [
     {
       "ticker": "TECHM",
       "signal": "BUY",
-      "ltp": 894.0,
-      "stop": 888.0,
-      "target": 908.99,
+      "ltp": 893.7,
+      "stop": 887.7,
+      "target": 908.69,
       "qty": 42,
       "indicators": {
         "rsi": 51.97,
         "atr": 3.9979,
         "atr_5m": 2.0217,
-        "vwap": 892.51,
+        "vwap": 892.52,
         "vol_ratio": 2.06
       },
       "scout_reason": "NIFTY NEUTRAL, sector IT NEUTRAL",
@@ -175,15 +175,15 @@
           "12:20",
           893.8,
           894.2,
-          893.5,
-          893.9,
-          2646
+          893.35,
+          894.05,
+          7354
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-28T12:21:25.026079+05:30"
+      "outcome_at": "2026-12-28T12:24:11.490163+05:30"
     }
   ]
 }
