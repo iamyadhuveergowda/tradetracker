@@ -1,14 +1,14 @@
 {
-  "signal_id": "20261228-123148-HDFCLIFE",
-  "generated_at": "2026-12-28T12:31:48.760912+05:30",
-  "nifty_ltp": 25285.2,
+  "signal_id": "20261228-123347-HDFCLIFE",
+  "generated_at": "2026-12-28T12:33:47.555375+05:30",
+  "nifty_ltp": 25285.1,
   "candidates": [
     {
       "ticker": "HDFCLIFE",
       "signal": "BUY",
-      "ltp": 586.75,
-      "stop": 583.13,
-      "target": 595.81,
+      "ltp": 586.5,
+      "stop": 582.88,
+      "target": 595.56,
       "qty": 65,
       "indicators": {
         "rsi": 54.72,
@@ -176,14 +176,14 @@
           586.35,
           587.0,
           586.35,
-          586.85,
-          3021
+          586.75,
+          4221
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-28T12:31:49.608677+05:30"
+      "outcome_at": "2026-12-28T12:33:48.244270+05:30"
     }
   ]
 }
