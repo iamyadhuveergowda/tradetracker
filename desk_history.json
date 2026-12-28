@@ -8079,5 +8079,37 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261228-130341-ADANIENT",
+    "signal_time": "2026-12-28T13:03:41+05:30",
+    "judged_at": "2026-12-28T13:04:03+05:30",
+    "age_min": 0.4,
+    "ticker": "ADANIENT",
+    "action": "SELL",
+    "entry": 2268.9,
+    "stop": 2281.01,
+    "target": 2238.62,
+    "qty": 16,
+    "verdict": "SKIP",
+    "confidence": null,
+    "filter": "SELL_FILTER_REGIME",
+    "raw_verdict": null,
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.11,
+    "setup_hash": "8dee429f89a7aa91ac6d59d572da6e25365b8c26",
+    "trigger": "",
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "",
+      "sentiment": "",
+      "macro": "",
+      "risk": "SELL filtered: NIFTY 50 day +0.11% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
+    },
+    "rationale": "SELL filtered: NIFTY 50 day +0.11% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
