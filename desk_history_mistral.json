@@ -17206,5 +17206,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261228-114252-NTPC",
+    "signal_time": "2026-12-28T11:42:52+05:30",
+    "judged_at": "2026-12-28T11:43:16+05:30",
+    "age_min": 0.4,
+    "ticker": "NTPC",
+    "action": "BUY",
+    "entry": 316.7,
+    "stop": 314.82,
+    "target": 321.41,
+    "qty": 121,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break above 317.70 with volume > 150k and RSI > 60",
+    "setup_hash": "efe6e7218461cacb4cee61b0e6e93e934989d095",
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.24,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "Candle structure shows a late-session breakdown at 11:25 (317.4 → 316.5) with no follow-through recovery. The 11:20 candle (316.7 → 317.7) was a short-lived spike with no momentum confirmation; RSI (55.5) is neutral, and ATR buffer (1.256) suggests tight stops. No clear bullish reversal pattern (e.g., hammer, engulfing) in the last 12 candles. Volume surged at 11:20 (110.59k) but failed to sustain momentum.",
+      "sentiment": "No headline information available. Sector (ENERGY) and NIFTY are neutral per scout, but tape shows no sector-wide follow-through. Volume ratio (5.06) is elevated but lacks directional clarity—no clear buying or selling pressure.",
+      "macro": "Late-session entry (228 minutes to close) requires exceptional structure. NIFTY spot (25337.25) is neutral; no macro tailwind for a directional bias in this timeframe. Energy stocks typically lack liquidity in the last hour, increasing slippage risk.",
+      "risk": "Stop distance (1.5 ATR) is reasonable, but target (321.41) is 3.75 ATR away—unrealistic in 228 minutes (≈3.8 hours). Reward:risk (2.51) is mathematically attractive but ignores time decay. **Results risk**: None. **Feasibility**: TIGHT (target_distance_atr = 3.75 in 228 minutes)."
+    },
+    "rationale": "NTPC lacks a clean setup for a late-session GO: the 11:20 spike failed to hold, volume is erratic without follow-through, and the target is unreachable in the remaining time. Structure would need a break above 317.70 with volume > 150k and RSI > 60 to reconsider, but even then, macro neutrality and time decay make this a high-risk SKIP.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
