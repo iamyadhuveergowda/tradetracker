@@ -1,20 +1,20 @@
 {
-  "signal_id": "20261228-114252-NTPC",
-  "generated_at": "2026-12-28T11:42:52.274443+05:30",
-  "nifty_ltp": 25337.25,
+  "signal_id": "20261228-114453-NTPC",
+  "generated_at": "2026-12-28T11:44:53.780241+05:30",
+  "nifty_ltp": 25324.9,
   "candidates": [
     {
       "ticker": "NTPC",
       "signal": "BUY",
-      "ltp": 316.7,
-      "stop": 314.82,
-      "target": 321.41,
+      "ltp": 316.85,
+      "stop": 314.97,
+      "target": 321.56,
       "qty": 121,
       "indicators": {
         "rsi": 55.5,
         "atr": 1.256,
         "atr_5m": 0.7184,
-        "vwap": 315.81,
+        "vwap": 315.83,
         "vol_ratio": 5.06
       },
       "scout_reason": "NIFTY NEUTRAL, sector ENERGY NEUTRAL",
@@ -174,16 +174,16 @@
         [
           "11:40",
           316.7,
-          316.95,
-          316.5,
-          316.5,
-          30686
+          317.0,
+          316.45,
+          316.85,
+          61814
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-28T11:42:55.189698+05:30"
+      "outcome_at": "2026-12-28T11:44:54.731693+05:30"
     }
   ]
 }
