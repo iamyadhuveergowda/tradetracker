@@ -17732,5 +17732,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261228-135746-POWERGRID",
+    "signal_time": "2026-12-28T13:57:46+05:30",
+    "judged_at": "2026-12-28T13:58:17+05:30",
+    "age_min": 0.5,
+    "ticker": "POWERGRID",
+    "action": "BUY",
+    "entry": 268.05,
+    "stop": 266.78,
+    "target": 271.22,
+    "qty": 143,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "75fab764ce7306b67ee01047cdf156397ab3369b",
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.16,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 59.89 suggests neutral momentum, not overbought or oversold. The last 5-minute candle (13:55) closed at 268.05, near the entry price (268.05), with minimal follow-through. The 13:45 candle shows a bearish engulfing pattern (close at 267.65 after a high of 267.7), indicating potential weakness. ATR buffer (0.8455) is tight, and the stop (266.78) is ~1.5 ATR away, but the lack of a clear breakout or breakdown structure makes this a high-risk entry. Volume spike at 13:50 (77434) was not followed by a sustained move, suggesting indecision.",
+      "sentiment": "No headline information available. Volume behavior shows a spike at 13:50 but no clear follow-through or sector-wide momentum in the Energy sector (NIFTY ENERGY neutral per scout). The 13:45-13:55 candles exhibit low volume relative to the 13:50 spike, indicating weak participation.",
+      "macro": "NIFTY is neutral, and the Energy sector is also neutral. Late-session entries (93 minutes to close) require exceptional structure, which is absent here. The trade direction (BUY) lacks alignment with the broader index tape or sector-wide prints.",
+      "risk": "Target distance is 3.75 ATR (~2.75 points), which is achievable in 93 minutes but requires a strong move. Stop distance is 1.5 ATR (~1.27 points), offering a 2.5:1 reward:risk. However, the lack of a clear breakout structure and the presence of a bearish engulfing pattern (13:45) increase downside risk. No results risk identified (results_risk field empty). Feasibility is not flagged as INFEASIBLE or TIGHT, but the structure is insufficient for a GO."
+    },
+    "rationale": "POWERGRID lacks a clean technical setup for a late-session BUY, with neutral RSI, weak volume follow-through, and a bearish engulfing pattern. The trade direction does not align with the neutral NIFTY or Energy sector tape, and the risk-reward profile is not compelling without exceptional structure. SKIP pending a breakout above 268.20 with volume confirmation.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
