@@ -8207,5 +8207,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261228-140806-BAJAJFINSV",
+    "signal_time": "2026-12-28T14:08:06+05:30",
+    "judged_at": "2026-12-28T14:12:00+05:30",
+    "age_min": 3.9,
+    "ticker": "BAJAJFINSV",
+    "action": "BUY",
+    "entry": 1818.3,
+    "stop": 1810.88,
+    "target": 1836.86,
+    "qty": 21,
+    "verdict": "SKIP",
+    "confidence": 80,
+    "trigger": "Valid only on a high-volume breakout above 1821.20",
+    "setup_hash": "5442c56c68b9cefa489cf5141372ac59cd562e8a",
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.12,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "Price is locked in a tight 5-point consolidation band (1816.2 to 1821.2) over the last hour, barely spanning 1.0 ATR (ATR 4.95). RSI is completely neutral at 54.3. While volume ticked up between 13:55 and 14:00, candle closes failed to sustain above 1820.0, showing a lack of immediate directional breakout momentum.",
+      "sentiment": "Tape shows clear absorption rather than institutional impulse; volume surged to 9,692 and 9,033 contracts between 13:55 and 14:00, yet the price retreated right back into the range to close at 1819.0. Note that no headline or news feed is available.",
+      "macro": "Both NIFTY and Financial Services sector prints are logged as NEUTRAL. With only 82 minutes left in the session, entering a directional long without macro index tailwinds offers poor expectancy.",
+      "risk": "Target distance is 3.75 ATR (18.56 points to 1836.86) versus a 1.5 ATR stop (1810.88). Covering nearly 4 ATRs in the remaining 82 minutes from a dead-flat base is highly unrealistic. Results risk is empty."
+    },
+    "rationale": "SKIP BAJAJFINSV. The setup lacks momentum, trading in a dormant 5-point range despite elevated volume spikes at 13:55-14:00. Expecting a 3.75 ATR expansion to 1836.86 in 82 minutes with neutral macro support is an unfavorable risk-reward proposition.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
