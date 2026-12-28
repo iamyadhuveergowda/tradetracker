@@ -3960,7 +3960,7 @@
     "ticker": "DIVISLAB",
     "action": "BUY",
     "qty": 2,
-    "remaining_qty": 2,
+    "remaining_qty": 0,
     "requested_qty": 2,
     "locked_margin_per_share": 2581.8,
     "partial_booked": false,
@@ -3971,21 +3971,26 @@
     "open": 12898.0,
     "high": 12910.0,
     "low": 12898.0,
-    "close": 12944.0,
+    "close": 12937.0,
     "time": "11:59:33",
-    "status": "OPEN ⏳",
-    "exit_price": null,
-    "net_pnl": 0.0,
+    "status": "LOSS 🔴",
+    "exit_price": 12930.53,
+    "net_pnl": -13.25,
     "rationale": "BULL: entry near VWAP with bullish momentum (RSI 56) and price breaking recent highs, target within expected travel window. BEAR: target lies 30 points above current session high, requiring a large breakout beyond morning range; despite ample time, such moves are uncertain. VERDICT: APPROVE",
     "events": [
       {
         "time": "2026-12-28T11:59:33+05:30",
         "type": "ENTRY",
         "text": "PAPER BUY 2 @ ₹12909.00"
+      },
+      {
+        "time": "2026-12-28T15:10:31+05:30",
+        "type": "EXIT",
+        "text": "15:10 square-off: 2 @ ₹12930.53, net ₹-13.25"
       }
     ],
     "mode": "PAPER",
-    "last_price": 12944.0,
+    "last_price": 12930.53,
     "atr": 45.4785,
     "target_booked": false,
     "breakeven_set": false,
@@ -3997,10 +4002,21 @@
     "stop_atr_mult": 1.5,
     "rvol": 0.74,
     "rule_version": "v14",
-    "entry_brokerage_remaining": 20.0,
-    "charges": {},
-    "pnl_by_date": {},
+    "entry_brokerage_remaining": 0.0,
+    "charges": {
+      "brokerage": 40.0,
+      "exchange": 1.53,
+      "sebi": 0.05,
+      "stt": 6.47,
+      "stamp": 0.77,
+      "gst": 7.49,
+      "total": 56.31
+    },
+    "pnl_by_date": {
+      "2026-12-28": -13.25
+    },
     "orders": {},
-    "breakeven_price": 12948.96
+    "breakeven_price": 12948.96,
+    "exit_time": "2026-12-28T15:10:31+05:30"
   }
 ]
