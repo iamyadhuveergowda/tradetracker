@@ -17576,5 +17576,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261228-133450-TECHM",
+    "signal_time": "2026-12-28T13:34:50+05:30",
+    "judged_at": "2026-12-28T13:35:17+05:30",
+    "age_min": 0.5,
+    "ticker": "BEL",
+    "action": "BUY",
+    "entry": 412.95,
+    "stop": 411.07,
+    "target": 417.65,
+    "qty": 93,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break above 413.40 with volume > 300k and RSI > 65",
+    "setup_hash": "fa498b1e160e76ba6ec4a538c9387b6487b629d2",
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.12,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 59.99 is neutral, not overbought. The last 5m candle (13:30) closed at 413.20, but the 13:25 candle shows a strong spike to 413.25 on high volume (261289), suggesting a potential exhaustion. The 13:10 candle's sharp drop to 412.65 (from 413.5) indicates weak follow-through. ATR buffer (1.2535) suggests a stop at 411.07 is tight, but the target (417.65) is 3.75 ATR away—unrealistic in 116 minutes. No clear breakout structure; appears to be a late-session chase.",
+      "sentiment": "No headline information available. Volume spike at 13:25 (261289) suggests sector-wide interest, but the lack of follow-through (13:30 candle closed lower) hints at profit-taking or hesitation. Infrastructure sector remains neutral per scout note.",
+      "macro": "NIFTY is neutral, and late-session entries (116 minutes left) require exceptional structure. BEL’s move lacks alignment with broader index momentum, which is critical this close to close.",
+      "risk": "Target distance (3.75 ATR) is infeasible in 116 minutes (feasibility field empty, but reward:risk of 2.5 is misleading without a realistic target). Stop distance (1.5 ATR) is tight, and no results risk is present. High volume at 13:25 may indicate short-term momentum, but no sustained follow-through."
+    },
+    "rationale": "BEL’s late-session spike lacks conviction: high volume at 13:25 failed to sustain, RSI is neutral, and the target is unreachable in the time remaining. Skip unless a break above 413.40 with volume > 300k and RSI > 65 materializes, signaling renewed momentum.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
