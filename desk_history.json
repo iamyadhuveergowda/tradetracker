@@ -6250,9 +6250,9 @@
       "risk": "SELL filtered: NIFTY 50 day -0.12% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day -0.12% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
+    "outcome": "NO_DATA",
     "outcome_r": null,
-    "outcome_at": null
+    "outcome_at": "2026-12-29T02:20:30+05:30"
   },
   {
     "signal_id": "20261217-125145-HINDUNILVR",
@@ -6716,9 +6716,9 @@
       "risk": "SELL filtered: NIFTY 50 day +0.20% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day +0.20% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
+    "outcome": "NO_DATA",
     "outcome_r": null,
-    "outcome_at": null
+    "outcome_at": "2026-12-29T02:20:30+05:30"
   },
   {
     "signal_id": "20261218-121839-NTPC",
@@ -6904,9 +6904,9 @@
       "risk": "SELL filtered: NIFTY 50 day +0.28% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day +0.28% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
+    "outcome": "NO_DATA",
     "outcome_r": null,
-    "outcome_at": null
+    "outcome_at": "2026-12-29T02:20:30+05:30"
   },
   {
     "signal_id": "20261218-135557-TITAN",
@@ -7858,9 +7858,9 @@
       "risk": "SELL filtered: NIFTY 50 day +0.27% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day +0.27% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.24,
+    "outcome_at": "2026-12-29T02:20:30+05:30"
   },
   {
     "signal_id": "20261228-113440-BRITANNIA",
@@ -7890,9 +7890,9 @@
       "risk": "SELL filtered: NIFTY 50 day +0.28% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day +0.28% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": -0.2,
+    "outcome_at": "2026-12-29T02:20:30+05:30"
   },
   {
     "signal_id": "20261228-114453-NTPC",
@@ -7920,9 +7920,9 @@
       "risk": "Target of 321.56 requires a 3.75 ATR move (4.71 points) against an ATR of 1.256. While R:R is 2.51, achieving nearly 4 ATRs in a neutral intraday regime against persistent supply at 317.40-317.70 is low probability. Results risk is empty."
     },
     "rationale": "SKIP. NTPC faces heavy overhead resistance at 317.40-317.70, where high-volume prints failed to produce upward traction. In a neutral index and sector environment, targeting 3.75 ATRs without an established breakout is unfavorable.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.35,
+    "outcome_at": "2026-12-29T02:20:30+05:30"
   },
   {
     "signal_id": "20261228-115929-DIVISLAB",
@@ -7950,9 +7950,9 @@
       "risk": "Stop is well-cushioned at 1.5 ATR (12839.78, 68.22 pts), giving a 2.5 R:R, but target requires an ambitious 3.75 ATR run (170.54 pts to 13078.54). Covering 3.75 ATR in 211 minutes in a neutral tape is a low-probability ask. Results risk is empty."
     },
     "rationale": "SKIP DIVISLAB. Although R:R is 2.5, demanding a 3.75 ATR expansion (170.54 points) in 211 minutes under neutral sector and index conditions is unrealistic. Furthermore, heavy volume at 11:50-11:55 failed to overcome resistance at 12920-12923, signaling overhead selling pressure.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.57,
+    "outcome_at": "2026-12-29T02:20:30+05:30"
   },
   {
     "signal_id": "20261228-121508-COALINDIA",
@@ -7982,9 +7982,9 @@
       "risk": "SELL filtered: NIFTY 50 day -0.11% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day -0.11% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-29T02:20:30+05:30"
   },
   {
     "signal_id": "20261228-121508-COALINDIA",
@@ -8014,9 +8014,9 @@
       "risk": "SELL filtered: NIFTY 50 day -0.11% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day -0.11% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-29T02:20:30+05:30"
   },
   {
     "signal_id": "20261228-121712-TITAN",
@@ -8046,9 +8046,9 @@
       "risk": "SELL filtered: NIFTY 50 day -0.03% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day -0.03% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-29T02:20:30+05:30"
   },
   {
     "signal_id": "20261228-122410-TECHM",
@@ -8076,9 +8076,9 @@
       "risk": "Target distance of 3.75 ATR (14.99 points to 908.69) is excessively ambitious given the stock's sluggish 5-minute range (<4 points over an hour). While R:R is 2.5 on paper with a 1.5 ATR stop (887.70), the probability of reaching 908.69 before close is low. Results risk is clear."
     },
     "rationale": "SKIP. TECHM is grinding sideways between 891.75 and 895.30 in a neutral broader tape. Demanding 3.75 ATR of upside travel in 186 minutes from a flat 51.97 RSI base offers poor intraday expectancy.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 1.22,
+    "outcome_at": "2026-12-29T02:20:30+05:30"
   },
   {
     "signal_id": "20261228-130341-ADANIENT",
@@ -8108,9 +8108,9 @@
       "risk": "SELL filtered: NIFTY 50 day +0.11% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day +0.11% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.49,
+    "outcome_at": "2026-12-29T02:20:30+05:30"
   },
   {
     "signal_id": "20261228-133856-TECHM",
@@ -8140,9 +8140,9 @@
       "risk": "SELL filtered: NIFTY 50 day +0.05% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day +0.05% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-29T02:20:30+05:30"
   },
   {
     "signal_id": "20261228-134619-TATASTEEL",
@@ -8172,9 +8172,9 @@
       "risk": "SELL filtered: NIFTY 50 day +0.12% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day +0.12% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-29T02:20:30+05:30"
   },
   {
     "signal_id": "20261228-134619-TATASTEEL",
@@ -8204,9 +8204,9 @@
       "risk": "SELL filtered: NIFTY 50 day +0.12% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day +0.12% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.07,
+    "outcome_at": "2026-12-29T02:20:30+05:30"
   },
   {
     "signal_id": "20261228-140806-BAJAJFINSV",
@@ -8234,8 +8234,8 @@
       "risk": "Target distance is 3.75 ATR (18.56 points to 1836.86) versus a 1.5 ATR stop (1810.88). Covering nearly 4 ATRs in the remaining 82 minutes from a dead-flat base is highly unrealistic. Results risk is empty."
     },
     "rationale": "SKIP BAJAJFINSV. The setup lacks momentum, trading in a dormant 5-point range despite elevated volume spikes at 13:55-14:00. Expecting a 3.75 ATR expansion to 1836.86 in 82 minutes with neutral macro support is an unfavorable risk-reward proposition.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.19,
+    "outcome_at": "2026-12-29T02:20:30+05:30"
   }
 ]
