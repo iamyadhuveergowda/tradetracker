@@ -17854,5 +17854,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261228-141252-BAJFINANCE",
+    "signal_time": "2026-12-28T14:12:52+05:30",
+    "judged_at": "2026-12-28T14:13:14+05:30",
+    "age_min": 0.4,
+    "ticker": "BAJFINANCE",
+    "action": "BUY",
+    "entry": 1081.6,
+    "stop": 1076.45,
+    "target": 1094.47,
+    "qty": 35,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "c5df4e76a7f56839e60d22f1e251830b3cf8c89d",
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.07,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 54.07 indicates neither overbought nor oversold conditions. The last 5-minute candle (14:10) shows a high of 1083.0, but the close at 1081.8 is below the entry price of 1081.6, suggesting a lack of follow-through. The candle structure is choppy with no clear breakout or breakdown, and the ATR buffer (3.431) suggests tight stops. The stock is trading within a narrow range (1080.5-1083.0) with no decisive momentum.",
+      "sentiment": "No headline information available. Volume surged to 42690 in the 14:10 candle, but this appears to be a late-session spike without clear directional follow-through. Sector (Financial Services) and NIFTY are neutral, and no sector-wide prints suggest strong sentiment.",
+      "macro": "The trade direction (BUY) does not align well with the late-session timing (78 minutes to close). Late-session entries require exceptional structure, which is absent here. The NIFTY is neutral, and the stock lacks a macro-driven catalyst.",
+      "risk": "Reward:risk is 2.5, which is mathematically favorable, but the stop distance (1.5 ATR) is tight, and the target distance (3.75 ATR) is not feasible in the remaining 78 minutes given the current lack of momentum. No results risk is present, but the late-session timing and weak structure make this a high-risk setup."
+    },
+    "rationale": "BAJFINANCE lacks a clean technical setup, follow-through, and macro alignment for a late-session BUY. The surge in volume at 14:10 is isolated and does not confirm a trend. The reward:risk ratio is mathematically favorable, but the execution risk in the remaining 78 minutes is high due to weak structure and late timing. SKIP.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
