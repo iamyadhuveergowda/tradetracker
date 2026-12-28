@@ -17142,5 +17142,37 @@
     "outcome": "CLOSE",
     "outcome_r": 0.05,
     "outcome_at": "2026-12-24T22:57:22+05:30"
+  },
+  {
+    "signal_id": "20261228-111353-BAJAJ-AUTO",
+    "signal_time": "2026-12-28T11:13:53+05:30",
+    "judged_at": "2026-12-28T11:14:15+05:30",
+    "age_min": 0.4,
+    "ticker": "BAJAJ-AUTO",
+    "action": "SELL",
+    "entry": 10351.0,
+    "stop": 10397.58,
+    "target": 10234.55,
+    "qty": 1,
+    "verdict": "SKIP",
+    "confidence": null,
+    "filter": "SELL_FILTER_REGIME",
+    "raw_verdict": null,
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.27,
+    "setup_hash": "41af176a4c859d388bf6847bb225d6328a09a568",
+    "trigger": "",
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "",
+      "sentiment": "",
+      "macro": "",
+      "risk": "SELL filtered: NIFTY 50 day +0.27% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
+    },
+    "rationale": "SELL filtered: NIFTY 50 day +0.27% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
