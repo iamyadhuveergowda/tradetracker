@@ -17546,5 +17546,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261228-131645-DRREDDY",
+    "signal_time": "2026-12-28T13:16:45+05:30",
+    "judged_at": "2026-12-28T13:17:09+05:30",
+    "age_min": 0.4,
+    "ticker": "DRREDDY",
+    "action": "BUY",
+    "entry": 1352.0,
+    "stop": 1342.28,
+    "target": 1376.29,
+    "qty": 28,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break above 1354.30 with volume > 100k and RSI > 60",
+    "setup_hash": "f0d61b6b7b1aa86f1da6c27649e231a868b5fa39",
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.11,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "Candle structure shows a late-session choppy rally from 1347.6 to 1352.0, with the last candle (13:15) closing flat after a failed breakout attempt at 1354.30. RSI (52.17) is neutral, and the ATR buffer (6.4786) suggests a tight stop (1.5 ATR = 9.72, stop at 1342.28 is reasonable). The 13:10 candle's high (1354.30) was not sustained, indicating weak follow-through. No clear momentum or breakout structure.",
+      "sentiment": "No headline information available. Volume behavior shows a spike at 13:10 (126815) but lacks follow-through; sector (PHARMA) and index (NIFTY NEUTRAL) are not supportive. The 2.66 vol_ratio suggests some participation but not conviction.",
+      "macro": "NIFTY is neutral, and the trade direction (BUY) is counterintuitive in the late session (134 minutes left). Late-session entries require exceptional structure, which is absent here. The lack of index momentum makes this a higher-risk bet.",
+      "risk": "Target (1376.29) is 3.75 ATR away, but with only 134 minutes left, feasibility is TIGHT. Reward:risk (2.5) is decent, but the stop (1342.28) is far from the current price (1352.0), reducing the effective risk. No results risk, but the late-session timing and weak structure make this a low-probability setup."
+    },
+    "rationale": "SKIP DRREDDY due to weak late-session structure, lack of follow-through on breakout attempts, and neutral index/sector tape. Valid only if a break above 1354.30 with volume > 100k and RSI > 60 materializes, but even then, the time-to-close (134 minutes) and tight feasibility make this a low-confidence play.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
