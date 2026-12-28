@@ -17328,5 +17328,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261228-120136-GRASIM",
+    "signal_time": "2026-12-28T12:01:36+05:30",
+    "judged_at": "2026-12-28T12:02:02+05:30",
+    "age_min": 0.4,
+    "ticker": "GRASIM",
+    "action": "BUY",
+    "entry": 3131.9,
+    "stop": 3116.92,
+    "target": 3169.36,
+    "qty": 12,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "b789c8dec94f67047d7312d3bd5b7c82f3f724aa",
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.12,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 61.13 suggests moderate overbought conditions, not extreme. The last 5-minute candle (12:00) closed flat with a high of 3133.7 and low of 3130.9, showing indecision. The 11:55 candle had a strong volume spike (19853) but failed to close above 3133.8, indicating rejection. ATR buffer (9.989) is tight for a stop at 3116.92 (1.5 ATR), but the target (3169.36) is 3.75 ATR away—unrealistic in 209 minutes (≈3.5 hours). No clear breakout structure; appears to be chasing.",
+      "sentiment": "No headline information available. Volume behavior shows sector-wide interest (cement) but lacks follow-through. The 11:55 candle’s volume spike (19853) suggests a failed breakout attempt, not a fresh momentum signal.",
+      "macro": "NIFTY is neutral per scout reason, and the cement sector is also neutral. Late-session entries require exceptional structure, which is absent here. The trade direction (BUY) does not align with a clear index or sector trend.",
+      "risk": "Target distance (3.75 ATR) is infeasible in 209 minutes (≈3.5 hours), given NIFTY’s typical range. Stop distance (1.5 ATR) is reasonable, but the reward:risk (2.5) is misleading without a realistic target. No results risk (empty field)."
+    },
+    "rationale": "GRASIM lacks a clean technical setup, with indecisive candles and failed breakout attempts. Volume spikes are not followed by sustained momentum, and the target is infeasible in the remaining time. Neutral macro context and late-session timing further discourage entry. SKIP due to poor structure and unrealistic target.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
