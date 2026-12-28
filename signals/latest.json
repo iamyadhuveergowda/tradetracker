@@ -1,7 +1,7 @@
 {
-  "signal_id": "20261228-115720-DIVISLAB",
-  "generated_at": "2026-12-28T11:57:20.018172+05:30",
-  "nifty_ltp": 25326.3,
+  "signal_id": "20261228-115929-DIVISLAB",
+  "generated_at": "2026-12-28T11:59:29.289256+05:30",
+  "nifty_ltp": 25314.15,
   "candidates": [
     {
       "ticker": "DIVISLAB",
@@ -14,7 +14,7 @@
         "rsi": 56.32,
         "atr": 45.4785,
         "atr_5m": 22.3412,
-        "vwap": 12862.27,
+        "vwap": 12864.0,
         "vol_ratio": 2.3
       },
       "scout_reason": "NIFTY NEUTRAL, sector PHARMA NEUTRAL",
@@ -175,15 +175,15 @@
           "11:55",
           12908.0,
           12922.0,
-          12906.0,
-          12909.0,
-          2682
+          12905.0,
+          12908.0,
+          8993
         ]
       ],
       "stop_floor_bound": false,
-      "outcome": "dropped_other",
-      "outcome_reason": "INTO_WALL: entry 12908.0 is within 0.5*ATR (22.74) of recent swing high 12923.0",
-      "outcome_at": "2026-12-28T11:57:23.323442+05:30"
+      "outcome": "executed",
+      "outcome_reason": "",
+      "outcome_at": "2026-12-28T11:59:34.589800+05:30"
     }
   ]
 }
