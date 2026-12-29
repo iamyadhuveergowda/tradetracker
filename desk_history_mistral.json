@@ -17974,5 +17974,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261229-110452-TCS",
+    "signal_time": "2026-12-29T11:04:52+05:30",
+    "judged_at": "2026-12-29T11:05:32+05:30",
+    "age_min": 0.7,
+    "ticker": "M&M",
+    "action": "BUY",
+    "entry": 3463.4,
+    "stop": 3448.54,
+    "target": 3500.54,
+    "qty": 5,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break above 3472.10 with follow-through volume > 20k",
+    "setup_hash": "7b400a3588955f9caa465fbd48f585d72a400f3a",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.32,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 53.65 is neutral, not extreme. Candle structure shows choppy action with no clear breakout from the 10:05-11:00 range (3461.2-3472.1). The last 5-minute candle (11:00) closed at entry (3463.4) but lacked conviction (low volume of 25,045 vs. earlier spikes like 44,728 at 10:55). ATR buffer (11.8856) suggests a tight stop (3448.54) and a target (3500.54) that is 3.12 ATR away—unlikely to be reached in 266 minutes without a catalyst. No momentum or structure to justify a late-session entry.",
+      "sentiment": "No headline information available. Volume behavior shows weak follow-through: the 10:55 candle (44,728 volume) failed to sustain momentum into 11:00 (25,045 volume), indicating lack of conviction. Sector-wide prints are not visible in the data, but the NIFTY is trending lower (-0.31%), which contradicts the BUY thesis.",
+      "macro": "Trade direction (BUY) is counter to the NIFTY's late-session trend (-0.31% at 25,312.65). Late-session entries require exceptional structure, which is absent here. The time remaining (266 minutes) is insufficient for a reversal play without a clear catalyst or breakout.",
+      "risk": "Reward:risk of 2.5 is mathematically appealing but ignores the lack of momentum and weak volume. Stop distance (1.25 ATR) is tight, and the target (3500.54) is 3.12 ATR away—unrealistic in the remaining time. No results risk, but the lack of follow-through volume and choppy tape make this a high-risk setup. Feasibility is TIGHT due to target distance and time constraints."
+    },
+    "rationale": "SKIP M&M due to weak volume follow-through, choppy tape, and counter-trend bias relative to NIFTY. The target is unreachable in the remaining 266 minutes without a breakout above 3472.10 with volume > 20k, which is not present. Structure is insufficient for a late-session entry.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
