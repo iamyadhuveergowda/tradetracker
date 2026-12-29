@@ -8297,5 +8297,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261229-113938-JSWSTEEL",
+    "signal_time": "2026-12-29T11:39:38+05:30",
+    "judged_at": "2026-12-29T11:42:49+05:30",
+    "age_min": 3.2,
+    "ticker": "JSWSTEEL",
+    "action": "SELL",
+    "entry": 1300.6,
+    "stop": 1305.95,
+    "target": 1287.23,
+    "qty": 29,
+    "verdict": "SKIP",
+    "confidence": 70,
+    "trigger": "Valid only on a confirmed break below 1299.20",
+    "setup_hash": "3231855495c992fa7ee249e9ac75eabaa12125bb",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.51,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "Price suffered an impulsive sell-off from 1307.70 to 1299.70 between 10:45 and 10:55, but has since spent 40 minutes consolidating between 1299.20 and 1302.00. RSI sits at 39.72. Proposing a short entry at 1300.60 enters directly into a tested horizontal floor and round-number support (1300.00) without waiting for a breakdown.",
+      "sentiment": "No headline news feed is available; sentiment is judged purely from the tape. The aggressive volume expansion between 10:45 and 10:55 (up to 63k shares) indicated strong institutional distribution, but subsequent volume has dried up significantly (averaging 4k-9k shares), showing an absence of immediate downside follow-through.",
+      "macro": "The macro setup aligns with a bearish NIFTY (25259.95) and a bearish Metal sector. With 231 minutes remaining in the session, time is fully sufficient for an intraday trend to develop.",
+      "risk": "Stop distance is reasonable at 1.50 ATR (1305.95), and R:R is attractive at 2.50. However, demanding a 3.75 ATR target (1287.23) while selling immediately above unbroken support at 1299.20 creates poor trade location. Results risk is empty and feasibility is unflagged."
+    },
+    "rationale": "While sector and index tailwinds are bearish, JSWSTEEL is currently basing at 1299.20-1300.00 on tapering volume after the 10:55 drop. Entering short at 1300.60 risks selling directly into support; skip until 1299.20 breaks cleanly.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
