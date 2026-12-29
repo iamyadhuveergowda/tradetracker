@@ -8264,9 +8264,9 @@
       "risk": "Target of 523.87 requires a 3.13 ATR advance (5.87 pts) while stop at 515.65 is 1.25 ATR (2.35 pts). While R:R is 2.5, capturing over 3 ATR counter to index trend is low probability. Results risk is empty."
     },
     "rationale": "SKIP. Kotak demonstrates buying interest but faces clear supply near 518.85. With NIFTY trending down at -0.30%, chasing an unconfirmed breakout toward a 3.13 ATR target is an unfavorable intraday risk.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-29T23:34:11+05:30"
   },
   {
     "signal_id": "20261229-111409-KOTAKBANK",
@@ -8294,9 +8294,9 @@
       "risk": "Target 1418.13 is 3.12 ATR (15.04 pts) away, requiring a complete trend reversal in a consolidating stock. Stop at 1397.09 is 1.25 ATR (6.01 pts). R:R is 2.5, but feasibility is low. Results risk is empty."
     },
     "rationale": "SKIP. Axis Bank is stagnant following a drop to 1401.40, with low-volume consolidation and heavy volume on lows. Reaching a 3.12 ATR target against negative broader market momentum is improbable.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-29T23:34:11+05:30"
   },
   {
     "signal_id": "20261229-113938-JSWSTEEL",
@@ -8324,9 +8324,9 @@
       "risk": "Stop distance is reasonable at 1.50 ATR (1305.95), and R:R is attractive at 2.50. However, demanding a 3.75 ATR target (1287.23) while selling immediately above unbroken support at 1299.20 creates poor trade location. Results risk is empty and feasibility is unflagged."
     },
     "rationale": "While sector and index tailwinds are bearish, JSWSTEEL is currently basing at 1299.20-1300.00 on tapering volume after the 10:55 drop. Entering short at 1300.60 risks selling directly into support; skip until 1299.20 breaks cleanly.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-29T23:34:11+05:30"
   },
   {
     "signal_id": "20261229-134122-NESTLEIND",
@@ -8354,9 +8354,9 @@
       "risk": "Target of 1268.11 requires a 3.75 ATR move (13.59 points) in 109 minutes on a low-beta FMCG counter, making completion improbable given the lack of trend momentum."
     },
     "rationale": "SKIP NESTLEIND short. The stock is consolidating tightly between 1279.00 and 1284.00 with neutral RSI (49.91), and reaching a 3.75 ATR target in 109 minutes against an oversold broader market carries poor probability.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": -0.48,
+    "outcome_at": "2026-12-29T23:34:11+05:30"
   },
   {
     "signal_id": "20261229-135339-ULTRACEMCO",
@@ -8384,8 +8384,8 @@
       "risk": "The target of 11582.01 requires a massive 3.78 ATR (116.99 points) move down in just 97 minutes, which is unrealistic given the current slow pace and ATR of 30.99. Stop is wide at 1.51 ATR (11745.80). Results risk is empty."
     },
     "rationale": "SKIP. Demanding a 3.78 ATR target move (116.99 points) in the remaining 97 minutes while the tape consolidates around 11700.00 makes this trade practically unfeasible despite the favorable NIFTY trend.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.88,
+    "outcome_at": "2026-12-29T23:34:11+05:30"
   }
 ]
