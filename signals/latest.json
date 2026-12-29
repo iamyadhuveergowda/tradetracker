@@ -1,23 +1,23 @@
 {
-  "signal_id": "20261229-114224-SUNPHARMA",
-  "generated_at": "2026-12-29T11:42:24.910557+05:30",
-  "nifty_ltp": 25268.4,
+  "signal_id": "20261229-114426-SUNPHARMA",
+  "generated_at": "2026-12-29T11:44:26.101157+05:30",
+  "nifty_ltp": 25270.3,
   "candidates": [
     {
       "ticker": "SUNPHARMA",
       "signal": "BUY",
-      "ltp": 2170.2,
-      "stop": 2160.85,
-      "target": 2193.58,
+      "ltp": 2170.9,
+      "stop": 2161.55,
+      "target": 2194.28,
       "qty": 8,
       "indicators": {
         "rsi": 61.13,
         "atr": 7.4802,
         "atr_5m": 5.1091,
-        "vwap": 2164.58,
+        "vwap": 2164.89,
         "vol_ratio": 2.56
       },
-      "scout_reason": "NIFTY 50 -0.48% trending; BUY size cut 50%",
+      "scout_reason": "NIFTY 50 -0.47% trending; BUY size cut 50%",
       "candles_5m": [
         [
           "10:05",
@@ -174,16 +174,16 @@
         [
           "11:40",
           2170.4,
-          2171.0,
-          2169.8,
-          2170.7,
-          10450
+          2171.1,
+          2168.0,
+          2170.9,
+          72732
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-29T11:42:25.917438+05:30"
+      "outcome_at": "2026-12-29T11:44:28.503154+05:30"
     }
   ]
 }
