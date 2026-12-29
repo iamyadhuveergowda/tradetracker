@@ -18064,5 +18064,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261229-113743-JSWSTEEL",
+    "signal_time": "2026-12-29T11:37:43+05:30",
+    "judged_at": "2026-12-29T11:38:04+05:30",
+    "age_min": 0.3,
+    "ticker": "JSWSTEEL",
+    "action": "SELL",
+    "entry": 1300.5,
+    "stop": 1305.85,
+    "target": 1287.13,
+    "qty": 29,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break below 1299.20 with follow-through volume > 50k",
+    "setup_hash": "2d4eb0c3308e03c86c04f6228a6cc31f06d9d0a7",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.51,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 39.72 suggests oversold but not extreme. ATR buffer (3.5663) is tight; stop at 1305.85 is 1.5 ATR away, but the last 12 candles show no clear breakout or breakdown structure. The 11:35 candle closed at 1300.4, failing to hold above the 11:30 low of 1300.4, indicating weak momentum. No strong bullish/bearish candle pattern (e.g., engulfing, doji) is visible. The target of 1287.13 is 3.75 ATR away, but the last 5-minute candle’s low (1300.3) is only 1.5 ATR below entry (1300.5), suggesting limited downside potential in the near term.",
+      "sentiment": "No headline information available. Volume behavior shows a spike at 10:45 (47,510) and 11:30 (44,360), but the last 3 candles (11:25–11:35) have low volume (~33k–43k), indicating lack of conviction. Sector-wide metal prints are not visible in the data, but the NIFTY is bearish per scout reason.",
+      "macro": "Late-session SELL entry (233 minutes to close) requires exceptional structure. The NIFTY is bearish, but JSWSTEEL’s lack of follow-through (e.g., no sustained break below 1300.4) makes alignment questionable. The trade direction (SELL) aligns with the index tape, but the time of day is a risk factor.",
+      "risk": "Reward:risk of 2.5 is mathematically attractive, but the target distance (3.75 ATR) is tight given only 233 minutes remain. Stop distance (1.5 ATR) is reasonable, but the lack of a clear breakdown pattern increases the risk of a false move. No results risk, but the feasibility is TIGHT due to time constraints. The last candle’s low (1300.3) is only 0.2 ATR below entry, suggesting minimal room for error."
+    },
+    "rationale": "JSWSTEEL’s SELL setup lacks conviction due to weak candle structure, low follow-through volume, and tight feasibility (3.75 ATR target in 233 minutes). The trade direction aligns with the NIFTY’s bearish bias, but the absence of a clear breakdown pattern and late-session timing elevate risk. Requires a break below 1299.20 with volume > 50k to reconsider.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
