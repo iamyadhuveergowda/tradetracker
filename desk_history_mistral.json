@@ -18124,5 +18124,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261229-125655-ULTRACEMCO",
+    "signal_time": "2026-12-29T12:56:55+05:30",
+    "judged_at": "2026-12-29T12:57:19+05:30",
+    "age_min": 0.4,
+    "ticker": "ULTRACEMCO",
+    "action": "SELL",
+    "entry": 11701.0,
+    "stop": 11748.23,
+    "target": 11582.93,
+    "qty": 1,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break below 11697.0 with follow-through volume > 3000",
+    "setup_hash": "72ecd563d3d42d8ce4b8b86df61e7b1598b9ec5a",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.71,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI (38.67) suggests oversold territory, but candle structure is weak: last 5m candle closed at 11698.0 with minimal volume (253) and no clear momentum reversal. The 12:50 candle (11707.0 close) showed a spike in volume (4904) but failed to sustain momentum. ATR buffer (1.5) is tight for a SELL entry, and the stop (11748.23) is too far from current price (11701.0) to justify risk. No defined breakout or breakdown structure is visible.",
+      "sentiment": "No headline information available. Volume behavior shows erratic prints with no clear sector-wide follow-through. The 12:35 candle (3936 volume) was an outlier but lacked directional clarity. Tape suggests indecision rather than conviction.",
+      "macro": "NIFTY is down -0.71%, but late-session entries (154 minutes left) require exceptional structure. The SELL action aligns with the index tape, but the lack of a defined breakdown or momentum shift makes it risky. Late-session chases are discouraged unless confirmed by volume and structure.",
+      "risk": "Reward:risk (2.5) is mathematically attractive, but the target (11582.93) is 3.75 ATR away, which is aggressive for the remaining time (154 minutes). Stop distance (1.5 ATR) is too close to current price, increasing risk of being stopped out prematurely. No results risk, but the lack of follow-through volume and weak candle structure elevates execution risk."
+    },
+    "rationale": "ULTRACEMCO fails to meet GO criteria due to weak candle structure, lack of follow-through volume, and late-session timing. The SELL action lacks conviction despite oversold RSI (38.67). Requires a break below 11697.0 with volume > 3000 to reconsider, but even then, the tight stop and aggressive target distance (3.75 ATR) make it a high-risk setup. Default to SKIP.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
