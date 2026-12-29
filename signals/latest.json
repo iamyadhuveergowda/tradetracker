@@ -1,23 +1,23 @@
 {
-  "signal_id": "20261229-110233-TCS",
-  "generated_at": "2026-12-29T11:02:33.829432+05:30",
-  "nifty_ltp": 25318.25,
+  "signal_id": "20261229-110452-TCS",
+  "generated_at": "2026-12-29T11:04:52.664820+05:30",
+  "nifty_ltp": 25312.65,
   "candidates": [
     {
       "ticker": "TCS",
       "signal": "BUY",
-      "ltp": 2489.6,
-      "stop": 2479.64,
-      "target": 2514.5,
+      "ltp": 2490.0,
+      "stop": 2480.04,
+      "target": 2514.9,
       "qty": 7,
       "indicators": {
         "rsi": 60.14,
         "atr": 7.9357,
         "atr_5m": 4.5275,
-        "vwap": 2486.25,
+        "vwap": 2486.43,
         "vol_ratio": 2.25
       },
-      "scout_reason": "NIFTY 50 -0.29% trending; BUY size cut 50%",
+      "scout_reason": "NIFTY 50 -0.31% trending; BUY size cut 50%",
       "candles_5m": [
         [
           "09:25",
@@ -175,31 +175,31 @@
           "11:00",
           2491.5,
           2491.9,
-          2489.6,
-          2490.8,
-          11168
+          2486.4,
+          2490.0,
+          47414
         ]
       ],
       "stop_floor_bound": true,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-29T11:02:46.137925+05:30"
+      "outcome_at": "2026-12-29T11:05:03.989800+05:30"
     },
     {
       "ticker": "SUNPHARMA",
       "signal": "BUY",
-      "ltp": 2165.7,
-      "stop": 2156.84,
-      "target": 2187.86,
+      "ltp": 2164.0,
+      "stop": 2155.14,
+      "target": 2186.16,
       "qty": 8,
       "indicators": {
         "rsi": 58.73,
         "atr": 7.0917,
         "atr_5m": 4.8361,
-        "vwap": 2160.59,
+        "vwap": 2160.62,
         "vol_ratio": 1.56
       },
-      "scout_reason": "NIFTY 50 -0.29% trending; BUY size cut 50%",
+      "scout_reason": "NIFTY 50 -0.31% trending; BUY size cut 50%",
       "candles_5m": [
         [
           "09:25",
@@ -357,31 +357,213 @@
           "11:00",
           2164.3,
           2167.1,
-          2163.5,
-          2164.5,
-          15018
+          2162.6,
+          2163.8,
+          25407
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-29T11:02:46.137956+05:30"
+      "outcome_at": "2026-12-29T11:05:03.989824+05:30"
+    },
+    {
+      "ticker": "M&M",
+      "signal": "BUY",
+      "ltp": 3463.4,
+      "stop": 3448.54,
+      "target": 3500.54,
+      "qty": 5,
+      "indicators": {
+        "rsi": 53.65,
+        "atr": 11.8856,
+        "atr_5m": 6.7878,
+        "vwap": 3464.28,
+        "vol_ratio": 2.37
+      },
+      "scout_reason": "NIFTY 50 -0.31% trending; BUY size cut 50%",
+      "candles_5m": [
+        [
+          "09:25",
+          3458.5,
+          3469.9,
+          3453.8,
+          3465.0,
+          19733
+        ],
+        [
+          "09:30",
+          3465.9,
+          3474.8,
+          3461.2,
+          3462.6,
+          38076
+        ],
+        [
+          "09:35",
+          3462.6,
+          3467.8,
+          3460.0,
+          3466.7,
+          17218
+        ],
+        [
+          "09:40",
+          3466.6,
+          3470.4,
+          3464.1,
+          3467.8,
+          12186
+        ],
+        [
+          "09:45",
+          3467.9,
+          3473.9,
+          3467.6,
+          3473.2,
+          11484
+        ],
+        [
+          "09:50",
+          3473.4,
+          3477.5,
+          3468.6,
+          3471.7,
+          23442
+        ],
+        [
+          "09:55",
+          3472.2,
+          3482.5,
+          3472.2,
+          3480.9,
+          26709
+        ],
+        [
+          "10:00",
+          3480.9,
+          3481.8,
+          3464.8,
+          3470.4,
+          19622
+        ],
+        [
+          "10:05",
+          3470.7,
+          3472.1,
+          3466.8,
+          3468.0,
+          12921
+        ],
+        [
+          "10:10",
+          3467.1,
+          3470.0,
+          3463.1,
+          3463.8,
+          20048
+        ],
+        [
+          "10:15",
+          3464.0,
+          3471.0,
+          3463.9,
+          3465.0,
+          14039
+        ],
+        [
+          "10:20",
+          3464.4,
+          3466.6,
+          3460.3,
+          3461.8,
+          14513
+        ],
+        [
+          "10:25",
+          3462.4,
+          3467.1,
+          3461.4,
+          3464.0,
+          5653
+        ],
+        [
+          "10:30",
+          3464.3,
+          3467.9,
+          3462.2,
+          3464.2,
+          8180
+        ],
+        [
+          "10:35",
+          3464.2,
+          3465.9,
+          3463.6,
+          3465.0,
+          6482
+        ],
+        [
+          "10:40",
+          3465.0,
+          3467.3,
+          3461.6,
+          3466.7,
+          12182
+        ],
+        [
+          "10:45",
+          3466.7,
+          3467.0,
+          3461.5,
+          3462.7,
+          8735
+        ],
+        [
+          "10:50",
+          3462.7,
+          3464.9,
+          3460.0,
+          3461.4,
+          12719
+        ],
+        [
+          "10:55",
+          3461.2,
+          3462.6,
+          3457.6,
+          3462.0,
+          44728
+        ],
+        [
+          "11:00",
+          3462.5,
+          3464.0,
+          3458.5,
+          3463.4,
+          25045
+        ]
+      ],
+      "stop_floor_bound": false,
+      "outcome": "dropped_other",
+      "outcome_reason": "scout: omitted from LLM output",
+      "outcome_at": "2026-12-29T11:05:03.989832+05:30"
     },
     {
       "ticker": "SBICARD",
       "signal": "BUY",
-      "ltp": 533.35,
-      "stop": 530.88,
-      "target": 539.52,
-      "qty": 35,
+      "ltp": 532.5,
+      "stop": 530.03,
+      "target": 538.67,
+      "qty": 36,
       "indicators": {
         "rsi": 57.72,
         "atr": 1.975,
         "atr_5m": 1.1683,
-        "vwap": 532.49,
+        "vwap": 532.47,
         "vol_ratio": 1.88
       },
-      "scout_reason": "NIFTY 50 -0.29% trending; BUY size cut 50%",
+      "scout_reason": "NIFTY 50 -0.31% trending; BUY size cut 50%",
       "candles_5m": [
         [
           "09:25",
@@ -539,15 +721,15 @@
           "11:00",
           533.4,
           533.7,
-          533.05,
-          533.1,
-          7400
+          532.15,
+          532.5,
+          9121
         ]
       ],
       "stop_floor_bound": false,
-      "outcome": "dropped_other",
-      "outcome_reason": "DISTRIBUTION: heaviest volume bar in last 6 candles at 10:55 has volume 19780 with price hitting high 533.75 and closing lower, indicating supply into highs against BUY direction; STOP_IN_NOISE: stop ",
-      "outcome_at": "2026-12-29T11:02:46.137970+05:30"
+      "outcome": "executed",
+      "outcome_reason": "",
+      "outcome_at": "2026-12-29T11:05:03.989841+05:30"
     }
   ]
 }
