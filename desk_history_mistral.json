@@ -18304,5 +18304,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261229-141043-TECHM",
+    "signal_time": "2026-12-29T14:10:43+05:30",
+    "judged_at": "2026-12-29T14:11:07+05:30",
+    "age_min": 0.4,
+    "ticker": "TECHM",
+    "action": "SELL",
+    "entry": 893.8,
+    "stop": 898.45,
+    "target": 882.17,
+    "qty": 21,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "6665fe3bcb37091d36f2ea631730fda968e00e83",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.71,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 44.79 suggests neither extreme overbought nor oversold conditions. The last 5m candle (14:10) is a bearish candle with a close at 893.8, but the prior 14:05 candle shows a strong rejection at 894.2, failing to follow through below 893.5. ATR buffer (3.10) is tight for a SELL setup, and the stop at 898.45 is 1.5 ATR away, which is too wide for a late-session short. Candle structure lacks conviction for a short entry at this juncture.",
+      "sentiment": "No headline information available. Volume spike at 14:05 (43,420) suggests some selling pressure, but the lack of follow-through below 893.5 and the subsequent recovery attempt in the 14:10 candle indicates weak sentiment for a short. Sector-wide prints are not visible in the data, but the NIFTY's -0.70% oversold condition may be misleading without broader context.",
+      "macro": "NIFTY is -0.70% from fair value, but the time of day (80 minutes to close) is not ideal for initiating a SELL trade. Late-session entries require exceptional structure, which is absent here. The trade direction (SELL) aligns with the index's oversold condition, but the timing and lack of conviction in the tape make it risky.",
+      "risk": "Reward:risk is 2.5, which is mathematically attractive, but the stop distance (1.5 ATR) is too wide for a late-session short. Feasibility is not explicitly marked as INFEASIBLE, but the target distance (3.75 ATR) in 80 minutes is tight and unlikely to be achieved without a sharp move. No results risk is present, but the lack of follow-through and weak candle structure increases execution risk."
+    },
+    "rationale": "SKIP TECHM SELL due to weak candle structure, lack of follow-through, and late-session timing. The RSI and ATR buffer do not support a high-conviction short, and the target distance (3.75 ATR) is tight for the remaining 80 minutes. No meaningful trigger exists in-session to justify the trade.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
