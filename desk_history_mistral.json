@@ -18244,5 +18244,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261229-134122-NESTLEIND",
+    "signal_time": "2026-12-29T13:41:22+05:30",
+    "judged_at": "2026-12-29T13:41:44+05:30",
+    "age_min": 0.4,
+    "ticker": "NESTLEIND",
+    "action": "SELL",
+    "entry": 1281.7,
+    "stop": 1287.14,
+    "target": 1268.11,
+    "qty": 14,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break below 1280.0 with follow-through volume > 50k",
+    "setup_hash": "e760a034ae04dbdb9638dbc6a92bdb15ea707c34",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.8,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 49.91 suggests neutral momentum, not oversold. The last 12 candles show a choppy structure with no clear breakout or breakdown. The 13:35 candle (1283.5 → 1281.8) is a bearish engulfing with high volume (27,498), but the 13:40 candle (1282.1 → 1281.4) lacks conviction. ATR buffer (3.6252) is tight; stop at 1287.14 is too far from entry (1281.7) for a late-session SELL. No clean setup—appears to be chasing.",
+      "sentiment": "No headline information available. Volume spike at 13:35 (27,498) suggests short-covering or profit-taking, but the lack of follow-through in the 13:40 candle (volume 983) indicates weak conviction. Sector-wide prints are not visible in the data.",
+      "macro": "NIFTY is down -0.79% but remains in a late-session grind (109 minutes to close). SELL entries in this window require exceptional structure, especially for a stock not leading the index tape. No alignment with broader index momentum.",
+      "risk": "Reward:risk of 2.5 is mathematically appealing, but the target (1268.11) is 3.75 ATR away, requiring a sharp move in 109 minutes—unlikely without a catalyst. Stop distance (1.5 ATR) is too wide for a late-session trade. No results risk, but the lack of follow-through volume raises execution risk. Feasibility is TIGHT due to time constraints."
+    },
+    "rationale": "NESTLEIND lacks a clean SELL setup with weak follow-through volume and no alignment with index tape. The late-session timing and choppy structure make this a high-risk chase. Requires a break below 1280.0 with volume > 50k to reconsider, but even then, the target is unlikely reachable in 109 minutes.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
