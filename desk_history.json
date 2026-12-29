@@ -8327,5 +8327,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261229-134122-NESTLEIND",
+    "signal_time": "2026-12-29T13:41:22+05:30",
+    "judged_at": "2026-12-29T13:41:44+05:30",
+    "age_min": 0.4,
+    "ticker": "NESTLEIND",
+    "action": "SELL",
+    "entry": 1281.7,
+    "stop": 1287.14,
+    "target": 1268.11,
+    "qty": 14,
+    "verdict": "SKIP",
+    "confidence": 78,
+    "trigger": "Valid only on a breakdown below 1278.90",
+    "setup_hash": "e760a034ae04dbdb9638dbc6a92bdb15ea707c34",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.8,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "Price is trapped in a tight range between 1279.00 and 1284.00 over the last 12 bars with RSI neutral at 49.91. Entering short at 1281.70 places the trade directly in the middle of chop rather than on a clean breakdown.",
+      "sentiment": "Tape reflects no directional edge; volume spiked on the 13:10 bounce (39,491) and the 13:35 test of 1284.00 (27,498) without sustained selling follow-through. Note that no headline or news feed information is available.",
+      "macro": "NIFTY is down -0.79% and flagged as oversold, increasing the risk of an afternoon short-covering bounce against fresh index short exposures with 109 minutes remaining.",
+      "risk": "Target of 1268.11 requires a 3.75 ATR move (13.59 points) in 109 minutes on a low-beta FMCG counter, making completion improbable given the lack of trend momentum."
+    },
+    "rationale": "SKIP NESTLEIND short. The stock is consolidating tightly between 1279.00 and 1284.00 with neutral RSI (49.91), and reaching a 3.75 ATR target in 109 minutes against an oversold broader market carries poor probability.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
