@@ -18004,5 +18004,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261229-110710-KOTAKBANK",
+    "signal_time": "2026-12-29T11:07:10+05:30",
+    "judged_at": "2026-12-29T11:07:33+05:30",
+    "age_min": 0.4,
+    "ticker": "KOTAKBANK",
+    "action": "BUY",
+    "entry": 517.8,
+    "stop": 515.43,
+    "target": 523.74,
+    "qty": 37,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break above 518.55 with volume > 300k and RSI > 60",
+    "setup_hash": "9066dad50e233ce20bd02893b216a97d0bbd822a",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.31,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 57.11 is neutral; ATR buffer (1.8993) suggests a tight stop (515.43) and a target (523.74) that requires a 3.13 ATR move. The last 5-minute candle (11:05) shows a doji-like structure with weak follow-through, lacking momentum. The 10:50 candle's high (518.55) was not sustained, indicating resistance. No clear breakout or breakdown structure is visible.",
+      "sentiment": "No headline information available. Volume spike at 10:50 (255689) suggests some interest, but the subsequent candles show fading momentum. Sector-wide prints are not visible in the provided data, but the NIFTY is trending down (-0.29%), which may limit upside participation.",
+      "macro": "Late-session entry (263 minutes to close) requires exceptional structure. The trade direction (BUY) is counter to the NIFTY's downward trend. Late-session reversals are rare and typically require a strong catalyst or clear breakout, neither of which is present here.",
+      "risk": "Reward:risk is 2.51, which is mathematically appealing, but the target distance (3.13 ATR) is aggressive for the remaining time (263 minutes). Stop distance (1.25 ATR) is tight, leaving little room for error. No results risk is flagged, but the lack of follow-through and weak candle structure increases execution risk."
+    },
+    "rationale": "KOTAKBANK lacks a clean technical setup for a late-session BUY in a downtrending NIFTY. The RSI is neutral, momentum is weak, and the resistance at 518.55 was not overcome. The trade would require a break above 518.55 with volume confirmation and an RSI push above 60 to be reconsidered, but even then, the time-to-close and index trend make this a high-risk proposition.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
