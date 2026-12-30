@@ -18636,5 +18636,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261230-141630-ASIANPAINT",
+    "signal_time": "2026-12-30T14:16:30+05:30",
+    "judged_at": "2026-12-30T14:16:57+05:30",
+    "age_min": 0.5,
+    "ticker": "JSWSTEEL",
+    "action": "SELL",
+    "entry": 1291.7,
+    "stop": 1296.87,
+    "target": 1278.78,
+    "qty": 14,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break below 1287.10 with RSI < 30 and volume spike > 2x average",
+    "setup_hash": "ce9ecf0457b1c5f60b4d3924cbccace6277f74ac",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.7,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 37.27 is neutral, not oversold. Last 5m candle (14:15) is a doji with no follow-through, indicating indecision. ATR buffer (4.29) suggests a tight stop (1.2 ATR) but target (3.01 ATR) is achievable in 74 minutes if momentum shifts. No clear breakout or breakdown structure; last 12 candles show choppy, sideways action with no decisive move.",
+      "sentiment": "No headline information available. Volume ratio (1.52) is elevated but not extreme; no clear sector-wide prints visible in the tape. Follow-through on the 14:10-14:15 pullback is weak, suggesting lack of conviction.",
+      "macro": "NIFTY is -0.67% from spot (25104.55), but late-session entries (74 minutes left) require exceptional structure. SELL action aligns with index weakness, but JSWSTEEL’s lack of momentum relative to the broader tape raises skepticism.",
+      "risk": "Reward:risk of 2.5 is mathematically appealing, but stop distance (1.2 ATR) is tight for a late-session trade. Feasibility is not flagged, but target distance (3.01 ATR) in 74 minutes is tight given current lack of momentum. No results risk, but earnings calendar is empty."
+    },
+    "rationale": "JSWSTEEL’s SELL setup lacks conviction due to neutral RSI, choppy tape, and weak follow-through. While the reward:risk is attractive, the late-session timing (74 minutes left) and absence of a clear breakdown structure make this a high-risk SKIP. Requires a break below 1287.10 with RSI < 30 and volume spike to reconsider.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
