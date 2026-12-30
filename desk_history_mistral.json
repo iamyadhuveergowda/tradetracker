@@ -18456,5 +18456,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261230-115353-MARUTI",
+    "signal_time": "2026-12-30T11:53:53+05:30",
+    "judged_at": "2026-12-30T11:54:16+05:30",
+    "age_min": 0.4,
+    "ticker": "MARUTI",
+    "action": "BUY",
+    "entry": 13094.0,
+    "stop": 13026.65,
+    "target": 13262.37,
+    "qty": 2,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break above 13119.0 with follow-through volume > 10k",
+    "setup_hash": "633370314688362c87ca69956109d6773c270178",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.01,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI (54.67) is neutral, not extreme. Candle structure shows a late-session push higher (11:45 candle) but lacks confirmation: 11:50 candle closed lower with high volume (2886) and failed to sustain momentum. ATR buffer (1.25) is tight for a late-session entry, and the stop (13026.65) is too close to the recent lows (13040-13051). The target (13262.37) is 3.12 ATR away, which is aggressive for 217 minutes remaining.",
+      "sentiment": "No headline information available. Volume behavior is mixed: the 11:15 candle (9190) suggests a late-session surge, but the 11:50 candle (2886) shows profit-taking or hesitation. Sector-wide prints (AUTO) are neutral, and no clear follow-through is visible.",
+      "macro": "NIFTY is neutral, and the trade direction (BUY) aligns with the late-session push but lacks macro confirmation. Late-session entries require exceptional structure, which is missing here. The index is not trending strongly, and the time remaining (217 minutes) is insufficient for a 3.12 ATR move.",
+      "risk": "Reward:risk (2.5) is decent, but the stop distance (1.25 ATR) is too tight for intraday risk management. Feasibility is empty, but the target distance (3.12 ATR) in 217 minutes is highly unlikely without a catalyst. No results risk is present, but the lack of follow-through and weak candle structure increases execution risk."
+    },
+    "rationale": "MARUTI’s late-session rally lacks confirmation, with the 11:50 candle closing lower and volume spiking without follow-through. The technical setup is weak (neutral RSI, tight ATR buffer), sentiment is unclear, and macro alignment is absent. The target is too aggressive for the time remaining, and the stop is too close to recent lows. SKIP unless a break above 13119.0 with volume > 10k occurs, which would warrant reassessment.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
