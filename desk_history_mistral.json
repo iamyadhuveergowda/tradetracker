@@ -18666,5 +18666,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261230-142038-BAJFINANCE",
+    "signal_time": "2026-12-30T14:20:38+05:30",
+    "judged_at": "2026-12-30T14:21:03+05:30",
+    "age_min": 0.4,
+    "ticker": "BAJFINANCE",
+    "action": "SELL",
+    "entry": 1080.7,
+    "stop": 1085.02,
+    "target": 1069.89,
+    "qty": 17,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break below 1078.50 with follow-through volume > 150k",
+    "setup_hash": "0a663168e5499472a5e516fba11051affb01271c",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.73,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 37.79 suggests oversold territory, but the last 12 candles show choppy, low-volume action with no clear breakout or breakdown. The 14:15 candle (1082.0-1081.1) is a doji-like structure with high volume (136199), but it lacks follow-through. The 14:20 candle (1081.0-1081.2) is a small range candle with low volume (5582), indicating indecision. ATR buffer (4.27) is not being respected—stop at 1085.02 is too tight for a SELL setup in this tape. No clean momentum or structure for a short.",
+      "sentiment": "No headline information available. Volume behavior is inconsistent: the 14:15 spike (136199) suggests some interest, but it failed to sustain. Sector-wide prints are not visible in the data, and the tape lacks a clear directional bias. The vol_ratio (2.48) is elevated but not extreme.",
+      "macro": "NIFTY is down -0.73% at 25091.35, but the time (14:20, 70 minutes to close) is late for a short setup unless there is a strong, clear breakdown. Late-session entries require exceptional structure, which is absent here. The index is not showing a definitive bearish reversal pattern.",
+      "risk": "Reward:risk is 2.5, which is mathematically attractive, but the stop distance (1.01 ATR) is too close for a SELL in this tape. The target (1069.89) is 2.53 ATR away, which is feasible in 70 minutes, but the lack of momentum and follow-through makes it unreliable. No results risk for BAJFINANCE today/tomorrow."
+    },
+    "rationale": "BAJFINANCE lacks a clean short setup at 14:20 with 70 minutes left. The tape shows indecision, no follow-through, and no clear breakdown. The SELL action is speculative without a stronger bearish candle or volume confirmation. Default to SKIP due to high risk of a false breakdown in late-session tape.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
