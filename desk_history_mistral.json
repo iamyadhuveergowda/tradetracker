@@ -18486,5 +18486,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261230-131121-ULTRACEMCO",
+    "signal_time": "2026-12-30T13:11:21+05:30",
+    "judged_at": "2026-12-30T13:11:43+05:30",
+    "age_min": 0.4,
+    "ticker": "ULTRACEMCO",
+    "action": "SELL",
+    "entry": 11670.0,
+    "stop": 11737.65,
+    "target": 11500.87,
+    "qty": 3,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break below 11640.0 with follow-through volume > 10k",
+    "setup_hash": "c073ccf3e1bbec23fbe185c0e1954e49eb9a8821",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.53,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 41.91 suggests neither overbought nor oversold conditions. The last 5m candle (13:10) is a small-bodied bullish candle with low volume (296), lacking momentum. The 12:40 candle shows a bearish engulfing pattern with high volume (6621), but the follow-through was weak (12:45-13:00 candles lack conviction). ATR buffer (45.10) is not violated by the stop (11737.65), but the target (11500.87) is 3.75 ATR away—too aggressive for the remaining 139 minutes. No clear breakout/breakdown structure.",
+      "sentiment": "No headline information available. Volume behavior is mixed: the 12:40 candle shows bearish intent with high volume, but subsequent candles lack follow-through. Sector-wide prints (cement) are neutral per scout reason, but no visible sector-wide momentum in the tape.",
+      "macro": "NIFTY is bearish (per scout reason), but the time of day (13:11, 139 minutes left) is late for a short entry. Late-session shorts require exceptional structure (e.g., clear breakdown with volume and momentum), which is absent here. The index may lack liquidity or directionality in the final hour.",
+      "risk": "Target distance (3.75 ATR) is too wide for the time remaining (139 minutes), making it infeasible. Stop distance (1.5 ATR) is reasonable, but the reward:risk (2.5) is misleading without conviction in the setup. No results risk, but the lack of follow-through and weak late-session structure make this a high-risk trade. Feasibility is empty, but the target is not achievable in the remaining time."
+    },
+    "rationale": "Weak late-session structure, no follow-through volume, and insufficient time to reach the target (3.75 ATR in 139 minutes) make this a high-risk SKIP. A valid entry would require a break below 11640.0 with sustained volume and momentum, which is not present in the current tape.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
