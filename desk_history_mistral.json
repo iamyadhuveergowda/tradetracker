@@ -18396,5 +18396,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261230-112241-NESTLEIND",
+    "signal_time": "2026-12-30T11:22:41+05:30",
+    "judged_at": "2026-12-30T11:23:03+05:30",
+    "age_min": 0.4,
+    "ticker": "NESTLEIND",
+    "action": "BUY",
+    "entry": 1293.9,
+    "stop": 1288.72,
+    "target": 1306.84,
+    "qty": 29,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "e7c8b182641ae6b60094a6ce8af9f4b67d747d38",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.04,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 52.1 suggests neutral momentum; ATR buffer (4.039) is tight for a late-session entry. The last 5m candle (11:20) shows a bullish engulfing pattern but lacks follow-through volume (56436 vs. prior 30550 at 11:15). Stop distance (1.28 ATR) is reasonable, but target (1306.84) is 3.2 ATR away—aggressive for 248 minutes left. No clear breakout structure; appears reactive to NIFTY neutral tape.",
+      "sentiment": "No headline information available. Volume spike at 11:15 (30550) suggests sector-wide FMCG rotation, but 11:20 candle volume (56436) lacks conviction. Follow-through is weak; tape shows no sector-wide momentum.",
+      "macro": "NIFTY is neutral; late-session entries require exceptional structure. FMCG is neutral per scout, but no alignment with index tape or time-of-day (248 minutes to close).",
+      "risk": "Target is 3.2 ATR away (feasibility: empty, no structural issue). Reward:risk 2.5 is decent, but stop (1288.72) is only 1.28 ATR below entry (1293.9), leaving little room for error. No results risk, but late-session volatility is high."
+    },
+    "rationale": "SKIP: Late-session entry lacks conviction despite bullish engulfing at 11:20. Weak follow-through volume, no sector-wide momentum, and aggressive target (3.2 ATR in 248 minutes) make this a high-risk setup. Neutral NIFTY and FMCG tape further reduce alignment.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
