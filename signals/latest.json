@@ -1,23 +1,23 @@
 {
-  "signal_id": "20261230-141630-ASIANPAINT",
-  "generated_at": "2026-12-30T14:16:30.643413+05:30",
-  "nifty_ltp": 25104.55,
+  "signal_id": "20261230-141835-ASIANPAINT",
+  "generated_at": "2026-12-30T14:18:35.705659+05:30",
+  "nifty_ltp": 25094.95,
   "candidates": [
     {
       "ticker": "ASIANPAINT",
       "signal": "SELL",
-      "ltp": 2419.9,
-      "stop": 2429.58,
-      "target": 2395.7,
+      "ltp": 2417.3,
+      "stop": 2426.97,
+      "target": 2393.13,
       "qty": 7,
       "indicators": {
         "rsi": 39.5,
         "atr": 8.489,
         "atr_5m": 5.0193,
-        "vwap": 2435.26,
+        "vwap": 2435.14,
         "vol_ratio": 2.13
       },
-      "scout_reason": "NIFTY 50 -0.67% oversold for SELL; size cut 50%",
+      "scout_reason": "NIFTY 50 -0.71% oversold for SELL; size cut 50%",
       "candles_5m": [
         [
           "12:40",
@@ -175,31 +175,31 @@
           "14:15",
           2420.6,
           2421.1,
-          2419.1,
-          2420.7,
-          2332
+          2415.9,
+          2417.4,
+          6876
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-30T14:16:34.460824+05:30"
+      "outcome_at": "2026-12-30T14:18:38.373197+05:30"
     },
     {
       "ticker": "JSWSTEEL",
       "signal": "SELL",
-      "ltp": 1291.7,
-      "stop": 1296.87,
-      "target": 1278.78,
+      "ltp": 1291.2,
+      "stop": 1296.36,
+      "target": 1278.29,
       "qty": 14,
       "indicators": {
         "rsi": 37.27,
         "atr": 4.2912,
         "atr_5m": 2.3736,
-        "vwap": 1311.94,
+        "vwap": 1311.86,
         "vol_ratio": 1.52
       },
-      "scout_reason": "NIFTY 50 -0.67% oversold for SELL; size cut 50%",
+      "scout_reason": "NIFTY 50 -0.71% oversold for SELL; size cut 50%",
       "candles_5m": [
         [
           "12:40",
@@ -357,15 +357,15 @@
           "14:15",
           1291.6,
           1292.3,
-          1291.6,
-          1291.6,
-          884
+          1291.0,
+          1291.4,
+          4953
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-30T14:16:34.460844+05:30"
+      "outcome_at": "2026-12-30T14:18:38.373215+05:30"
     }
   ]
 }
