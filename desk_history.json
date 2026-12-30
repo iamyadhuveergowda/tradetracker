@@ -8419,5 +8419,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261230-112241-NESTLEIND",
+    "signal_time": "2026-12-30T11:22:41+05:30",
+    "judged_at": "2026-12-30T11:23:01+05:30",
+    "age_min": 0.3,
+    "ticker": "NESTLEIND",
+    "action": "BUY",
+    "entry": 1293.9,
+    "stop": 1288.72,
+    "target": 1306.84,
+    "qty": 29,
+    "verdict": "SKIP",
+    "confidence": 75,
+    "trigger": "Valid only on a decisive close above 1295.70 on sustained volume",
+    "setup_hash": "e7c8b182641ae6b60094a6ce8af9f4b67d747d38",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.04,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI sits neutral at 52.1. While the 11:15 bar rebounded strongly from 1289.0 with 30,550 volume, the 11:20 bar tested 1295.50 before encountering selling pressure and closing lower at 1293.50 despite a 56,436 volume burst. This creates an upper wick into immediate resistance at 1295.70, making entry at 1293.90 vulnerable to overhead supply.",
+      "sentiment": "No headline news feed is available; sentiment is inferred purely from the tape. The massive volume ratio of 5.49 reflects heavy participation, but the stalling at 1295.50 suggests profit-taking or aggressive distribution absorbing the bounce.",
+      "macro": "NIFTY is neutral at 25268.5 and sector FMCG is neutral. With 248 minutes remaining, there is ample time left in the session, but lack of broader sector momentum offers no tailwind for an FMCG breakout.",
+      "risk": "Target distance is demanding at 3.2 ATR (1306.84) on an ATR of 4.039, requiring exceptional intraday range expansion from a defensive name. Stop distance is 1.28 ATR at 1288.72 below the 1289.0 low, yielding R:R of 2.5. No earnings results risk is recorded in the calendar."
+    },
+    "rationale": "Despite an impressive volume surge (vol ratio 5.49) off the 1289.0 low, NESTLEIND printed an upper wick at 1295.50 on the 11:20 bar against resistance at 1295.70. With FMCG neutral and a demanding 3.2 ATR target, chasing this bounce without a confirmed breakout above 1295.70 offers poor risk-reward.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
