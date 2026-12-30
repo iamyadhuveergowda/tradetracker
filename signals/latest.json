@@ -1,23 +1,23 @@
 {
-  "signal_id": "20261230-140139-ASIANPAINT",
-  "generated_at": "2026-12-30T14:01:39.759474+05:30",
-  "nifty_ltp": 25099.25,
+  "signal_id": "20261230-140352-ASIANPAINT",
+  "generated_at": "2026-12-30T14:03:52.719723+05:30",
+  "nifty_ltp": 25085.55,
   "candidates": [
     {
       "ticker": "ASIANPAINT",
       "signal": "SELL",
-      "ltp": 2423.6,
-      "stop": 2436.33,
-      "target": 2391.77,
+      "ltp": 2423.5,
+      "stop": 2436.23,
+      "target": 2391.67,
       "qty": 7,
       "indicators": {
         "rsi": 45.14,
         "atr": 8.489,
         "atr_5m": 5.1974,
-        "vwap": 2436.6,
+        "vwap": 2436.49,
         "vol_ratio": 1.92
       },
-      "scout_reason": "NIFTY 50 -0.69% oversold for SELL; size cut 50%",
+      "scout_reason": "NIFTY 50 -0.75% oversold for SELL; size cut 50%",
       "candles_5m": [
         [
           "12:25",
@@ -174,32 +174,32 @@
         [
           "14:00",
           2423.8,
-          2426.0,
-          2422.8,
-          2425.4,
-          4014
+          2427.4,
+          2422.6,
+          2423.6,
+          8897
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-30T14:01:47.155943+05:30"
+      "outcome_at": "2026-12-30T14:04:10.503095+05:30"
     },
     {
       "ticker": "DIVISLAB",
       "signal": "SELL",
-      "ltp": 13054.0,
-      "stop": 13157.16,
-      "target": 12796.09,
+      "ltp": 13055.0,
+      "stop": 13158.16,
+      "target": 12797.09,
       "qty": 1,
       "indicators": {
         "rsi": 42.39,
         "atr": 68.775,
         "atr_5m": 35.1437,
-        "vwap": 13121.29,
+        "vwap": 13121.08,
         "vol_ratio": 1.6
       },
-      "scout_reason": "NIFTY 50 -0.69% oversold for SELL; size cut 50%",
+      "scout_reason": "NIFTY 50 -0.75% oversold for SELL; size cut 50%",
       "candles_5m": [
         [
           "12:25",
@@ -356,32 +356,32 @@
         [
           "14:00",
           13041.0,
-          13056.0,
+          13062.0,
           13033.0,
-          13055.0,
-          6028
+          13060.0,
+          11609
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-30T14:01:47.155963+05:30"
+      "outcome_at": "2026-12-30T14:04:10.503113+05:30"
     },
     {
       "ticker": "SBICARD",
       "signal": "SELL",
-      "ltp": 525.45,
-      "stop": 528.56,
-      "target": 517.66,
+      "ltp": 524.95,
+      "stop": 528.06,
+      "target": 517.16,
       "qty": 36,
       "indicators": {
         "rsi": 43.05,
         "atr": 2.0766,
         "atr_5m": 1.1808,
-        "vwap": 529.41,
+        "vwap": 529.4,
         "vol_ratio": 3.87
       },
-      "scout_reason": "NIFTY 50 -0.69% oversold for SELL; size cut 50%",
+      "scout_reason": "NIFTY 50 -0.75% oversold for SELL; size cut 50%",
       "candles_5m": [
         [
           "12:25",
@@ -538,16 +538,16 @@
         [
           "14:00",
           525.25,
-          525.7,
-          525.05,
-          525.7,
-          1681
+          525.85,
+          524.55,
+          524.95,
+          3686
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-30T14:01:47.155970+05:30"
+      "outcome_at": "2026-12-30T14:04:10.503121+05:30"
     }
   ]
 }
