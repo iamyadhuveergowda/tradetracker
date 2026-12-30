@@ -67,3 +67,5 @@ pick_date,market,ticker,yf_symbol,ref_price,stop,target,watch_level,score,reason
 2026-12-28,NIFTY,SUNPHARMA,SUNPHARMA.NS,2149.0,2081.78,2317.05,2182.2,5,above 50d MA; 20d return +11.2%; RSI 70 strong; ATR 2.1% alive,44.81,69.7,0.1121,0.0214,PENDING,,,1
 2026-12-29,NIFTY,DIVISLAB,DIVISLAB.NS,13253.0,12822.5,14329.25,13040.0,6,above 50d MA; 20d return +12.1%; RSI 69 strong; near 20d high; ATR 2.2% alive,287.0,69.0,0.1206,0.0217,PENDING,,,1
 2026-12-29,NIFTY,SUNPHARMA,SUNPHARMA.NS,2167.5,2101.86,2331.59,2182.2,5,above 50d MA; 20d return +11.2%; RSI 70 strong; ATR 2.1% alive,43.76,69.7,0.1121,0.0214,PENDING,,,1
+2026-12-30,NIFTY,DIVISLAB,DIVISLAB.NS,13253.0,12822.5,14329.25,13280.0,6,above 50d MA; 20d return +9.0%; volume 1.2x avg; near 20d high; ATR 2.2% alive,287.0,73.6,0.09,0.0217,,,,0
+2026-12-30,NIFTY,EICHERMOT,EICHERMOT.NS,8400.0,8180.57,8948.57,8530.0,6,above 50d MA; 20d return +4.1%; RSI 62 strong; near 20d high; ATR 1.7% alive,146.29,61.6,0.0409,0.0174,,,,0
