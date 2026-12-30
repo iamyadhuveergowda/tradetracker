@@ -18426,5 +18426,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261230-114817-TCS",
+    "signal_time": "2026-12-30T11:48:17+05:30",
+    "judged_at": "2026-12-30T11:48:39+05:30",
+    "age_min": 0.4,
+    "ticker": "TCS",
+    "action": "BUY",
+    "entry": 2490.6,
+    "stop": 2479.49,
+    "target": 2518.39,
+    "qty": 15,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "d39439700f15562e289900a033f2f804ff9eb5bb",
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.04,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 54.47 is neutral, not overbought or oversold. The last 5-minute candle (11:45) closed at entry price (2490.6) but lacks follow-through momentum: high of 2491.0 is only 0.4% above entry, with volume (3718) dropping sharply from the 11:40 spike (23467). ATR buffer (8.89) suggests a stop at 2479.49 is ~1.25 ATR away, but the candle structure shows no clear breakout or rejection. The 11:40 candle (2494.5 high) was a late-session spike but failed to sustain, indicating weak follow-through. No clean setup; this appears to be a chase.",
+      "sentiment": "No headline information available. Volume behavior shows a late-session spike at 11:40 (23467) but no sector-wide IT follow-through in the last 12 candles. The 11:45 candle's volume (3718) is low relative to the 11:40 surge, suggesting lack of conviction. No visible tape-driven momentum in IT beyond TCS.",
+      "macro": "NIFTY is neutral per scout reason, but the time-to-close (222 minutes) is insufficient for a late-session entry like this. The index is unlikely to rally meaningfully in the remaining time, and TCS's structure does not align with a late-session breakout theme. Late-session entries require exceptional structure or a clear index tailwind, neither of which is present here.",
+      "risk": "Reward:risk is 2.5, but the target (2518.39) is 3.13 ATR away, which is aggressive given the time left (222 minutes). Stop distance (1.25 ATR) is reasonable, but the lack of momentum and weak follow-through increases the risk of a false breakout. No results risk (empty field), but the late-session timing and weak tape context elevate risk. Feasibility is empty, but the target distance and time left make this TIGHT at best."
+    },
+    "rationale": "TCS lacks a clean technical setup, with weak follow-through and no sector-wide momentum. The late-session timing (222 minutes to close) and neutral NIFTY context make this a high-risk chase. Skip despite the reward:risk ratio, as the structure does not justify the target's feasibility in the remaining time.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
