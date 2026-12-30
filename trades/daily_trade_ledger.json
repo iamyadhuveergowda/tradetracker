@@ -4166,7 +4166,7 @@
     "open": 1293.2,
     "high": 1295.5,
     "low": 1291.3,
-    "close": 1290.1,
+    "close": 1290.8,
     "time": "11:28:13",
     "status": "OPEN ⏳",
     "exit_price": null,
@@ -4180,7 +4180,7 @@
       }
     ],
     "mode": "PAPER",
-    "last_price": 1290.1,
+    "last_price": 1290.8,
     "atr": 4.039,
     "target_booked": false,
     "breakeven_set": false,
