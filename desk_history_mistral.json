@@ -18606,5 +18606,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261230-140615-AXISBANK",
+    "signal_time": "2026-12-30T14:06:15+05:30",
+    "judged_at": "2026-12-30T14:06:40+05:30",
+    "age_min": 0.4,
+    "ticker": "AXISBANK",
+    "action": "SELL",
+    "entry": 1388.5,
+    "stop": 1395.1,
+    "target": 1372.01,
+    "qty": 13,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "fb3998a8f0e1b060812e303d4ab08315ec3bc8be",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.77,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 37.79 suggests oversold conditions, but candle structure lacks conviction. The last 5-minute candle (14:05) closed at 1389.3, above the entry price (1388.5), with weak follow-through (high 1389.8, low 1387.9). Volume spike at 14:00 (39677) appears to be a late-session dump, but no clear breakout/breakdown structure is visible. ATR buffer (4.3976) is tight for a SELL setup, and the stop (1395.1) is too far from current price (1389.3) to be actionable in the remaining 84 minutes. Target (1372.01) is 3.75 ATR away, which is feasible but requires a strong move in the last hour of trading.",
+      "sentiment": "No headline information available. Volume behavior shows a late-session surge at 14:00, but no clear sector-wide prints or follow-through in the last 12 candles. The oversold condition (NIFTY -0.79%) may be a contrarian signal, but tape lacks confirmation.",
+      "macro": "SELL aligns with NIFTY's late-session weakness, but timing is poor. Late-session entries (84 minutes left) require exceptional structure, which is absent here. The trade direction is valid, but the lack of momentum and weak candle structure make it risky.",
+      "risk": "Reward:risk of 2.5 is attractive, but stop distance (1.5 ATR) is too wide for a SELL in this session. Target is feasible (3.75 ATR in 84 minutes), but the lack of a clear breakdown (e.g., close below 1388.0) makes the trade speculative. No results risk, but late-session volatility is high. Feasibility is not explicitly marked as INFEASIBLE, but the structure is insufficient for a GO."
+    },
+    "rationale": "SKIP AXISBANK SELL due to weak candle structure, lack of follow-through, and poor late-session timing. While the oversold RSI and NIFTY tape support the trade direction, the absence of a clear breakdown and wide stop distance make it unactionable. Requires a stronger breakdown (e.g., close below 1388.0) to reconsider.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
