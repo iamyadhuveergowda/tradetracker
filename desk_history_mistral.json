@@ -18361,9 +18361,9 @@
       "risk": "Target (10620.4) is 3.12 ATR away, but feasibility is TIGHT (270 mins left). Stop at 10457.44 (1.25 ATR) is too close for a 2.5:1 reward:risk setup. No results risk, but pre-open/earnings volatility is unaccounted for."
     },
     "rationale": "BAJAJ-AUTO’s 11:00 bullish engulfing lacks follow-through volume and sector context. Late-session entries demand stronger structure; skip unless a break above 10531.0 with >50k volume materializes.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-30T23:34:52+05:30"
   },
   {
     "signal_id": "20261230-110052-DRREDDY",
@@ -18393,9 +18393,9 @@
       "risk": "SELL filtered: NIFTY 50 day +0.25% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day +0.25% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "TARGET",
+    "outcome_r": 2.5,
+    "outcome_at": "2026-12-30T23:34:52+05:30"
   },
   {
     "signal_id": "20261230-112241-NESTLEIND",
@@ -18423,9 +18423,9 @@
       "risk": "Target is 3.2 ATR away (feasibility: empty, no structural issue). Reward:risk 2.5 is decent, but stop (1288.72) is only 1.28 ATR below entry (1293.9), leaving little room for error. No results risk, but late-session volatility is high."
     },
     "rationale": "SKIP: Late-session entry lacks conviction despite bullish engulfing at 11:20. Weak follow-through volume, no sector-wide momentum, and aggressive target (3.2 ATR in 248 minutes) make this a high-risk setup. Neutral NIFTY and FMCG tape further reduce alignment.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-30T23:34:52+05:30"
   },
   {
     "signal_id": "20261230-114817-TCS",
@@ -18453,9 +18453,9 @@
       "risk": "Reward:risk is 2.5, but the target (2518.39) is 3.13 ATR away, which is aggressive given the time left (222 minutes). Stop distance (1.25 ATR) is reasonable, but the lack of momentum and weak follow-through increases the risk of a false breakout. No results risk (empty field), but the late-session timing and weak tape context elevate risk. Feasibility is empty, but the target distance and time left make this TIGHT at best."
     },
     "rationale": "TCS lacks a clean technical setup, with weak follow-through and no sector-wide momentum. The late-session timing (222 minutes to close) and neutral NIFTY context make this a high-risk chase. Skip despite the reward:risk ratio, as the structure does not justify the target's feasibility in the remaining time.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 1.67,
+    "outcome_at": "2026-12-30T23:34:52+05:30"
   },
   {
     "signal_id": "20261230-115353-MARUTI",
@@ -18483,9 +18483,9 @@
       "risk": "Reward:risk (2.5) is decent, but the stop distance (1.25 ATR) is too tight for intraday risk management. Feasibility is empty, but the target distance (3.12 ATR) in 217 minutes is highly unlikely without a catalyst. No results risk is present, but the lack of follow-through and weak candle structure increases execution risk."
     },
     "rationale": "MARUTI’s late-session rally lacks confirmation, with the 11:50 candle closing lower and volume spiking without follow-through. The technical setup is weak (neutral RSI, tight ATR buffer), sentiment is unclear, and macro alignment is absent. The target is too aggressive for the time remaining, and the stop is too close to recent lows. SKIP unless a break above 13119.0 with volume > 10k occurs, which would warrant reassessment.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-30T23:34:52+05:30"
   },
   {
     "signal_id": "20261230-131121-ULTRACEMCO",
@@ -18513,9 +18513,9 @@
       "risk": "Target distance (3.75 ATR) is too wide for the time remaining (139 minutes), making it infeasible. Stop distance (1.5 ATR) is reasonable, but the reward:risk (2.5) is misleading without conviction in the setup. No results risk, but the lack of follow-through and weak late-session structure make this a high-risk trade. Feasibility is empty, but the target is not achievable in the remaining time."
     },
     "rationale": "Weak late-session structure, no follow-through volume, and insufficient time to reach the target (3.75 ATR in 139 minutes) make this a high-risk SKIP. A valid entry would require a break below 11640.0 with sustained volume and momentum, which is not present in the current tape.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.72,
+    "outcome_at": "2026-12-30T23:34:52+05:30"
   },
   {
     "signal_id": "20261230-140139-ASIANPAINT",
@@ -18543,9 +18543,9 @@
       "risk": "Stop distance (1.5 ATR) is reasonable, but target (2391.77) is 3.75 ATR away, requiring a sustained move in 89 mins. Reward:risk of 2.5 is mathematically appealing but structurally weak given the time left. No results risk."
     },
     "rationale": "Late-session sell setup lacks conviction due to weak candle structure, no clear follow-through, and proximity to session lows. SKIP unless a break below 2420 confirms exhaustion.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": -0.58,
+    "outcome_at": "2026-12-30T23:34:52+05:30"
   },
   {
     "signal_id": "20261230-140139-ASIANPAINT",
@@ -18573,9 +18573,9 @@
       "risk": "Stop distance (1.5 ATR) is tight given ATR of 68.775, and target (12796.09) is 3.75 ATR away—unrealistic in 89 mins. Reward:risk of 2.5 is misleading due to time constraints. No results risk."
     },
     "rationale": "Descending triangle breakdown lacks volume confirmation and is structurally weak for a late-session sell. SKIP unless a decisive break below 13040 with volume > 25k materializes.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-30T23:34:52+05:30"
   },
   {
     "signal_id": "20261230-140139-ASIANPAINT",
@@ -18603,9 +18603,9 @@
       "risk": "Stop distance (1.5 ATR) is tight, and target (517.66) is 3.75 ATR away—feasible in 89 mins if momentum persists. Reward:risk of 2.5 is acceptable given the volume confirmation. No results risk."
     },
     "rationale": "High-volume breakdown with clear bearish structure justifies a GO, but only on a close below 525.00 with volume > 15k. Tight stop and macro alignment with NIFTY weakness mitigate late-session risk.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 1.16,
+    "outcome_at": "2026-12-30T23:34:52+05:30"
   },
   {
     "signal_id": "20261230-140615-AXISBANK",
@@ -18633,9 +18633,9 @@
       "risk": "Reward:risk of 2.5 is attractive, but stop distance (1.5 ATR) is too wide for a SELL in this session. Target is feasible (3.75 ATR in 84 minutes), but the lack of a clear breakdown (e.g., close below 1388.0) makes the trade speculative. No results risk, but late-session volatility is high. Feasibility is not explicitly marked as INFEASIBLE, but the structure is insufficient for a GO."
     },
     "rationale": "SKIP AXISBANK SELL due to weak candle structure, lack of follow-through, and poor late-session timing. While the oversold RSI and NIFTY tape support the trade direction, the absence of a clear breakdown and wide stop distance make it unactionable. Requires a stronger breakdown (e.g., close below 1388.0) to reconsider.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-30T23:34:52+05:30"
   },
   {
     "signal_id": "20261230-141630-ASIANPAINT",
@@ -18663,9 +18663,9 @@
       "risk": "Reward:risk of 2.5 is mathematically appealing, but stop distance (1.2 ATR) is tight for a late-session trade. Feasibility is not flagged, but target distance (3.01 ATR) in 74 minutes is tight given current lack of momentum. No results risk, but earnings calendar is empty."
     },
     "rationale": "JSWSTEEL’s SELL setup lacks conviction due to neutral RSI, choppy tape, and weak follow-through. While the reward:risk is attractive, the late-session timing (74 minutes left) and absence of a clear breakdown structure make this a high-risk SKIP. Requires a break below 1287.10 with RSI < 30 and volume spike to reconsider.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-30T23:34:52+05:30"
   },
   {
     "signal_id": "20261230-142038-BAJFINANCE",
@@ -18693,8 +18693,8 @@
       "risk": "Reward:risk is 2.5, which is mathematically attractive, but the stop distance (1.01 ATR) is too close for a SELL in this tape. The target (1069.89) is 2.53 ATR away, which is feasible in 70 minutes, but the lack of momentum and follow-through makes it unreliable. No results risk for BAJFINANCE today/tomorrow."
     },
     "rationale": "BAJFINANCE lacks a clean short setup at 14:20 with 70 minutes left. The tape shows indecision, no follow-through, and no clear breakdown. The SELL action is speculative without a stronger bearish candle or volume confirmation. Default to SKIP due to high risk of a false breakdown in late-session tape.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-30T23:34:52+05:30"
   }
 ]
