@@ -1,23 +1,23 @@
 {
-  "signal_id": "20261230-131121-ULTRACEMCO",
-  "generated_at": "2026-12-30T13:11:21.277706+05:30",
-  "nifty_ltp": 25139.85,
+  "signal_id": "20261230-131407-ULTRACEMCO",
+  "generated_at": "2026-12-30T13:14:07.685393+05:30",
+  "nifty_ltp": 25116.15,
   "candidates": [
     {
       "ticker": "ULTRACEMCO",
       "signal": "SELL",
-      "ltp": 11670.0,
-      "stop": 11737.65,
-      "target": 11500.87,
-      "qty": 3,
+      "ltp": 11674.0,
+      "stop": 11741.65,
+      "target": 11504.87,
+      "qty": 1,
       "indicators": {
         "rsi": 41.91,
         "atr": 45.1012,
         "atr_5m": 24.8995,
-        "vwap": 11732.5,
+        "vwap": 11732.21,
         "vol_ratio": 2.06
       },
-      "scout_reason": "NIFTY BEARISH, sector CEMENT NEUTRAL",
+      "scout_reason": "NIFTY 50 -0.63% oversold for SELL; size cut 50%",
       "candles_5m": [
         [
           "11:35",
@@ -174,16 +174,16 @@
         [
           "13:10",
           11668.0,
-          11675.0,
+          11687.0,
           11667.0,
-          11673.0,
-          296
+          11677.0,
+          1154
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-30T13:11:22.013133+05:30"
+      "outcome_at": "2026-12-30T13:14:08.502041+05:30"
     }
   ]
 }
