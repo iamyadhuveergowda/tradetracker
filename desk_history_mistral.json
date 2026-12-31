@@ -18758,5 +18758,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261231-112115-BAJAJ-AUTO",
+    "signal_time": "2026-12-31T11:21:15+05:30",
+    "judged_at": "2026-12-31T11:21:38+05:30",
+    "age_min": 0.4,
+    "ticker": "BAJAJ-AUTO",
+    "action": "BUY",
+    "entry": 10574.0,
+    "stop": 10502.12,
+    "target": 10753.7,
+    "qty": 3,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "b2cbe5438ff50a9e106cebdc90afba4112c3d9e7",
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.1,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 59.47 suggests neutral momentum, not overbought or oversold. The last 5-minute candle (11:20) shows a small bullish close (10577) with a narrow range (10570-10586), lacking follow-through volume (1512) or momentum. The 1.5 ATR stop (10502.12) is too far from entry (10574) for a late-session trade, and the target (10753.7) requires a 1.78% move in 249 minutes (~4.1 ATRs), which is aggressive for the remaining time. No clear breakout or reversal structure is visible.",
+      "sentiment": "No headline information available. Volume ratio (2.52) is elevated but not exceptional, and the tape shows no sector-wide AUTO follow-through. The last 12 candles indicate choppy, low-volume action with no clear directional bias.",
+      "macro": "NIFTY is neutral, and the AUTO sector is also neutral. Late-session entries require exceptional structure, especially with only 249 minutes left. The trade direction (BUY) does not align with a strong macro narrative or index tape momentum.",
+      "risk": "Reward:risk is 2.5, but the target distance (3.75 ATR) is too large for the remaining time (249 minutes). Stop distance (1.5 ATR) is reasonable but too far for a late-session trade. No results risk, but the lack of follow-through and weak candle structure increases execution risk. Feasibility is empty, but the target is **TIGHT** given the time left."
+    },
+    "rationale": "SKIP: Weak candle structure, no sector-wide follow-through, and aggressive target distance (3.75 ATR) in 249 minutes. Late-session entries require stronger confirmation, and the current setup lacks momentum or volume validation. Confidence in SKIP is high (85) due to the lack of actionable structure.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
