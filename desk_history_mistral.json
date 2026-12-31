@@ -18910,5 +18910,37 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261231-122820-LT",
+    "signal_time": "2026-12-31T12:28:20+05:30",
+    "judged_at": "2026-12-31T12:28:42+05:30",
+    "age_min": 0.4,
+    "ticker": "LT",
+    "action": "SELL",
+    "entry": 4143.6,
+    "stop": 4163.63,
+    "target": 4093.52,
+    "qty": 9,
+    "verdict": "SKIP",
+    "confidence": null,
+    "filter": "SELL_FILTER_REGIME",
+    "raw_verdict": null,
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.07,
+    "setup_hash": "82294cd76c140eb070a50b92ec3cb735f77decec",
+    "trigger": "",
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "",
+      "sentiment": "",
+      "macro": "",
+      "risk": "SELL filtered: NIFTY 50 day -0.07% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
+    },
+    "rationale": "SELL filtered: NIFTY 50 day -0.07% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
