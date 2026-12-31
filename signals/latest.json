@@ -1,14 +1,14 @@
 {
-  "signal_id": "20261231-120036-TATASTEEL",
-  "generated_at": "2026-12-31T12:00:36.034668+05:30",
-  "nifty_ltp": 25075.7,
+  "signal_id": "20261231-120236-TATASTEEL",
+  "generated_at": "2026-12-31T12:02:36.645978+05:30",
+  "nifty_ltp": 25080.4,
   "candidates": [
     {
       "ticker": "TATASTEEL",
       "signal": "BUY",
-      "ltp": 157.0,
-      "stop": 155.87,
-      "target": 159.82,
+      "ltp": 157.06,
+      "stop": 155.93,
+      "target": 159.88,
       "qty": 242,
       "indicators": {
         "rsi": 56.72,
@@ -174,16 +174,16 @@
         [
           "12:00",
           157.0,
-          157.07,
+          157.19,
           156.94,
-          157.07,
-          12203
+          157.1,
+          78893
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-31T12:00:38.844212+05:30"
+      "outcome_at": "2026-12-31T12:02:37.845934+05:30"
     }
   ]
 }
