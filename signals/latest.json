@@ -1,23 +1,23 @@
 {
-  "signal_id": "20261231-133242-TITAN",
-  "generated_at": "2026-12-31T13:32:42.593798+05:30",
-  "nifty_ltp": 25176.75,
+  "signal_id": "20261231-133443-TITAN",
+  "generated_at": "2026-12-31T13:34:43.077190+05:30",
+  "nifty_ltp": 25141.35,
   "candidates": [
     {
       "ticker": "TITAN",
       "signal": "SELL",
-      "ltp": 4698.0,
-      "stop": 4727.93,
-      "target": 4623.18,
-      "qty": 4,
+      "ltp": 4688.9,
+      "stop": 4718.83,
+      "target": 4614.08,
+      "qty": 8,
       "indicators": {
         "rsi": 48.7,
         "atr": 19.9511,
         "atr_5m": 9.2694,
-        "vwap": 4698.44,
+        "vwap": 4698.37,
         "vol_ratio": 3.22
       },
-      "scout_reason": "NIFTY 50 +0.39% trending; SELL size cut 50%",
+      "scout_reason": "NIFTY BULLISH, sector CONSUMER GOODS NEUTRAL",
       "candles_5m": [
         [
           "11:55",
@@ -175,15 +175,15 @@
           "13:30",
           4696.8,
           4699.0,
-          4695.1,
-          4695.1,
-          1971
+          4688.0,
+          4690.9,
+          4089
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-31T13:32:45.151773+05:30"
+      "outcome_at": "2026-12-31T13:34:44.132931+05:30"
     }
   ]
 }
