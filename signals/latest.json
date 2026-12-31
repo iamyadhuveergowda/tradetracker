@@ -1,20 +1,20 @@
 {
-  "signal_id": "20261231-140605-BAJAJ-AUTO",
-  "generated_at": "2026-12-31T14:06:05.542459+05:30",
-  "nifty_ltp": 25155.65,
+  "signal_id": "20261231-140809-BAJAJ-AUTO",
+  "generated_at": "2026-12-31T14:08:09.172507+05:30",
+  "nifty_ltp": 25147.25,
   "candidates": [
     {
       "ticker": "BAJAJ-AUTO",
       "signal": "BUY",
-      "ltp": 10642.0,
-      "stop": 10572.87,
-      "target": 10814.83,
+      "ltp": 10637.0,
+      "stop": 10567.87,
+      "target": 10809.83,
       "qty": 3,
       "indicators": {
         "rsi": 55.84,
         "atr": 46.0877,
         "atr_5m": 23.7513,
-        "vwap": 10507.61,
+        "vwap": 10507.88,
         "vol_ratio": 2.07
       },
       "scout_reason": "NIFTY BULLISH, sector AUTO BULLISH",
@@ -174,29 +174,29 @@
         [
           "14:05",
           10635.0,
-          10642.0,
+          10643.0,
           10634.0,
-          10636.0,
-          260
+          10637.0,
+          1180
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-31T14:06:08.984602+05:30"
+      "outcome_at": "2026-12-31T14:08:13.137766+05:30"
     },
     {
       "ticker": "ADANIPORTS",
       "signal": "BUY",
-      "ltp": 1844.3,
-      "stop": 1836.37,
-      "target": 1864.11,
+      "ltp": 1844.0,
+      "stop": 1836.07,
+      "target": 1863.81,
       "qty": 20,
       "indicators": {
         "rsi": 63.44,
         "atr": 5.284,
         "atr_5m": 2.9545,
-        "vwap": 1836.34,
+        "vwap": 1836.39,
         "vol_ratio": 1.59
       },
       "scout_reason": "NIFTY BULLISH, sector INFRASTRUCTURE NEUTRAL",
@@ -356,16 +356,16 @@
         [
           "14:05",
           1844.3,
-          1845.1,
-          1844.2,
-          1844.3,
-          1962
+          1845.3,
+          1844.0,
+          1844.1,
+          7732
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
-      "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-31T14:06:08.984622+05:30"
+      "outcome_reason": "STOP_IN_NOISE: stop 1836.07 is within 1.0*ATR (5.284) of level 1836.2 tested twice (12:35,12:40); TIME_DECAY: target distance 19.81 exceeds 1.5*expected_travel 16.34",
+      "outcome_at": "2026-12-31T14:08:13.137788+05:30"
     }
   ]
 }
