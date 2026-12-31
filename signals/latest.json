@@ -1,20 +1,20 @@
 {
-  "signal_id": "20261231-122054-EICHERMOT",
-  "generated_at": "2026-12-31T12:20:54.611758+05:30",
-  "nifty_ltp": 25069.45,
+  "signal_id": "20261231-122339-EICHERMOT",
+  "generated_at": "2026-12-31T12:23:39.750813+05:30",
+  "nifty_ltp": 25065.8,
   "candidates": [
     {
       "ticker": "EICHERMOT",
       "signal": "BUY",
-      "ltp": 8437.5,
-      "stop": 8380.83,
-      "target": 8579.17,
+      "ltp": 8441.5,
+      "stop": 8384.83,
+      "target": 8583.17,
       "qty": 4,
       "indicators": {
         "rsi": 52.45,
         "atr": 37.7798,
         "atr_5m": 18.8711,
-        "vwap": 8423.9,
+        "vwap": 8424.09,
         "vol_ratio": 3.76
       },
       "scout_reason": "NIFTY NEUTRAL, sector AUTO NEUTRAL",
@@ -174,16 +174,16 @@
         [
           "12:20",
           8446.0,
-          8446.0,
+          8447.0,
           8434.5,
-          8438.5,
-          4607
+          8443.0,
+          5632
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-31T12:20:55.372842+05:30"
+      "outcome_at": "2026-12-31T12:23:40.510048+05:30"
     }
   ]
 }
