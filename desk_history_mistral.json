@@ -18974,5 +18974,37 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261231-133740-ULTRACEMCO",
+    "signal_time": "2026-12-31T13:37:40+05:30",
+    "judged_at": "2026-12-31T13:38:03+05:30",
+    "age_min": 0.4,
+    "ticker": "ULTRACEMCO",
+    "action": "SELL",
+    "entry": 11519.0,
+    "stop": 11607.13,
+    "target": 11298.68,
+    "qty": 1,
+    "verdict": "SKIP",
+    "confidence": null,
+    "filter": "SELL_FILTER_REGIME",
+    "raw_verdict": null,
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.28,
+    "setup_hash": "046b51c14a967cd70736d0c8a192cf4ffab5170a",
+    "trigger": "",
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "",
+      "sentiment": "",
+      "macro": "",
+      "risk": "SELL filtered: NIFTY 50 day +0.28% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
+    },
+    "rationale": "SELL filtered: NIFTY 50 day +0.28% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
