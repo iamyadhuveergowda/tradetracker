@@ -8536,9 +8536,9 @@
       "risk": "Stop at 1828.04 sits 1.50 ATR below entry (under the 1830.60 swing low), but the target at 1858.69 requires a 3.75 ATR (21.89 pt) expansion well above the morning peak of 1843.10, which is unrealistic in a neutral environment."
     },
     "rationale": "ADANIPORTS is consolidating in a narrow band following a dip to 1830.60. Without index tailwinds and with stiff overhead resistance near 1839.00-1840.50, seeking a 3.75 ATR target at 1858.69 is premature; pass until a decisive breakout occurs.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 1.27,
+    "outcome_at": "2026-12-31T23:25:21+05:30"
   },
   {
     "signal_id": "20261231-111631-ICICIBANK",
@@ -8568,9 +8568,9 @@
       "risk": "SELL filtered: NIFTY 50 day +0.15% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day +0.15% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.0,
+    "outcome_at": "2026-12-31T23:25:21+05:30"
   },
   {
     "signal_id": "20261231-113257-BAJAJ-AUTO",
@@ -8598,9 +8598,9 @@
       "risk": "Target distance is demanding at 3.75 ATR (186.63 points to 10783.63), while stop distance is 1.5 ATR (10522.35). Given the morning range is under 100 points and the sector is neutral, capturing 3.75 ATR in the remaining 238 minutes carries high execution drag despite the nominal 2.5 reward-to-risk ratio. Results risk is not present in the calendar."
     },
     "rationale": "SKIP BAJAJ-AUTO at 10597.00. Despite a solid volume burst at 11:25, upper rejection at 10620.00 and an ambitious 3.75 ATR target distance in a neutral index and sector environment make the reward unrealistic intraday without confirmed continuation above 10620.00.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "TARGET",
+    "outcome_r": 2.5,
+    "outcome_at": "2026-12-31T23:25:21+05:30"
   },
   {
     "signal_id": "20261231-115313-GRASIM",
@@ -8628,9 +8628,9 @@
       "risk": "Target of 3190.54 requires a 63.24-point run (3.75 ATR) against an ATR of 16.87 in 217 minutes, which is overly ambitious for a flat intraday regime. Results risk is not applicable (empty)."
     },
     "rationale": "SKIP. GRASIM is grinding sideways with dominant volume on down-bars and RSI hovering near 50. Expecting a 3.75 ATR expansion to 3190.54 without sector or index tailwinds in the remaining 217 minutes is poor risk-reward.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.13,
+    "outcome_at": "2026-12-31T23:25:21+05:30"
   },
   {
     "signal_id": "20261231-122820-LT",
@@ -8660,9 +8660,9 @@
       "risk": "SELL filtered: NIFTY 50 day -0.07% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day -0.07% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2026-12-31T23:25:21+05:30"
   },
   {
     "signal_id": "20261231-133242-TITAN",
@@ -8692,9 +8692,9 @@
       "risk": "SELL filtered: NIFTY 50 day +0.34% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day +0.34% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": -0.8,
+    "outcome_at": "2026-12-31T23:25:21+05:30"
   },
   {
     "signal_id": "20261231-133740-ULTRACEMCO",
@@ -8724,8 +8724,8 @@
       "risk": "SELL filtered: NIFTY 50 day +0.28% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day +0.28% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": -0.52,
+    "outcome_at": "2026-12-31T23:25:21+05:30"
   }
 ]
