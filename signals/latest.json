@@ -1,23 +1,23 @@
 {
-  "signal_id": "20261231-125642-ICICIBANK",
-  "generated_at": "2026-12-31T12:56:42.861763+05:30",
-  "nifty_ltp": 25138.5,
+  "signal_id": "20261231-125842-ICICIBANK",
+  "generated_at": "2026-12-31T12:58:42.942947+05:30",
+  "nifty_ltp": 25156.95,
   "candidates": [
     {
       "ticker": "ICICIBANK",
       "signal": "SELL",
-      "ltp": 1623.3,
-      "stop": 1631.7,
-      "target": 1602.29,
-      "qty": 23,
+      "ltp": 1622.7,
+      "stop": 1631.1,
+      "target": 1601.69,
+      "qty": 11,
       "indicators": {
         "rsi": 39.02,
         "atr": 5.6015,
         "atr_5m": 3.0946,
-        "vwap": 1627.27,
+        "vwap": 1626.97,
         "vol_ratio": 2.43
       },
-      "scout_reason": "NIFTY NEUTRAL, sector BANK NEUTRAL",
+      "scout_reason": "NIFTY 50 +0.31% trending; SELL size cut 50%",
       "candles_5m": [
         [
           "11:20",
@@ -175,15 +175,15 @@
           "12:55",
           1620.4,
           1623.5,
-          1620.4,
-          1623.4,
-          24832
+          1620.0,
+          1622.6,
+          290209
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-31T12:56:43.873232+05:30"
+      "outcome_at": "2026-12-31T12:58:43.982937+05:30"
     }
   ]
 }
