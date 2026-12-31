@@ -18942,5 +18942,37 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261231-133242-TITAN",
+    "signal_time": "2026-12-31T13:32:42+05:30",
+    "judged_at": "2026-12-31T13:33:03+05:30",
+    "age_min": 0.4,
+    "ticker": "TITAN",
+    "action": "SELL",
+    "entry": 4698.0,
+    "stop": 4727.93,
+    "target": 4623.18,
+    "qty": 4,
+    "verdict": "SKIP",
+    "confidence": null,
+    "filter": "SELL_FILTER_REGIME",
+    "raw_verdict": null,
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.34,
+    "setup_hash": "b9bc9fb90af50364907279b090c7c00fa09dd40f",
+    "trigger": "",
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "",
+      "sentiment": "",
+      "macro": "",
+      "risk": "SELL filtered: NIFTY 50 day +0.34% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
+    },
+    "rationale": "SELL filtered: NIFTY 50 day +0.34% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
