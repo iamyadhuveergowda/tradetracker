@@ -19006,5 +19006,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261231-135027-HEROMOTOCO",
+    "signal_time": "2026-12-31T13:50:27+05:30",
+    "judged_at": "2026-12-31T13:50:47+05:30",
+    "age_min": 0.3,
+    "ticker": "HEROMOTOCO",
+    "action": "BUY",
+    "entry": 5284.0,
+    "stop": 5251.69,
+    "target": 5364.77,
+    "qty": 7,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "389fb52039b3b1c01410bb6565cccc91ce5e9cb3",
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.29,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "Momentum is weak: RSI (57.76) is neutral, and the last 5-minute candle (13:50) is a doji with no clear follow-through. The stock failed to sustain a break above 5285, closing flat at 5281.5 after a choppy session. ATR buffer (1.5x stop distance) is tight, and the target (5364.77) requires a 1.5% move in 100 minutes, which is unlikely given the lack of momentum and late-session timing.",
+      "sentiment": "No headline information available. Volume behavior is mixed: the 13:45 candle saw a spike (9115), but it was followed by a lackluster close at 5281.5 with low volume (181). Sector-wide prints (AUTO) are not strongly bullish; the tape shows hesitation rather than follow-through.",
+      "macro": "The trade direction (BUY) aligns with the NIFTY being bullish, but the timing is poor. Late-session entries (100 minutes to close) require exceptional structure, which is absent here. The stock is not leading the index tape; it is lagging and showing indecision.",
+      "risk": "Reward:risk (2.5) is mathematically attractive, but the target (5364.77) is **INFEASIBLE** given the time remaining (100 minutes) and the lack of momentum. Stop distance (1.5 ATR) is reasonable, but the setup lacks conviction. No results risk is present, but the late-session weakness is a significant headwind."
+    },
+    "rationale": "HEROMOTOCO is a SKIP due to weak momentum, late-session timing, and an infeasible target. The stock lacks follow-through, and the tape shows hesitation in the AUTO sector. Even if the NIFTY is bullish, this setup does not justify a GO with only 100 minutes left. Default to skepticism.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
