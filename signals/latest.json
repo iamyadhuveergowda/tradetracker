@@ -1,20 +1,20 @@
 {
-  "signal_id": "20261231-110745-ADANIPORTS",
-  "generated_at": "2026-12-31T11:07:45.036741+05:30",
-  "nifty_ltp": 25112.8,
+  "signal_id": "20261231-110948-ADANIPORTS",
+  "generated_at": "2026-12-31T11:09:48.231810+05:30",
+  "nifty_ltp": 25114.5,
   "candidates": [
     {
       "ticker": "ADANIPORTS",
       "signal": "BUY",
-      "ltp": 1838.0,
-      "stop": 1829.24,
-      "target": 1859.89,
+      "ltp": 1836.4,
+      "stop": 1827.64,
+      "target": 1858.29,
       "qty": 20,
       "indicators": {
         "rsi": 54.14,
         "atr": 5.8375,
         "atr_5m": 4.1582,
-        "vwap": 1834.84,
+        "vwap": 1834.91,
         "vol_ratio": 1.83
       },
       "scout_reason": "NIFTY NEUTRAL, sector INFRASTRUCTURE NEUTRAL",
@@ -175,15 +175,15 @@
           "11:05",
           1837.4,
           1838.0,
-          1836.4,
-          1837.7,
-          3619
+          1834.9,
+          1836.3,
+          28038
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
-      "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2026-12-31T11:07:47.361718+05:30"
+      "outcome_reason": "DISTRIBUTION: heaviest volume 35395 at 10:45 with high 1837.0, close 1836.0 showing supply into highs against BUY direction",
+      "outcome_at": "2026-12-31T11:09:52.178008+05:30"
     }
   ]
 }
