@@ -8509,5 +8509,35 @@
     "outcome": "STOP",
     "outcome_r": -1.0,
     "outcome_at": "2026-12-30T23:11:21+05:30"
+  },
+  {
+    "signal_id": "20261231-110541-ADANIPORTS",
+    "signal_time": "2026-12-31T11:05:41+05:30",
+    "judged_at": "2026-12-31T11:06:05+05:30",
+    "age_min": 0.4,
+    "ticker": "ADANIPORTS",
+    "action": "BUY",
+    "entry": 1836.8,
+    "stop": 1828.04,
+    "target": 1858.69,
+    "qty": 20,
+    "verdict": "SKIP",
+    "confidence": 75,
+    "trigger": "Valid only on a sustained 5m close above 1840.50",
+    "setup_hash": "7994315a8375000662b161ec017a75c036021a4c",
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.12,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "Price declined from 1843.10 to a low of 1830.60 at 10:40 before consolidating tightly between 1834.00 and 1838.90. Entering at 1836.80 places the trade right into overhead resistance where multiple candles (10:50 at 1838.50, 10:55 at 1838.90) formed upper wicks. RSI is neutral at 54.14.",
+      "sentiment": "No headline feed is available; sentiment is inferred purely from the tape. Selling volume spiked on the drop to 1830.60 (35.4k shares at 10:45), and the subsequent 11:00 rebound on 34.4k volume failed to clear 1837.30, indicating overhead supply and lack of aggressive buying follow-through.",
+      "macro": "NIFTY at 25112.55 is neutral and Infrastructure sector is neutral. With 265 minutes remaining, there is adequate time, but the broader market provides no directional momentum to lift the name out of its range.",
+      "risk": "Stop at 1828.04 sits 1.50 ATR below entry (under the 1830.60 swing low), but the target at 1858.69 requires a 3.75 ATR (21.89 pt) expansion well above the morning peak of 1843.10, which is unrealistic in a neutral environment."
+    },
+    "rationale": "ADANIPORTS is consolidating in a narrow band following a dip to 1830.60. Without index tailwinds and with stiff overhead resistance near 1839.00-1840.50, seeking a 3.75 ATR target at 1858.69 is premature; pass until a decisive breakout occurs.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
