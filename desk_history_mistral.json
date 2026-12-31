@@ -18880,5 +18880,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261231-122054-EICHERMOT",
+    "signal_time": "2026-12-31T12:20:54+05:30",
+    "judged_at": "2026-12-31T12:21:16+05:30",
+    "age_min": 0.4,
+    "ticker": "EICHERMOT",
+    "action": "BUY",
+    "entry": 8437.5,
+    "stop": 8380.83,
+    "target": 8579.17,
+    "qty": 4,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break above 8460.0 with follow-through volume > 20k",
+    "setup_hash": "ba88a3ad745421314382fa33680a3b476c3c394c",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.05,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI (52.45) is neutral, not overbought or oversold. The last 5m candle (12:20) closed at 8438.5, below the 12:15 high of 8455.0, showing indecision. ATR buffer (stop at 8380.83) is tight (1.5 ATR), but the target (8579.17) is 3.75 ATR away—unrealistic in 190 minutes. Volume spike at 11:45 (35941) was a one-off; no sustained follow-through. Candle structure lacks momentum: 12:20 candle is a doji-like close near low, signaling weakness.",
+      "sentiment": "No headline information available. Volume behavior shows sector-wide hesitation in AUTO: NIFTY NEUTRAL, AUTO NEUTRAL. The 11:45 volume spike was likely a short-covering rally that failed to sustain. Current tape lacks conviction for a directional move.",
+      "macro": "Late-session entry (12:20) requires exceptional structure. NIFTY is neutral, and AUTO sector alignment is weak. No macro tailwind is visible; trade direction (BUY) conflicts with the lack of index/sector momentum.",
+      "risk": "Results risk is empty, but reward:risk (2.5) is misleading due to infeasibility. Stop distance (1.5 ATR) is tight, and target (3.75 ATR) is unreachable in 190 minutes (feasibility: INFEASIBLE). No follow-through volume or momentum to justify risk."
+    },
+    "rationale": "SKIP: Infeasible target (3.75 ATR in 190 minutes), weak candle structure (12:20 doji-like close), no sector/index momentum, and no follow-through volume. Requires a break above 8460.0 with volume > 20k to reconsider, but even then, late-session risk outweighs reward.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
