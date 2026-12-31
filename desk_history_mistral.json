@@ -19096,5 +19096,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20261231-142555-ASIANPAINT",
+    "signal_time": "2026-12-31T14:25:55+05:30",
+    "judged_at": "2026-12-31T14:26:18+05:30",
+    "age_min": 0.4,
+    "ticker": "ASIANPAINT",
+    "action": "BUY",
+    "entry": 2457.4,
+    "stop": 2447.57,
+    "target": 2481.97,
+    "qty": 7,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "Valid only on a break above 2460.1 with volume > 10k and RSI > 60",
+    "setup_hash": "fe9228ab8f4ce6d02bc2f7c0e9dca2153c520f19",
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.51,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 50.88 is neutral; no clear momentum bias. The last 5m candle (14:25) is a doji, indicating indecision. The 14:20 candle shows a bullish engulfing pattern but lacks follow-through. ATR buffer (1.11) is tight, and the stop (2447.57) is too close to the recent lows (2454.5). The target (2481.97) is 2.78 ATR away, but the structure lacks conviction for a late-session entry.",
+      "sentiment": "No headline information available. Volume ratio (1.78) is elevated, but the sector (Consumer Goods) is neutral per the scout reason. The tape shows no clear follow-through in the last 12 candles; volume spikes at 14:05 and 14:20 are isolated and lack sector-wide confirmation.",
+      "macro": "NIFTY is bullish, but late-session entries (65 minutes to close) require exceptional structure. The index is not showing a clear directional bias in the last 12 candles, and the trade direction (BUY) aligns poorly with the lack of follow-through in the tape.",
+      "risk": "Reward:risk is 2.5, but the stop distance (1.11 ATR) is too tight for the time remaining. Feasibility is empty, but the target distance (2.78 ATR) in 65 minutes is aggressive without a clear catalyst. No results risk, but the lack of momentum and follow-through increases execution risk."
+    },
+    "rationale": "SKIP: The setup lacks conviction with neutral RSI, indecisive candle structure, and no sector-wide follow-through. Late-session entries require stronger momentum and confirmation, which are absent here. The stop is too close, and the target is unreachable in the remaining time without a catalyst.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
