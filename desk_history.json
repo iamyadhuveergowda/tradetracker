@@ -9067,5 +9067,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20270101-135214-DIVISLAB",
+    "signal_time": "2027-01-01T13:52:14+05:30",
+    "judged_at": "2027-01-01T13:52:34+05:30",
+    "age_min": 0.3,
+    "ticker": "DIVISLAB",
+    "action": "BUY",
+    "entry": 13112.0,
+    "stop": 13045.65,
+    "target": 13277.88,
+    "qty": 1,
+    "verdict": "SKIP",
+    "confidence": 75,
+    "trigger": "Valid only on a break above 13128.00 with expanding volume",
+    "setup_hash": "fa974600b44f3950294602c35ba0526326134b2a",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.31,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI sits neutral at 54.5. After peaking at 13128.00 at 13:25, price suffered a sharp rejection at 13:30 down to 13101.00 and has since consolidated sideways. The 13:45 candle left an upper wick at 13125.00 before closing back at 13110.00, and 13:50 volume dried up to 594 contracts, showing no breakout momentum.",
+      "sentiment": "Tape-based reading only; no headline news feed is available. Tape sentiment shows selling pressure overhead, evidenced by the session's peak volume of 8,497 contracts appearing on the 13:30 drop to 13101.00, followed by failed absorption on the 13:45 attempt to push higher.",
+      "macro": "NIFTY spot is trading at 25242.85, down -0.26% and trending lower. Initiating a long trade against an intraday index downtrend with only 98 minutes left in the session carries poor macro alignment.",
+      "risk": "Target distance is 3.75 ATR (165.88 points) to 13277.88, while stop distance is 1.5 ATR (13045.65). Covering nearly 4 ATRs in 98 minutes requires extraordinary expansion that current volume does not justify. Results risk is clean per calendar."
+    },
+    "rationale": "SKIP DIVISLAB BUY at 13112.00. The tape shows overhead distribution at 13125-13128 marked by the heavy 13:30 sell volume (8,497). With NIFTY down -0.26% and a demanding 3.75 ATR target distance to cover in just 98 minutes, the trade lacks sufficient momentum and time.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
