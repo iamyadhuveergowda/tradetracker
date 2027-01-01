@@ -4285,7 +4285,7 @@
     "ticker": "SHRIRAMFIN",
     "action": "BUY",
     "qty": 45,
-    "remaining_qty": 45,
+    "remaining_qty": 0,
     "requested_qty": 45,
     "locked_margin_per_share": 167.81,
     "partial_booked": false,
@@ -4296,25 +4296,30 @@
     "open": 838.3,
     "high": 839.9,
     "low": 838.15,
-    "close": 846.8,
+    "close": 847.7,
     "time": "12:06:09",
-    "status": "OPEN ⏳",
-    "exit_price": null,
-    "net_pnl": 0.0,
+    "status": "WIN 🟢",
+    "exit_price": 847.28,
+    "net_pnl": 309.74,
     "rationale": "BULL: Entry at 838.95 sits just above VWAP (837.7) with ATR 3.3863, target 851.65 is 12.7 points (~3.75 ATR) within the 20.76‑point expected travel and below the session high, offering clear upside; BEAR: Entry is below prior close (841.8) indicating recent weakness and the target requires a 12.7‑point move in ~184 min, a sizable climb that may be constrained by the day‑high at 842.4; VERDICT: APPROVE",
     "events": [
       {
         "time": "2027-01-01T12:06:09+05:30",
         "type": "ENTRY",
         "text": "PAPER BUY 45 @ ₹839.05"
+      },
+      {
+        "time": "2027-01-01T15:10:42+05:30",
+        "type": "EXIT",
+        "text": "15:10 square-off: 45 @ ₹847.28, net ₹309.74"
       }
     ],
     "mode": "PAPER",
-    "last_price": 846.8,
+    "last_price": 847.28,
     "atr": 3.3863,
     "target_booked": false,
     "breakeven_set": false,
-    "mfe_r": 1.614,
+    "mfe_r": 1.703,
     "mae_r": 0.0,
     "size_tag": "standard",
     "size_reason": "standard",
@@ -4322,10 +4327,21 @@
     "stop_atr_mult": 1.5,
     "rvol": 0.39,
     "rule_version": "v14",
-    "entry_brokerage_remaining": 20.0,
-    "charges": {},
-    "pnl_by_date": {},
+    "entry_brokerage_remaining": 0.0,
+    "charges": {
+      "brokerage": 40.0,
+      "exchange": 2.25,
+      "sebi": 0.08,
+      "stt": 9.53,
+      "stamp": 1.13,
+      "gst": 7.62,
+      "total": 60.61
+    },
+    "pnl_by_date": {
+      "2027-01-01": 309.74
+    },
     "orders": {},
-    "breakeven_price": 840.94
+    "breakeven_price": 840.94,
+    "exit_time": "2027-01-01T15:10:42+05:30"
   }
 ]
