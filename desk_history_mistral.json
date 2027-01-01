@@ -19126,5 +19126,35 @@
     "outcome": "CLOSE",
     "outcome_r": 0.05,
     "outcome_at": "2026-12-31T23:44:17+05:30"
+  },
+  {
+    "signal_id": "20270101-111648-EICHERMOT",
+    "signal_time": "2027-01-01T11:16:48+05:30",
+    "judged_at": "2027-01-01T11:17:08+05:30",
+    "age_min": 0.3,
+    "ticker": "EICHERMOT",
+    "action": "BUY",
+    "entry": 8551.0,
+    "stop": 8505.25,
+    "target": 8665.37,
+    "qty": 4,
+    "verdict": "SKIP",
+    "confidence": 75,
+    "trigger": "Valid only on a break above 8567.5 with follow-through volume > 12000",
+    "setup_hash": "37e02dec9dc7e09d7be624c65006618af1fab1f2",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.03,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 62.35 suggests moderate bullish momentum but not overbought. The last 5m candle (11:15) closed at its high (8562.5), a bullish engulfing pattern, but the preceding candle (11:10) had a high of 8567.5 with volume spike (12654) that failed to sustain. ATR buffer (stop at 8505.25) is tight (1.5 ATR), and the target (8665.37) is 3.75 ATR away—aggressive for late-session entry. No clear breakout structure yet; chasing.",
+      "sentiment": "No headline information available. Volume ratio (1.7) is elevated but not exceptional. Sector AUTO is bullish, but EICHERMOT lacks follow-through on the 11:10 high, indicating weak conviction. Other auto stocks (e.g., MARUTI, TATAMOTORS) show similar hesitation in tape.",
+      "macro": "NIFTY is neutral, and late-session entries (254 minutes left) require exceptional structure. The trade direction (BUY) aligns with sector bias but not with the index tape’s lack of momentum. Time-to-close is insufficient for a 3.75 ATR move unless a catalyst emerges.",
+      "risk": "Results risk is empty. However, reward:risk (2.5) is mathematically appealing, but the stop distance (1.5 ATR) is too tight for intraday volatility. Feasibility is TIGHT: 3.75 ATR in 254 minutes is aggressive (assuming ~0.07 ATR/minute, which is optimistic). Late-session entries demand tighter stops or higher conviction."
+    },
+    "rationale": "EICHERMOT lacks a clean breakout structure despite sector bullishness. The 11:10 high (8567.5) failed to hold with volume, and the 11:15 candle is a late-session spike without follow-through. The target (8665.37) is unreachable in the remaining time (254 minutes) unless a catalyst materializes. SKIP unless a break above 8567.5 with volume > 12000 occurs, confirming sector leadership.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
