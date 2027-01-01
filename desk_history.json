@@ -8849,5 +8849,37 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20270101-121052-APOLLOHOSP",
+    "signal_time": "2027-01-01T12:10:52+05:30",
+    "judged_at": "2027-01-01T12:11:10+05:30",
+    "age_min": 0.3,
+    "ticker": "APOLLOHOSP",
+    "action": "SELL",
+    "entry": 9525.0,
+    "stop": 9563.58,
+    "target": 9428.55,
+    "qty": 3,
+    "verdict": "SKIP",
+    "confidence": null,
+    "filter": "SELL_FILTER_REGIME",
+    "raw_verdict": null,
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.03,
+    "setup_hash": "df34cef6fb6b5bb0e5fe0c4fe7444f0ec780ba2b",
+    "trigger": "",
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "",
+      "sentiment": "",
+      "macro": "",
+      "risk": "SELL filtered: NIFTY 50 day -0.03% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
+    },
+    "rationale": "SELL filtered: NIFTY 50 day -0.03% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
