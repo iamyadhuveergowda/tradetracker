@@ -1,20 +1,20 @@
 {
-  "signal_id": "20270101-125058-HDFCBANK",
-  "generated_at": "2027-01-01T12:50:58.373475+05:30",
-  "nifty_ltp": 25326.3,
+  "signal_id": "20270101-125255-HDFCBANK",
+  "generated_at": "2027-01-01T12:52:55.523828+05:30",
+  "nifty_ltp": 25327.6,
   "candidates": [
     {
       "ticker": "HDFCBANK",
       "signal": "BUY",
-      "ltp": 845.55,
-      "stop": 842.17,
-      "target": 854.01,
+      "ltp": 845.25,
+      "stop": 841.87,
+      "target": 853.7,
       "qty": 45,
       "indicators": {
         "rsi": 64.72,
         "atr": 2.1995,
         "atr_5m": 1.0422,
-        "vwap": 842.31,
+        "vwap": 842.32,
         "vol_ratio": 2.22
       },
       "scout_reason": "NIFTY NEUTRAL, sector BANK NEUTRAL",
@@ -174,16 +174,16 @@
         [
           "12:50",
           845.5,
-          845.55,
+          845.6,
           845.1,
-          845.55,
-          2837
+          845.35,
+          9781
         ]
       ],
       "stop_floor_bound": true,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2027-01-01T12:51:00.773207+05:30"
+      "outcome_at": "2027-01-01T12:52:57.827918+05:30"
     }
   ]
 }
