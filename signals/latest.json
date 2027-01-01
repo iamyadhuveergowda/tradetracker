@@ -1,20 +1,20 @@
 {
-  "signal_id": "20270101-125748-BHARTIARTL",
-  "generated_at": "2027-01-01T12:57:48.976968+05:30",
-  "nifty_ltp": 25315.7,
+  "signal_id": "20270101-125951-BHARTIARTL",
+  "generated_at": "2027-01-01T12:59:51.078187+05:30",
+  "nifty_ltp": 25308.45,
   "candidates": [
     {
       "ticker": "BHARTIARTL",
       "signal": "BUY",
-      "ltp": 1975.3,
-      "stop": 1967.14,
-      "target": 1995.69,
+      "ltp": 1975.0,
+      "stop": 1966.84,
+      "target": 1995.39,
       "qty": 19,
       "indicators": {
         "rsi": 64.16,
         "atr": 5.4382,
         "atr_5m": 2.7232,
-        "vwap": 1972.79,
+        "vwap": 1972.78,
         "vol_ratio": 3.07
       },
       "scout_reason": "NIFTY NEUTRAL, sector TELECOM NEUTRAL",
@@ -175,15 +175,15 @@
           "12:55",
           1976.9,
           1976.9,
-          1974.7,
-          1975.4,
-          3042
+          1974.1,
+          1974.1,
+          5067
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2027-01-01T12:57:51.327143+05:30"
+      "outcome_at": "2027-01-01T12:59:51.934237+05:30"
     }
   ]
 }
