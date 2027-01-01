@@ -1,7 +1,7 @@
 {
-  "signal_id": "20270101-120200-BEL",
-  "generated_at": "2027-01-01T12:02:00.502709+05:30",
-  "nifty_ltp": 25277.95,
+  "signal_id": "20270101-120401-BEL",
+  "generated_at": "2027-01-01T12:04:01.727719+05:30",
+  "nifty_ltp": 25275.0,
   "candidates": [
     {
       "ticker": "BEL",
@@ -14,7 +14,7 @@
         "rsi": 57.93,
         "atr": 1.5122,
         "atr_5m": 0.7085,
-        "vwap": 403.1,
+        "vwap": 403.11,
         "vol_ratio": 2.01
       },
       "scout_reason": "NIFTY NEUTRAL, sector INFRASTRUCTURE NEUTRAL",
@@ -176,14 +176,14 @@
           404.05,
           404.25,
           404.0,
-          404.1,
-          6742
+          404.2,
+          13889
         ]
       ],
       "stop_floor_bound": false,
       "outcome": "dropped_other",
       "outcome_reason": "scout: omitted from LLM output",
-      "outcome_at": "2027-01-01T12:02:03.733417+05:30"
+      "outcome_at": "2027-01-01T12:04:04.865259+05:30"
     }
   ]
 }
