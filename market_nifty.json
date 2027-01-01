@@ -1,11 +1,11 @@
 {
-  "fetched_at_ist": "2027-01-02 00:16 IST",
+  "fetched_at_ist": "2027-01-02 00:19 IST",
   "indices": [
     {
       "name": "NIFTY 50",
-      "price": null,
+      "price": 25275.5,
       "label": "NEUTRAL",
-      "percent": null
+      "percent": -0.14
     },
     {
       "name": "NIFTY BANK",
