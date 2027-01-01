@@ -19648,5 +19648,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20270101-140232-TATACONSUM",
+    "signal_time": "2027-01-01T14:02:32+05:30",
+    "judged_at": "2027-01-01T14:02:53+05:30",
+    "age_min": 0.3,
+    "ticker": "TATACONSUM",
+    "action": "BUY",
+    "entry": 1095.5,
+    "stop": 1090.93,
+    "target": 1106.93,
+    "qty": 34,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "9c120f7065cef2cae9e930823cfe9ee4a769991b",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.2,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 62.12 suggests moderate overbought conditions, but not extreme. The last 5-minute candle (14:00) closed near its low, showing weakness. The 13:55 candle had a high of 1095.9 but closed at 1095.8, failing to sustain momentum. ATR buffer (3.0476) is tight, and the stop (1090.93) is 1.5 ATR away, which is reasonable but not aggressive. The target (1106.93) is 3.75 ATR away, a 2.5:1 reward:risk ratio. However, the candle structure lacks conviction for a late-session entry with only 88 minutes left.",
+      "sentiment": "No headline information available. Volume surged in the 13:50-14:00 candles (12791 and 9299), but the follow-through was weak, with the stock failing to hold gains. Sector-wide FMCG prints are not visible in the data, but the tape suggests caution rather than aggressive buying.",
+      "macro": "NIFTY is neutral, and the trade direction (BUY) aligns with the sector's bullish bias. However, late-session entries require exceptional structure, which is absent here. The stock is not leading the index tape and lacks a clear macro tailwind.",
+      "risk": "Reward:risk is favorable (2.5:1), but the stop distance (1.5 ATR) is not aggressive enough to justify a late-session entry. No results risk is present. Feasibility is not flagged as INFEASIBLE or TIGHT, but the time-to-close (88 minutes) is insufficient for a clean setup. The target may not be reachable given the current lack of momentum."
+    },
+    "rationale": "TATACONSUM lacks a clean technical setup for a late-session BUY with weak candle follow-through, no visible sector-wide momentum, and insufficient time-to-close (88 minutes). The reward:risk is favorable, but the absence of conviction in the tape and structure makes this a high-risk entry. Default to SKIP.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
