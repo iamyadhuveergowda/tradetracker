@@ -9097,5 +9097,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20270101-140232-TATACONSUM",
+    "signal_time": "2027-01-01T14:02:32+05:30",
+    "judged_at": "2027-01-01T14:02:54+05:30",
+    "age_min": 0.4,
+    "ticker": "TATACONSUM",
+    "action": "BUY",
+    "entry": 1095.5,
+    "stop": 1090.93,
+    "target": 1106.93,
+    "qty": 34,
+    "verdict": "SKIP",
+    "confidence": 75,
+    "trigger": "Valid only on a breakout above 1097.00 with expanding volume",
+    "setup_hash": "9c120f7065cef2cae9e930823cfe9ee4a769991b",
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.2,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "The last 12 five-minute candles show tight consolidation between 1094.20 and 1096.70 with no directional expansion. While RSI stands at 62.12, price action is range-bound and churning rather than breaking out.",
+      "sentiment": "No headline news is available; sentiment is inferred solely from tape action. Volume surged at 13:50 (12,791) and 13:55 (9,299) but failed to generate directional follow-through, reflecting two-way absorption rather than clean institutional demand.",
+      "macro": "NIFTY is neutral at 25258.20. Although the FMCG sector is tagged bullish, initiating a long 88 minutes before market close requires immediate upside velocity, which the tape lacks.",
+      "risk": "Target of 1106.93 sits 3.75 ATR (11.43 points) away. Given the 88 minutes remaining and the stock's sluggish 2.50-point range over the last hour, reaching the target before close is highly improbable. Results risk is empty."
+    },
+    "rationale": "SKIP. TATACONSUM is compressed in a narrow range between 1094.20 and 1096.70 with heavy volume absorption and no directional breakout. Covering a 3.75 ATR target in the remaining 88 minutes is unrealistic without a decisive break above 1097.00.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
