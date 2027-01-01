@@ -71,3 +71,5 @@ pick_date,market,ticker,yf_symbol,ref_price,stop,target,watch_level,score,reason
 2026-12-30,NIFTY,EICHERMOT,EICHERMOT.NS,8362.5,8140.34,8917.9,8530.0,6,above 50d MA; 20d return +4.1%; RSI 62 strong; near 20d high; ATR 1.7% alive,148.11,61.6,0.0409,0.0174,PENDING,,,1
 2026-12-31,NIFTY,BAJFINANCE,BAJFINANCE.NS,1104.1,1062.71,1207.57,1115.4,7,above 50d MA; 20d return +2.7%; RSI 59 strong; volume 1.2x avg; near 20d high; ATR 2.4% alive,27.59,58.9,0.0271,0.0239,PENDING,,,1
 2026-12-31,NIFTY,DIVISLAB,DIVISLAB.NS,13080.0,12604.18,14269.55,13298.0,6,above 50d MA; 20d return +9.5%; volume 1.2x avg; near 20d high; ATR 2.2% alive,317.21,74.1,0.0953,0.0225,PENDING,,,1
+2027-01-01,NIFTY,BAJAJ-AUTO,BAJAJ-AUTO.NS,10840.0,10478.39,11744.02,10911.0,7,above 50d MA; 20d return +5.3%; RSI 62 strong; volume 1.2x avg; near 20d high; ATR 2.2% alive,241.07,61.6,0.0531,0.0222,,,,0
+2027-01-01,NIFTY,APOLLOHOSP,APOLLOHOSP.NS,9618.0,9349.88,10288.31,9720.0,6,above 50d MA; 20d return +5.6%; RSI 64 strong; near 20d high; ATR 1.9% alive,178.75,64.3,0.056,0.0186,,,,0
