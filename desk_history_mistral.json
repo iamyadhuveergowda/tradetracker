@@ -19462,5 +19462,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20270101-125748-BHARTIARTL",
+    "signal_time": "2027-01-01T12:57:48+05:30",
+    "judged_at": "2027-01-01T12:58:09+05:30",
+    "age_min": 0.3,
+    "ticker": "BHARTIARTL",
+    "action": "BUY",
+    "entry": 1975.3,
+    "stop": 1967.14,
+    "target": 1995.69,
+    "qty": 19,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "034980c93c702782ba0b59bbf5ad35990625552e",
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.01,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 64.16 suggests moderate overbought conditions, not extreme. The last 5-minute candle (12:55) shows a doji-like structure with high volume (3042) but weak close near the low, indicating indecision. The 12:45 candle spiked to 1976.5 with high volume (24597), but the follow-through failed, leaving a hanging man pattern. ATR buffer (5.4382) is tight for a late-session entry, and the stop (1967.14) is only 1.5 ATR away, leaving little room for error. The target (1995.69) is 3.75 ATR away, which is aggressive for the remaining 153 minutes.",
+      "sentiment": "No headline information available. Volume behavior shows sector-wide interest in the 12:45-12:55 window, but the lack of follow-through on the spike suggests weak conviction. Telecom sector remains neutral per scout reason, and the tape does not show a clear directional bias.",
+      "macro": "NIFTY is neutral, and the trade direction (BUY) does not align with a late-session thematic push. Late-session entries require exceptional structure, which is absent here. The index is not showing a clear trend, and the time remaining (153 minutes) is insufficient for a 3.75 ATR move.",
+      "risk": "Reward:risk is 2.5, which is mathematically favorable but structurally unsound given the weak candle patterns and lack of follow-through. Stop distance is tight (1.5 ATR), and the target is unlikely to be reached in the remaining time (feasibility: TIGHT). No results risk, but the late-session timing and weak structure elevate risk."
+    },
+    "rationale": "Weak candle structure, lack of follow-through, and tight stop distance make this a high-risk setup despite the reward:risk ratio. Late-session entries require stronger confirmation, which is absent. Default to SKIP.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
