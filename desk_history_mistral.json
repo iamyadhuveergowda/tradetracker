@@ -19402,5 +19402,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20270101-125058-HDFCBANK",
+    "signal_time": "2027-01-01T12:50:58+05:30",
+    "judged_at": "2027-01-01T12:51:18+05:30",
+    "age_min": 0.3,
+    "ticker": "HDFCBANK",
+    "action": "BUY",
+    "entry": 845.55,
+    "stop": 842.17,
+    "target": 854.01,
+    "qty": 45,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "f7a7c4acf054dd6c646e0b4dbbbd8c2f724ced04",
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.05,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 64.72 suggests moderate overbought conditions, but the recent candle structure shows a lack of follow-through momentum. The 12:50 candle is a doji-like formation (open=high=845.55, close near high), indicating indecision. The 12:20 candle (high=846.35) was a strong move but failed to sustain above 845.55, with volume dropping sharply in the 12:25-12:30 candles (52648 → 53905 → 21625). ATR buffer (stop at 842.17, ~1.54 ATRs away) is tight for a late-session entry, and the target (854.01, ~3.85 ATRs) is aggressive given the time left (160 minutes).",
+      "sentiment": "No headline information available. Volume behavior shows a spike at 12:20 (209270) but lacks conviction in follow-through; sector BANK is neutral per scout, and the tape does not show a clear sector-wide rally. The 12:50 candle’s volume (2837) is anemic, suggesting weak participation.",
+      "macro": "NIFTY is neutral per scout, and late-session entries require exceptional structure. The trade direction (BUY) aligns with the index tape only if HDFCBANK is leading, but the lack of sector-wide follow-through and weak volume make this unlikely. The time of day (12:50) is not ideal for a fresh long setup without a clear catalyst.",
+      "risk": "Reward:risk is 2.5, but the stop distance (1.54 ATR) is tight for a late-session trade. No results risk, but the target (854.01) is ambitious given the time left (160 minutes) and the lack of momentum. Feasibility is empty, but the target distance (3.85 ATR) is tight for a 160-minute window, especially without a clear tailwind."
+    },
+    "rationale": "HDFCBANK’s late-session BUY setup lacks conviction due to weak follow-through momentum, anemic volume in the 12:50 candle, and a tight ATR buffer for the stop. The target is aggressive for the remaining time (160 minutes), and the trade does not align with a clear sector-wide or index tape narrative. Default to SKIP despite the reward:risk ratio, as the structure is not exceptional for a late-session entry.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
