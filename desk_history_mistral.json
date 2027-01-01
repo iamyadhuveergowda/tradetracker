@@ -19432,5 +19432,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20270101-125541-AXISBANK",
+    "signal_time": "2027-01-01T12:55:41+05:30",
+    "judged_at": "2027-01-01T12:56:02+05:30",
+    "age_min": 0.3,
+    "ticker": "AXISBANK",
+    "action": "BUY",
+    "entry": 1424.9,
+    "stop": 1416.38,
+    "target": 1446.2,
+    "qty": 26,
+    "verdict": "SKIP",
+    "confidence": 85,
+    "trigger": "",
+    "setup_hash": "5fd52735bb90786161218cb2f10039d2f29ce6bf",
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.08,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "RSI at 63.84 suggests moderate overbought conditions, not extreme. The last 5-minute candle (12:55) shows a small range (1424.3-1425.4) with a close near the high, but the prior 12:50 candle had a strong push higher (1422.2 → 1426.8) on high volume (62,015). The 12:55 candle’s volume (23,999) is low relative to the 12:50 spike, indicating potential exhaustion. The stop at 1416.38 (1.5 ATR) is tight, and the target (1446.2) requires a 21.3-point move (~3.75 ATR) in 155 minutes (~2.5 hours). The candle structure lacks a clear breakout or continuation pattern; the 12:50 spike appears to be a late-session surge rather than a structured setup.",
+      "sentiment": "No headline information available. Volume behavior shows a late-session spike at 12:50 (62,015) followed by a sharp drop in volume at 12:55 (23,999), suggesting a potential short-term exhaustion. Sector (BANK) and NIFTY are neutral per scout, but no clear follow-through or sector-wide momentum is visible in the tape.",
+      "macro": "Late-session entry (12:55) with only 155 minutes left to close. The trade direction (long) aligns with the index tape if NIFTY is trending higher, but the lack of a clear macro narrative (no news) and the neutral sector stance make this a high-risk time to enter. Late-session moves are often driven by profit-booking or short-covering, not structural continuation.",
+      "risk": "Reward:risk of 2.5 is mathematically appealing, but the stop (1.5 ATR) is too tight for a late-session entry, and the target (3.75 ATR) is ambitious in the remaining time. No results risk, but the feasibility is **TIGHT** (target_distance_atr: 3.75, minutes_left: 155). The trade requires a sustained move with no clear catalyst, which is unlikely in the last 2.5 hours of the session."
+    },
+    "rationale": "SKIP AXISBANK BUY due to late-session timing (155 minutes left), lack of a clean technical setup (exhaustion after 12:50 spike), and tight stop/reward structure. The trade requires an aggressive move with no clear catalyst, and the volume drop at 12:55 suggests potential short-term weakness. Neutral sector and index stance further reduce conviction. **Feasibility: TIGHT** (3.75 ATR in 155 minutes is aggressive).",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
