@@ -8881,5 +8881,35 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20270101-125058-HDFCBANK",
+    "signal_time": "2027-01-01T12:50:58+05:30",
+    "judged_at": "2027-01-01T12:51:17+05:30",
+    "age_min": 0.3,
+    "ticker": "HDFCBANK",
+    "action": "BUY",
+    "entry": 845.55,
+    "stop": 842.17,
+    "target": 854.01,
+    "qty": 45,
+    "verdict": "SKIP",
+    "confidence": 75,
+    "trigger": "Valid only on a clean breakout and close above 846.50 on high volume",
+    "setup_hash": "f7a7c4acf054dd6c646e0b4dbbbd8c2f724ced04",
+    "index_name": "NIFTY 50",
+    "index_day_pct": 0.05,
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "Price at 845.55 is consolidating below the local high of 846.35 set at 12:20. RSI is 64.72 showing mild bullish momentum, but the entry is inside a tight 844.00-846.35 consolidation zone rather than offering a clean pullback or confirmed breakout setup.",
+      "sentiment": "No headline information is available; judging purely from the tape. The 12:20 spike saw 209,270 shares traded but faced immediate selling back to 844.05. While 12:45 saw strong absorption (154,695 shares), follow-through at 12:50 was muted at 2,837 shares, indicating resistance at the 846 level.",
+      "macro": "With 160 minutes remaining to the close, both NIFTY (spot 25326.3) and sector BANK tape are neutral, offering no directional tailwind to support a strong intraday trend.",
+      "risk": "While the paper reward-to-risk is 2.5 with a stop distance of 1.54 ATR (stop at 842.17), the target distance is 3.85 ATR (target 854.01). Covering nearly 4 ATRs in 160 minutes without sector momentum is a low-probability expectation. Results risk field is empty."
+    },
+    "rationale": "SKIP HDFCBANK at 845.55. Neutral macro and sector conditions make the required 3.85 ATR expansion to 854.01 highly unrealistic within the remaining 160 minutes, especially with repeated overhead rejection at 846.35.",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
