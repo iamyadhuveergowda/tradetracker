@@ -8754,9 +8754,9 @@
       "risk": "Stop of 8505.25 is well-placed at 1.5 ATR (45.75 pts) below entry, beneath the 10:35 base. Target of 8665.37 sits 3.75 ATR (114.37 pts) out, delivering a 2.5 reward-to-risk ratio. Feasibility is unconstrained and results risk is empty, with no corporate earnings scheduled."
     },
     "rationale": "EICHERMOT displays clean accumulation with volume expansion on advances and an RSI of 62.35. Supported by sector tailwinds and 254 minutes left, a pullback entry at 8551.0 provides a disciplined 2.5 R:R setup with a 1.5 ATR stop at 8505.25.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "TARGET",
+    "outcome_r": 2.5,
+    "outcome_at": "2027-01-01T23:45:08+05:30"
   },
   {
     "signal_id": "20270101-114143-KOTAKBANK",
@@ -8784,9 +8784,9 @@
       "risk": "Stop at 517.96 (1.50 ATR) is adequately placed below the 518.70 base, but the target at 528.77 requires a massive 3.75 ATR expansion (7.72 points). Achieving nearly 4 ATRs in 229 minutes without sectoral momentum is improbable. No results risk indicated."
     },
     "rationale": "SKIP KOTAKBANK at 521.05. Despite solid volume on the initial thrust, the setup demands an ambitious 3.75 ATR push to 528.77 into midday chop with NIFTY and the banking sector both neutral. Entering right below the 522.20 rejection level offers poor intraday edge.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2027-01-01T23:45:08+05:30"
   },
   {
     "signal_id": "20270101-120602-TATASTEEL",
@@ -8814,9 +8814,9 @@
       "risk": "Nominal reward-to-risk is 2.5 with a 1.5 ATR stop (833.87), but the target of 851.65 demands a 3.75 ATR expansion from a stock currently consolidating. Results risk is empty."
     },
     "rationale": "SHRIRAMFIN is range-bound between 837.30 and 842.40 with neutral RSI (53.51) and no macro tailwind from a neutral NIFTY or financial sector. Demanding a 3.75 ATR move to 851.65 in 204 minutes without a structural breakout offers poor probability, warranting a SKIP.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 1.66,
+    "outcome_at": "2027-01-01T23:45:08+05:30"
   },
   {
     "signal_id": "20270101-120602-TATASTEEL",
@@ -8846,9 +8846,9 @@
       "risk": "SELL filtered: NIFTY 50 day -0.05% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day -0.05% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": -0.15,
+    "outcome_at": "2027-01-01T23:45:08+05:30"
   },
   {
     "signal_id": "20270101-121052-APOLLOHOSP",
@@ -8878,9 +8878,9 @@
       "risk": "SELL filtered: NIFTY 50 day -0.03% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day -0.03% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2027-01-01T23:45:08+05:30"
   },
   {
     "signal_id": "20270101-125058-HDFCBANK",
@@ -8908,9 +8908,9 @@
       "risk": "While the paper reward-to-risk is 2.5 with a stop distance of 1.54 ATR (stop at 842.17), the target distance is 3.85 ATR (target 854.01). Covering nearly 4 ATRs in 160 minutes without sector momentum is a low-probability expectation. Results risk field is empty."
     },
     "rationale": "SKIP HDFCBANK at 845.55. Neutral macro and sector conditions make the required 3.85 ATR expansion to 854.01 highly unrealistic within the remaining 160 minutes, especially with repeated overhead rejection at 846.35.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2027-01-01T23:45:08+05:30"
   },
   {
     "signal_id": "20270101-125541-AXISBANK",
@@ -8938,9 +8938,9 @@
       "risk": "While feasibility is not flagged as constrained and results_risk is empty, reaching the 1446.2 target demands an ambitious 3.75 ATR (21.30 pts) move in 155 minutes against an ATR of 5.6795. R:R is 2.5 with a 1.5 ATR stop at 1416.38, but target attainment probability is low in a neutral tape."
     },
     "rationale": "SKIP AXISBANK BUY at 1424.9. Despite a high-volume spike to 1426.8 at 12:50 (62,015 volume) and RSI at 63.84, NIFTY (25330.0) and BANK are both neutral. Requiring a 3.75 ATR move to 1446.2 in 155 minutes without sector momentum carries excessive execution friction.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2027-01-01T23:45:08+05:30"
   },
   {
     "signal_id": "20270101-133222-ICICIBANK",
@@ -8968,9 +8968,9 @@
       "risk": "While paper reward-to-risk is 2.5 with a 1.5 ATR stop (1628.99), requiring a 3.75 ATR move (17.53 points to 1653.53) within 118 minutes after an intraday breakdown is highly improbable. Results risk is empty."
     },
     "rationale": "SKIP ICICIBANK BUY. The stock experienced a high-volume supply dump at 13:00 and remains capped below 1639.20. Expecting a 3.75 ATR run to 1653.53 in 118 minutes in a neutral sector backdrop offers poor probability.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2027-01-01T23:45:08+05:30"
   },
   {
     "signal_id": "20270101-133710-TATASTEEL",
@@ -9000,9 +9000,9 @@
       "risk": "SELL filtered: NIFTY 50 day -0.05% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day -0.05% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": 0.34,
+    "outcome_at": "2027-01-01T23:45:08+05:30"
   },
   {
     "signal_id": "20270101-133710-TATASTEEL",
@@ -9064,9 +9064,9 @@
       "risk": "SELL filtered: NIFTY 50 day -0.08% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day -0.08% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": -0.09,
+    "outcome_at": "2027-01-01T23:45:08+05:30"
   },
   {
     "signal_id": "20270101-135214-DIVISLAB",
@@ -9094,9 +9094,9 @@
       "risk": "Target distance is 3.75 ATR (165.88 points) to 13277.88, while stop distance is 1.5 ATR (13045.65). Covering nearly 4 ATRs in 98 minutes requires extraordinary expansion that current volume does not justify. Results risk is clean per calendar."
     },
     "rationale": "SKIP DIVISLAB BUY at 13112.00. The tape shows overhead distribution at 13125-13128 marked by the heavy 13:30 sell volume (8,497). With NIFTY down -0.26% and a demanding 3.75 ATR target distance to cover in just 98 minutes, the trade lacks sufficient momentum and time.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": -0.42,
+    "outcome_at": "2027-01-01T23:45:08+05:30"
   },
   {
     "signal_id": "20270101-140232-TATACONSUM",
@@ -9124,9 +9124,9 @@
       "risk": "Target of 1106.93 sits 3.75 ATR (11.43 points) away. Given the 88 minutes remaining and the stock's sluggish 2.50-point range over the last hour, reaching the target before close is highly improbable. Results risk is empty."
     },
     "rationale": "SKIP. TATACONSUM is compressed in a narrow range between 1094.20 and 1096.70 with heavy volume absorption and no directional breakout. Covering a 3.75 ATR target in the remaining 88 minutes is unrealistic without a decisive break above 1097.00.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2027-01-01T23:45:08+05:30"
   },
   {
     "signal_id": "20270101-140524-RELIANCE",
@@ -9156,9 +9156,9 @@
       "risk": "SELL filtered: NIFTY 50 day -0.21% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
     },
     "rationale": "SELL filtered: NIFTY 50 day -0.21% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "STOP",
+    "outcome_r": -1.0,
+    "outcome_at": "2027-01-01T23:45:08+05:30"
   },
   {
     "signal_id": "20270101-141230-ITC",
@@ -9186,8 +9186,8 @@
       "risk": "Target distance of 3.75 ATR (301.59) requires an outsized 3.09-point rally in 78 minutes for a low-beta instrument like ITC. Despite a nominal reward:risk of 2.49 and stop at 1.5 ATR (297.26), target reachability before close is low."
     },
     "rationale": "SKIP ITC BUY at 298.50. The stock faced heavy resistance at 299.00 on peak volume, and expecting a 3.75 ATR expansion to 301.59 with only 78 minutes left in the session carries poor probability.",
-    "outcome": null,
-    "outcome_r": null,
-    "outcome_at": null
+    "outcome": "CLOSE",
+    "outcome_r": -0.69,
+    "outcome_at": "2027-01-01T23:45:08+05:30"
   }
 ]
