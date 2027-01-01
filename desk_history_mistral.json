@@ -19308,5 +19308,37 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20270101-120602-TATASTEEL",
+    "signal_time": "2027-01-01T12:06:02+05:30",
+    "judged_at": "2027-01-01T12:06:27+05:30",
+    "age_min": 0.4,
+    "ticker": "TATASTEEL",
+    "action": "SELL",
+    "entry": 155.49,
+    "stop": 156.24,
+    "target": 153.62,
+    "qty": 244,
+    "verdict": "SKIP",
+    "confidence": null,
+    "filter": "SELL_FILTER_REGIME",
+    "raw_verdict": null,
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.05,
+    "setup_hash": "16b8952dc91b4269a0bd4240bb3d7a1e6303ada7",
+    "trigger": "",
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "",
+      "sentiment": "",
+      "macro": "",
+      "risk": "SELL filtered: NIFTY 50 day -0.05% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
+    },
+    "rationale": "SELL filtered: NIFTY 50 day -0.05% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
