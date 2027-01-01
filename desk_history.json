@@ -9035,5 +9035,37 @@
     "outcome": null,
     "outcome_r": null,
     "outcome_at": null
+  },
+  {
+    "signal_id": "20270101-133925-JSWSTEEL",
+    "signal_time": "2027-01-01T13:39:25+05:30",
+    "judged_at": "2027-01-01T13:39:46+05:30",
+    "age_min": 0.3,
+    "ticker": "JSWSTEEL",
+    "action": "SELL",
+    "entry": 1295.7,
+    "stop": 1301.42,
+    "target": 1281.4,
+    "qty": 29,
+    "verdict": "SKIP",
+    "confidence": null,
+    "filter": "SELL_FILTER_REGIME",
+    "raw_verdict": null,
+    "index_name": "NIFTY 50",
+    "index_day_pct": -0.08,
+    "setup_hash": "8a1317e2319ae10811f61e2d413dcf89e8041d66",
+    "trigger": "",
+    "results_risk": "",
+    "feasibility": "",
+    "analyst_notes": {
+      "technical": "",
+      "sentiment": "",
+      "macro": "",
+      "risk": "SELL filtered: NIFTY 50 day -0.08% is not below -0.25% (SELL_FILTER_REGIME shadow test)."
+    },
+    "rationale": "SELL filtered: NIFTY 50 day -0.08% is not below -0.25% (SELL_FILTER_REGIME shadow test).",
+    "outcome": null,
+    "outcome_r": null,
+    "outcome_at": null
   }
 ]
