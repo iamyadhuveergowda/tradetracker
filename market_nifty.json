@@ -1,5 +1,5 @@
 {
-  "fetched_at_ist": "2027-01-02 10:48 IST",
+  "fetched_at_ist": "2027-01-02 10:51 IST",
   "indices": [
     {
       "name": "NIFTY 50",
@@ -21,7 +21,7 @@
     },
     {
       "name": "NIFTY IT",
-      "price": 32019.85,
+      "price": 32019.9,
       "label": "NEUTRAL",
       "percent": 0.0
     },
